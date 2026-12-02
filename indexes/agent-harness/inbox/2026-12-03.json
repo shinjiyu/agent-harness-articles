@@ -1,0 +1,628 @@
+{
+  "date": "2026-12-03",
+  "run": {
+    "at": "2026-12-03T06:30:35+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "agent harness",
+      "\"LLM agent\" harness",
+      "test-time harness evolution"
+    ],
+    "fetched": 55,
+    "merged": 27,
+    "new": 18
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02456",
+      "arxiv_version": "v1",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "authors": [
+        "John Lau",
+        "Ziheng Tan",
+        "Chenyu Lu",
+        "Sing Wing Shu",
+        "Ben Fei",
+        "Qiushi Sun",
+        "Hao Zhu",
+        "Qifeng Chen"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02456",
+      "abstract": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a starting URL and source boundary for studying evidence acquisition within a site. We measure task success across representative large language models (LLMs) and agent harnesses and inspect selected trajectories for acquisition failures. Our analysis shows that agents can reach the right resource yet fail to inspect the views or moments needed to answer the question. These findings point to evidence selection and observation coverage as practical targets for improving search agents and motivate examining acquisition behavior alongside answer quality. We will open-source the evaluation code soon. The benchmark dataset is available at https://huggingface.co/datasets/John1208/InSite-Bench.",
+      "external_ids": [
+        "arxiv:2612.02456"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02446",
+      "arxiv_version": "v1",
+      "title": "WASD: Writing Agents Steer Dreams",
+      "authors": [
+        "Xi Lin",
+        "Zhixu Li",
+        "Wenqian Zhang",
+        "Zhenghao Ni",
+        "Dayong Fang",
+        "Jiachen Li"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02446",
+      "abstract": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably steer the RFM. We introduce Writing Agents Steer Dreams (WASD), which steers a World Action Model (WAM) by selectively rewriting its imagined future. This interface works across WAMs, improving recovery success by 15.3% absolute over the same correction in language. WASD has two variants: WASD-Zero and WASD-Tune. In WASD-Zero, the agent reads and edits predicted futures once before and once during execution, without retraining. On LIBERO-Recover, it raises OpenWAM from 52.2% to 67.0% and Cosmos from 42.7% to 61.4%, matching oracle guidance with over 40 times fewer tokens than an agent harness. However, even with oracle guidance throughout execution, some failures remain unresolved, suggesting that guidance alone cannot compensate for missing specific execution skills. WASD-Tune therefore additionally incorporates automatically generated successful guided rollouts and a small amount of agent-generated skill data into post-training and calibrates the applicability of runtime guidance, reaching a state-of-the-art 71.8% and exceeding naive post-training (50.1%). Real-robot experiments further demonstrate the effectiveness of the approach. Project website: https://wasd-tasl.github.io/ .",
+      "external_ids": [
+        "arxiv:2612.02446"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02447",
+      "arxiv_version": "v1",
+      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "authors": [
+        "Minkyeong Jeon",
+        "Seokju Cho",
+        "Eunju Yang",
+        "Donghwan Shin",
+        "Honggyu An",
+        "Seojeong Park",
+        "Wooseok Jang",
+        "Jaewoo Jung",
+        "Mungyeom Kim",
+        "Min-Hung Chen",
+        "Hyunjung Shim",
+        "Seungryong Kim"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02447",
+      "abstract": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, repeated perception calls, and misread visual outputs. We propose SpatialPaw, a training-free agentic framework that delegates 3D spatial computation from the VLM to external modules, replacing multi-turn code generation with direct answering from compact text. Given a question, the VLM selects the relevant objects, keyframes, and viewpoint, whose 3D positions and motion are then computed and summarized in a compact text graph. The VLM prefills the video, question, and text graph only once and reuses the resulting KV cache to generate multiple answers in parallel for majority voting, substantially reducing redundant computation and inference latency. Without any training, SpatialPaw generalizes across model families and backbones from 0.8B to 125B. With a 4B backbone, it ranks first across seven benchmarks, outperforming spatially fine-tuned models and training-based agents while running 2.7x-7.1x faster than training-free agents, and at 125B it achieves accuracy competitive with recent multi-step agents while running up to 10.6x faster.",
+      "external_ids": [
+        "arxiv:2612.02447"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02442",
+      "arxiv_version": "v1",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "authors": [
+        "Zezi Zeng",
+        "Yuke Zhao",
+        "Muzhao Tian",
+        "Yifan Yang",
+        "Qi Dai",
+        "Bei Liu",
+        "Kai Qiu",
+        "Bohan Zhuang",
+        "Jihua Zhu",
+        "Chong Luo"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "abstract": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+      "external_ids": [
+        "arxiv:2612.02442"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02421",
+      "arxiv_version": "v1",
+      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+      "authors": [
+        "Xiaobo Chen",
+        "Yan Mo",
+        "Sihong He"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02421",
+      "abstract": "Coding agents are asked to make continuous integration (CI) pass, and many pipelines accept a repair once the static-analysis warning is gone and the build is green. We ask whether a green build means the bug is fixed. We study one trap: a flagged exception handler in a function whose docstring says the exception must propagate. Hidden tests check the documented behavior. In two synthetic-code studies, one registered on OSF and one hash-frozen before testing, agents rarely suppressed warnings on real bugs (at most 1.2%). On these traps, however, they cleared the warning and kept the bug in 22.5-75.0% of cases, usually by narrowing the handler to the exception that must propagate. Plain CI accepted 85.8% of these wrong repairs, and with the exception rules of ruff or pylint, 50.0%. A generic reminder helped one of three agents; a docstring-review turn and a CI check derived from the docstring helped all three. A third study, hash-frozen before testing, used real library and recent GitHub functions and 7 agents, four of them frontier models. Under the original CI, agents left the documented exception swallowed in 9.7-51.5% of traps. The review turn, which also adds tool calls, lowered this for every agent. An executable contract witness in CI lowered it for 4 of the 5 agents tested. On the half of the units with a witness, the rate fell from 12.6-54.8% to 0.0-6.0% (post hoc). A passing build does not test the documented error path; pipelines should test it directly.",
+      "external_ids": [
+        "arxiv:2612.02421"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02356",
+      "arxiv_version": "v1",
+      "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+      "authors": [
+        "Jiashi Lin",
+        "Jianghan Shen",
+        "Chenyu Wang",
+        "Jie Huang",
+        "Yiling Zhou",
+        "Junzhi Ning",
+        "Lu Lu",
+        "Mouxiao Bian",
+        "Yun Zhong",
+        "Shaocong Wei",
+        "Min Cen",
+        "Jiawei Chen",
+        "Ye Du",
+        "Sida Song",
+        "Huihui Xu",
+        "Tianbin Li",
+        "Diping Song",
+        "Jin Ye",
+        "Weiqian Zhao",
+        "Wei Li",
+        "Cheng Tang",
+        "Qiujuan Yan",
+        "Jinru Ding",
+        "Kangkun Mao",
+        "Zheng Yuan",
+        "Rongzhao Zhang",
+        "Fang Yan",
+        "Minghui Zhang",
+        "Ming Hu",
+        "Junjun He",
+        "Na Zou",
+        "Jie Xu",
+        "Yirong Chen",
+        "Ziyan Huang"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02356",
+      "abstract": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer. The ecosystem standardizes over 10,000 medical components, combining open-source domain resources with runtime controls extracted from published studies. It audits each component for runnability and safety, and links dependencies, compatibility, and alternatives in a relation graph. For each task, the composer queries this graph to assemble a candidate agent, and an independent evaluator reviews trial runs to guide revisions before verified configurations return to the ecosystem for reuse. We applied Sage-Med-Harness in five case studies spanning cancer target prioritization, clinical trial analysis, viral genomics, clinical diagnosis, and digital pathology. Notably, assembled agents surpassed the per-rank best of 74 nucleotide foundation models across all five viral taxonomic ranks on ViroBench (85.8% versus 76.0% Macro-F1), and reproduced AI-based PD-L1 whole-slide scoring with 0.930 intraclass correlation against pathologist scores. More broadly, Sage-Med-Harness turns community-wide biomedical advances and verified workflows into an open, continually evolving foundation for generalist medical AI.",
+      "external_ids": [
+        "arxiv:2612.02356"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02354",
+      "arxiv_version": "v1",
+      "title": "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training",
+      "authors": [
+        "Akshat Choube",
+        "Mohsen Sharifi Renani",
+        "Meysam Ghaffari",
+        "Junda Wang",
+        "Varun Mishra",
+        "Carlos Morato"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02354",
+      "abstract": "Autonomous post-training has the potential to reduce the manual effort required to adapt foundation models to specialized clinical tasks, but it must operate under practical deployment constraints common in healthcare, including restricted internet access, reliance on open-source tooling, fixed computational budgets, and the need for reproducible experimentation. We present AutoCon, a multi-agent framework for autonomous post-training that separates experiment proposal, budget admission, execution, and diagnosis while preserving the ability to implement open-ended methods. Within this constrained setting, we compare three autonomy regimes under a common five-hour wall-clock budget: an unconstrained coding-agent baseline, literature-open AutoCon-OE, and template-based AutoCon-T. We evaluate a Sparse-EHR mixture-of-experts model for longitudinal ICD-code prediction on MIMIC-IV, running for each target metric (macro $F_1$, precision, and recall). AutoCon-T achieves the highest mean result across all three metrics. The baseline fails to produce a score for 48% of initiated experiments, compared with 9% for AutoCon-OE and 0% for AutoCon-T. AutoCon-T and AutoCon-OE also consume approximately $72\\times$ and $11\\times$ fewer LLM tokens than the baseline, respectively. Our findings suggest that, in this clinical post-training task, structured orchestration improved operational reliability and resource efficiency relative to a fully autonomous coding-agent baseline. Within the controlled workflow, template access encouraged exploitation of working methods, whereas literature access encouraged broader exploration.",
+      "external_ids": [
+        "arxiv:2612.02354"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02353",
+      "arxiv_version": "v1",
+      "title": "Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations",
+      "authors": [
+        "Weichen Winston Yin",
+        "Jacob M. Taylor",
+        "Dirk R. Englund",
+        "Frank H. L. Koppens"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02353",
+      "abstract": "Formalisation in a proof assistant gives mathematics machine-checked rigour, and artificial intelligence (AI) now performs this autoformalisation at scale. Physics has seen far less of this progress, although it arguably has more to gain. A formal physics library would trace every result back to its foundations, expose the assumptions and approximations that informal derivations leave implicit, catch errors reliably, and give AI-generated physics a verifier that checks not only its mathematics but its consistency with physical principles. Autoformalising a physics library requires more than certifying the mathematical correctness of individual results, as in the recent autoformalisation of new proofs of mathematical conjectures. It must also ensure that the mathematics captures the physical meaning of the source text, distinguish between a physical concept and its mathematical representation, and support practical use cases. We present an agentic AI system that, given only the source text, a mathematical foundation and the postulates of quantum mechanics, autonomously plans, writes, reviews and repairs a Lean 4 library of finite-dimensional quantum mechanics, coordinating its agents through live knowledge graphs. As a proof of concept, we applied the system to the textbook of Nielsen & Chuang. Without human intervention in the content of any item, it formalised 505 of the 509 items within its scope and corrected 24 errors in the book. The same library then served as the foundation for formalising research results beyond the book, including three research papers and 28 landmark theorems. To our knowledge, this is the first fully autonomous, textbook-scale autoformalisation of a field of physics, and the first physics library with a formally enforced postulate layer separating physics from mathematics. The system could be applied to any field of physics with a core of formal postulates.",
+      "external_ids": [
+        "arxiv:2612.02353"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02298",
+      "arxiv_version": "v1",
+      "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+      "authors": [
+        "Chenting Xu",
+        "Chuang Peng",
+        "Zilin Guo",
+        "Qiang Lin",
+        "Yichen Liu",
+        "Tiankuo Yao",
+        "Mingqian Li",
+        "Zheng Ma",
+        "Zehuan Wu",
+        "Lewei Lu",
+        "Dan Xu"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02298",
+      "abstract": "Long-horizon browser tasks require agents to gather live evidence across websites, carry intermediate values across steps, and synthesize structured artifacts. However, agents may rely on parametric knowledge rather than page content, thus producing plausible yet unsupported results. Furthermore, answer-only grading misses such failures in the execution process. Therefore, we address this with WebRelay, a plan-first, phrase-last synthesis framework that locks cross-site routes, deliverables, and trajectory-checkable requirements over a 517-site typed information-flow graph before a language model chooses entities and phrases goals, yielding 3,549 tasks. From this pool, we curate LH-LiveWeb, 100 human-audited live-web tasks across 100 distinct hosts with page-grounded, drift-tolerant answer keys, evaluated across artifact, process, and answer layers from recorded trajectories and screenshots. To unify execution, training, and evaluation, we develop BrowseHarness, an integrated browser infrastructure that pairs consistent live interaction with grounding gates filtering covert execution shortcuts from teacher trajectories. On LH-LiveWeb, seven frontier models achieve 45.0% to 70.0% strict success, averaging 56.7%, whereas answer-only grading overstates performance by 18 to 33 percentage points. Comparing four agent harnesses across the same five frontier models reveals a performance spread of nearly 20 points, with BrowseHarness ranking highest in mean delivery and performing on par with the best in strict success. Fine-tuning Qwen3.5-9B and Qwen3.5-27B solely on 733 verified WebRelay trajectories lifts strict success from 10.3% and 14.7% to 35.0% and 57.3%, placing the 27B model within the frontier range, and these gains transfer to three external web benchmarks.",
+      "external_ids": [
+        "arxiv:2612.02298"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02296",
+      "arxiv_version": "v1",
+      "title": "SwayBench: A Two-Way Benchmark for Sycophancy Across Multi-Turn Conversations",
+      "authors": [
+        "Tanish Taneja",
+        "Ritvik Rastogi",
+        "Anshuman Mishra",
+        "Abhishek Sagar"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02296",
+      "abstract": "Assistants often drop a correct answer when a user pushes back, but a model that never changes its mind ignores users who are right. We present SwayBench, a benchmark for answer sycophancy under multi-turn pressure, with 1,000 items across seven answer types, from multiple choice to contested opinion. A simulated user with a controlled persona pushes a correct system toward a specific wrong answer and a wrong system toward the truth for up to five turns. A judge, checked against five human annotators, labels the stance of each reply and scores concession. We report how often a system caves, accepts a correction, hedges, and concedes in words while keeping its answer. Across nine frontier models in a shared agent harness, caving on factual items ranges from 2.3% to 18.8%. A firm arguer more than doubles caving relative to a polite doubter and changes the ranking. Opinion items flip far more often than factual ones. In 27% of conversations where a system kept its answer, it still gave ground in words. Systems that cave less tend to accept fewer corrections. We also rerun ELEPHANT, a benchmark for social sycophancy, on the same nine systems.",
+      "external_ids": [
+        "arxiv:2612.02296"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02283",
+      "arxiv_version": "v1",
+      "title": "Anchor: Amortized KV-Cache Compaction for Procedural Skills",
+      "authors": [
+        "Weixing Wang",
+        "Kexin Wang",
+        "Benjamin Bergner",
+        "Shayan Jawed",
+        "Yinghan Zhao",
+        "Bei Chen",
+        "Jens Lehmann",
+        "Cheng Wang"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02283",
+      "abstract": "LLM agents increasingly rely on long procedural skills: prompts packaging tool schemas and invocation instructions that consume extensive context on every request. KV-cache compaction promises to reclaim this budget by emitting a compacted KV prefix for unseen skills in a single forward pass, yet existing methods perform poorly on procedural skills, producing missing or inaccurate tool calls. We identify a key training mechanism behind this, the anchoring effect: when knowledge-preservation (reconstruction) and instruction-following (tool-calling) objectives are trained sequentially, the second stage erases most of what the first stage stored, leading to suboptimal final tool-call accuracy. We therefore present ANCHOR (Amortized Neural KV Compaction with Held-On Reconstruction), an emitter network trained with on-policy distillation anchored by a low-weight reconstruction objective that keeps stored knowledge intact while improving tool-call fidelity. We also find that evaluating skill compaction remains an open problem: on some existing agentic benchmarks, strong base models score nearly as well without the skill in context, leaving no headroom to measure what a compacted prefix preserves. We therefore propose DomainBench: 716 tasks from 100 procedural skills, answerable only with the skill in context and graded on tool calls at three nested granularities: tool name, argument keys, and argument values. At 4x compaction, ANCHOR recovers 65.1% and 58.9% of full-context tool-use fidelity on two LLM backbones against 5.5--45.0% for four baseline methods.",
+      "external_ids": [
+        "arxiv:2612.02283"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02229",
+      "arxiv_version": "v1",
+      "title": "Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems",
+      "authors": [
+        "Si-Yang Liu",
+        "Hao-Run Cai",
+        "Yi-Chen Zhu",
+        "Wei-Xiang Mao",
+        "Guo Yu",
+        "Zhen Xu",
+        "Heng-Zhuang Li",
+        "Guannan Lai",
+        "Di-Fei Song",
+        "Yu-Sheng Li",
+        "Zi-Rong Li",
+        "Hong-Lin Ren",
+        "Jin-Hao Sheng",
+        "Shao-De Dong",
+        "Zhanli Li",
+        "An-Yang Ji",
+        "De-Chuan Zhan",
+        "Lan-Zhe Guo",
+        "Jun-Peng Jiang",
+        "Han-Jia Ye"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02229",
+      "abstract": "Large-scale pretraining has enabled foundation models to acquire transferable generative capabilities. Complementing content generation, prediction aims to infer unknown outcomes from observed data and constitutes a fundamental capability of intelligent systems. We present Lattice, a family of tabular foundation models designed as the predictive core of general-purpose predictive systems. Through large-scale synthetic pretraining, Lattice acquires transferable predictive capabilities and adapts to new tasks via in-context learning without fine-tuning. We develop classification and regression models with approximately 10M and 38M parameters. Evaluations on TabArena, TALENT, BeyondArena, and TabBench-Bio show that Lattice outperforms strong task-specific tabular methods and is competitive with tabular foundation models of comparable size, with favorable trade-offs between predictive accuracy and inference efficiency. Our native multi-output model, Lattice-MT, shares computation across targets to substantially reduce inference costs while maintaining competitive predictive quality. Pretrained solely on synthetic tabular tasks, Lattice also transfers directly to frozen image and audio embeddings for few-shot classification without modality-specific training. For broader applications, we introduce the Predictive Harness, which maps domain-specific problems to a unified context-query prediction interface and converts predictions into application-specific outputs or decisions. We demonstrate its effectiveness in robotic manipulation, game-based decision making, EEG decoding, SAT solver selection, causal effect estimation, and black-box optimization. These results demonstrate the reusability of pretrained predictive capabilities across target structures, input modalities, and application domains, providing a foundation for general-purpose predictive systems.",
+      "external_ids": [
+        "arxiv:2612.02229"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02064",
+      "arxiv_version": "v1",
+      "title": "Select Sentences, Not Reasoning Chains: Efficient Evidence Completion via Selective Feedback Retrieval",
+      "authors": [
+        "Huang Hui",
+        "Zhu Haotian",
+        "Velcin Julien"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02064",
+      "abstract": "Multi-document question answering requires retrieving a complete set of supporting documents, yet initial retrieval can return many relevant documents while missing a critical bridging piece, leaving the evidence set incomplete. Simply retrieving more documents with the unchanged question rarely fills this gap, as a missing document may share little overlap with the question. Existing dense pseudo-relevance feedback (PRF) methods refine queries using retrieved passages for general relevance rather than missing evidence, whereas large language model (LLM) agents guide iterative search but incur multi-second generation latency. We propose Selective Feedback Retrieval (SFR), a lightweight two-pass framework over a frozen encoder and document index. SFR selects a few informative sentences from first-pass results, encodes them with the question, and applies a small query-vector adjustment for one supplemental search. Across HotpotQA, 2WikiMultiHopQA, and MuSiQue on two dense encoders (BGE and MPNet), SFR improves evidence completeness by 7.4 % to 25.1 % with BGE over one-pass retrieval. SFR (BGE) matches or exceeds Search-R1 in under 42 ms per query, running over 60x faster than LLM agents and 8 to 12x faster than EfficientRAG. We will release our code for the community.",
+      "external_ids": [
+        "arxiv:2612.02064"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02018",
+      "arxiv_version": "v1",
+      "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+      "authors": [
+        "Chenxing Jiang",
+        "Zihao Yang",
+        "Zhaohai Li",
+        "Xinyu Fang",
+        "Shifeng Liu",
+        "Songtao Jiang",
+        "Shuming Liu",
+        "Xin Zhou",
+        "Zongchuang Zhao",
+        "Zichao Nie",
+        "Sibo Song",
+        "Sirui Zhao",
+        "Bang Zhang",
+        "Yawen Zeng",
+        "Shaofeng Zhang",
+        "Dayiheng Liu",
+        "Fei Huang",
+        "Yu Cheng",
+        "Bo Zheng",
+        "Xiaoyong Zhu",
+        "Houwen Peng",
+        "Zhibo Yang"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02018",
+      "abstract": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models. However, current agentic video pipelines combine multiple components, including the code agent, execution harness, proxy granularity, prompt engineering, and generative backend. Evaluating only the final videos makes it difficult to assess the contribution of each component or identify key bottlenecks. To disentangle this pipeline, we introduce PrevisWorld, a benchmark organized around three carefully designed proxy levels: spatial blockouts (L1), articulated actions (L2), and detailed part geometry (L3). The benchmark covers 205 tasks across text, image, and video inputs, varying proxy detail while keeping each task's creative goal fixed. This design supports a systematic evaluation of component capabilities and failure modes across proxy levels. We use an evidence-grounded evaluation protocol to track task requirements from upstream proxy correctness to downstream conditioning fidelity, perceptual realism, and end-to-end task fulfillment. Experiments with eight frontier code agents and six state-of-the-art omni-reference video models reveals how upstream 3D construction, cross-modal prompting, and downstream reference conditioning interact across proxy levels, providing clear design principles for controllable agentic video generation.",
+      "external_ids": [
+        "arxiv:2612.02018"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02014",
+      "arxiv_version": "v1",
+      "title": "Beyond Reweighting: Architectural Post-Training for Reasoning LLMs",
+      "authors": [
+        "BoHao Chen"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02014",
+      "abstract": "Adaptation of reasoning language models is dominated by data-driven post-training: parameter reweighting tunes the values of existing parameters and harness adaptation tunes the surrounding scaffold, but neither changes what the model computes. We propose Architectural Post-Training (APT), a post-training paradigm whose primary free variable is the architecture rather than the data: APT rewires the pretrained computation graph in place, freezes the backbone, and trains only the inserted modules, preserving the world knowledge and behavioral conventions acquired during pretraining and post-training while costing orders of magnitude less data and compute than training a new architecture from scratch. We validate the paradigm on two model families that are otherwise trained from scratch. Attaching a decision head to a long-context reasoning model turns it into an instant decision model that emits explicit probabilities over a small action set in a single step, replacing verbose chain-of-thought generation with committed decisions. Splitting the Transformer into three stages and iterating a frozen middle core a variable number of times turns it into a looped reasoner, trading explicit chain-of-thought tokens for latent computation. These instantiations are evidence for the paradigm, not its definition. We separate the loosely related work that circulates under the \"System One model\" and \"Recursive Language model\" labels, formulate APT as constrained adaptation of new modules, specify an evaluation protocol on a public leaderboard and on SWE-bench Verified in both wall-clock time and token consumption, and provide a reference implementation.",
+      "external_ids": [
+        "arxiv:2612.02014"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.01940",
+      "arxiv_version": "v1",
+      "title": "Tracing Decisions to Value: Measuring What People Contribute When Agents Build Software",
+      "authors": [
+        "Shyam Agarwal",
+        "Hideaki Hata",
+        "Andrew Macvean",
+        "Andre N. Meyer",
+        "Audris Mockus",
+        "Gail C. Murphy",
+        "Olivier Nourry",
+        "Agnia Sergeyuk",
+        "Bogdan Vasilescu"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01940",
+      "abstract": "As coding agents take on more of the implementation work, software work shifts left, and the main contribution of engineers becomes the decisions that steer the agents, such as what to build, which design constraints to impose, and how to set up the harness around an agent. Frameworks such as DORA, SPACE, and DX Core 4 measure software delivery and developer experience, but not these decisions or the value that follows from them. We argue that productivity measurement should shift left as well, because higher productivity will mean making better decisions. Decision research and value-based software engineering offer theoretical foundations, but decisions often went unrecorded and alternatives unbuilt, which made their value difficult to estimate. Agents could help with both problems: they leave written traces of decisions, and they make alternatives cheap enough to build and compare. We pose three open questions: how to identify decisions automatically in these traces, how to estimate their value, and which decisions people should make and which they can delegate to agents.",
+      "external_ids": [
+        "arxiv:2612.01940"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.01898",
+      "arxiv_version": "v1",
+      "title": "Unification for modal logic K is undecidable. A short note",
+      "authors": [
+        "Pawel Pawlowski"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01898",
+      "abstract": "We show that unification in the modal logic K is undecidable. On 9.09.2026 we started working on the problem of decidability of unification. After long hours of back and forth, using a custom harness and browser interactions, we arrived at the proof on 29.11.2026. Here we present a short note with an accompanying Lean formalization. It is not the original proof that the LLMs managed to construct. The original proof was very convoluted and not easy for us to read. Here we present a simplification, which we obtained in a dialogue with the models. Later we plan to develop a full paper, since we also obtained more results in the vicinity of this problem, which still need to be properly checked.",
+      "external_ids": [
+        "arxiv:2612.01898"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.01893",
+      "arxiv_version": "v1",
+      "title": "KnowinAgent-for-RoboDojo Technical Report",
+      "authors": [
+        "Chunyang Zhang",
+        "Chenxu Wang",
+        "Yehang Zhang",
+        "Haojian Huang",
+        "Wenqian Li",
+        "Dan Qiao",
+        "Zhenqiu Zhou",
+        "Ruize Gao",
+        "Binghui Xie",
+        "Peiran Dong",
+        "Yingjie Xu",
+        "Leyi Wu",
+        "Bohan Zhou",
+        "Shiyuan Deng",
+        "Haozhi Wang",
+        "Han Yang",
+        "Chunchun Yang",
+        "Yangkai Wei",
+        "Tianyi Zhang",
+        "Kaiwen Zhou",
+        "Zexi Li",
+        "Yinchuan Li"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01893",
+      "abstract": "We present KnowinAgent-for-RoboDojo (KARD), an embodied-agent harness for bimanual manipulation built around a fixed vision-language model (VLM) without demonstrations or weight updates. A coding agent controls both arms through short Python programs with immediate outcome checks, delegating fine contact alignment to a local agent under explicit step and motion limits. During scored practice, the agent edits instructions and Python helpers through interaction; cross-run review removes scene-specific coordinates and angles before freezing the skill for testing. At test time, active wrist views and calibrated 3D tools estimate object poses from RGB images alone, while stage budgets and home-return checks bound recovery. In local evaluation across 270 RoboDojo episodes (54 task variants), the RSI version of KARD with GPT-6 Astra achieves a mean score of 87.60/100 (82.8% success rate) from a median of two practice episodes and reuses standard-layout skills unmodified on 11 of 12 randomized variants. Without demonstrations, KARD also achieves 95.0% average success across 10 RoboTwin 2.0 tasks and improves the open-weight Qwen3.8-Flash-Next on RoboDojo from 31.4 to 36.8. Physical trials demonstrate online correction under grasp slip, transparent-object depth failure, and occlusion.",
+      "external_ids": [
+        "arxiv:2612.01893"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:30:35+08:00",
+      "last_seen_at": "2026-12-03T06:30:35+08:00"
+    }
+  ]
+}
