@@ -2,6 +2,649 @@
   "candidates": [
     {
       "source": "arxiv",
+      "arxiv_id": "2612.06322",
+      "arxiv_version": "v1",
+      "title": "Agentic Geometric Perception",
+      "authors": [
+        "Seokju Cho",
+        "Chan Hee Song",
+        "Abhishek Badki",
+        "Hang Su",
+        "Bowen Wen",
+        "Ryo Hachiuma",
+        "Byung-Kwan Lee",
+        "Siyi Chen",
+        "Valts Blukis",
+        "Chiao-An Yang",
+        "Sifei Liu",
+        "Stan Birchfield",
+        "Jan Kautz",
+        "Seungryong Kim",
+        "Yu-Chiang Frank Wang",
+        "Min-Hung Chen"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06322",
+      "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
+      "external_ids": [
+        "arxiv:2612.06322"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06319",
+      "arxiv_version": "v1",
+      "title": "Learning to Learn Experiential Knowledge",
+      "authors": [
+        "Tong Chen",
+        "Teng Xiao",
+        "Mohan Cao",
+        "Chuanyang Jin",
+        "Faeze Brahman",
+        "Akari Asai",
+        "Hannaneh Hajishirzi",
+        "Luke Zettlemoyer"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06319",
+      "abstract": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using a minimal harness that leaves the model free to decide what to retain. Our method, NoteTaker, trains a notebook model that rewrites a persistent notebook after each task, in two stages: SFT on teacher-generated notebook updates, followed by RL on short task streams, where each update receives credit only from the rewards of subsequent tasks it can influence. On 40-task streams from AppWorld, ALFWorld, and MiniGrid, with Qwen3.5-9B solving the tasks, our trained 9B notebook model raises average held-out success from 33.6 to 53.8, outperforming prior memory harnesses paired with the untrained model, as well as several much larger notebook models. These gains also transfer to held-out tools and environments, to trajectories from other task models, to streams longer than those seen in training, and to other benchmarks in most cases. Our analysis shows that our causal accumulated reward learns more efficiently than the trajectory-outcome and next-task rewards used in prior work, since knowledge often pays off several tasks later.",
+      "external_ids": [
+        "arxiv:2612.06319"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06317",
+      "arxiv_version": "v1",
+      "title": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator",
+      "authors": [
+        "Chan Bin Bark",
+        "Yoonil Koo",
+        "Kwang Jun Ahn",
+        "Youngsun Han",
+        "Sangmo Cheon",
+        "Youngseok Kim",
+        "Moon Jip Park"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06317",
+      "abstract": "Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglement would reveal the quantum origin of these effects, yet it has remained an experimental challenge. Here we realize the Hubbard-Holstein model on a superconducting quantum processor. Our circuit enables simultaneous readout of electrons and phonons combined with controllable mid-circuit monitoring of the phonons. We observe the strong mobility suppression of electrons triggered by the entanglement with the phonon cloud. This phonon-induced quantum Zeno effect explains the mass renormalization of the polaron quasiparticle. Mid-circuit measurements of the phonon number act as an effective quantum eraser of the electron position recorded in the phonons and restore the electron mobility, highlighting the quantum nature of the polaron physics. Extending this protocol to half filling, we observe a nonequilibrium crossover between Mott and CDW orders. Mid-circuit phonon-number measurements then melt the CDW correlations. Our work establishes measurement-controlled quantum simulation as a versatile route to harness entanglement and decoherence in many-body fermion-boson systems.",
+      "external_ids": [
+        "arxiv:2612.06317"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06301",
+      "arxiv_version": "v1",
+      "title": "Agentic Policies: A Tutorial",
+      "authors": [
+        "Benjamin A. Christie",
+        "Simon Stepputtis",
+        "Dylan P. Losey"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06301",
+      "abstract": "General-purpose policies are a goal of modern robotics. One route is to train ever-larger robot foundation models on as much robot data as possible, as internet-scale data did for language models. But robot data is scarcer and more expensive than language and vision data. Agentic policies take a different route: they pair an off-the-shelf language or vision-language model with a harness that the designer builds to connect the model to the robot. The model is never trained on the robot or task. Instead, it uses its common-sense reasoning in a closed loop: it decides what to sense or how to move, observes the result, and decides again. This tutorial guides designers who want to build their own agentic policies. We first formalize an agentic policy and the loop it runs. We then identify what the designer must provide: the model, and a harness made of the tools, the prompt, and the runtime. Each component comes with step-by-step code for a minimal implementation on a simulated Push-T task, listed in the manuscript and provided online in interactive form, so readers can build and test their own agentic policy. We then outline three central challenges for more complex agentic policies: (1) grounding the model in the physical world, (2) learning over time without retraining the model, and (3) improving the safety of these black-box systems. For each challenge we show where the agentic policy falls short, extend our Push-T code, and lay out the design decisions and the tensions that remain unresolved. We conclude with next steps for designers, including an interactive website where they can apply agentic policies to simulated robot arms. The accompanying website is available at https://agenticpolicies.org.",
+      "external_ids": [
+        "arxiv:2612.06301"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06285",
+      "arxiv_version": "v1",
+      "title": "FireAnt: Efficient on-device agentic phone control",
+      "authors": [
+        "Amir Jalalirad",
+        "Tribhuvanesh Orekondy",
+        "Aleix Torres-Camps",
+        "Alex Batlle Casellas",
+        "Aleksandr Ermolov",
+        "Arnau Padres Masdemont",
+        "Motasem Alfarra",
+        "Dharmesh Tailor",
+        "Corrado Rainone",
+        "Davide Belli",
+        "Suparna S Nair",
+        "Christos Louizos",
+        "Jordi Ros-Giralt",
+        "Ork de Rooij",
+        "Arash Behboodi",
+        "Bence Major"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06285",
+      "abstract": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: public benchmarks that control include the controlling of real apps don't offer workarounds when those apps only expose GUI as interfacing option. As a result, the strongest available agents for that interface are large vision-language models (LVMs). Attempts at increasing system efficiency start from LVMs as starting point, rather than as a property of the system as a whole. We argue efficiency is instead an end-to-end property of the environment and the agent together, and should be designed for jointly from the outset. We instantiate this view with an API-first framework for agentic phone control, called FireAnt: target applications are mocked as lightweight FastAPI servers rather than full GUI stacks, giving a cheap, scalable substrate for data generation and training; the agent plans and acts exclusively over these structured APIs, never over pixels; and a Portable Action Layer reconciles the interface differences between this mocked training-time environment and the real, on-device target environment, so the same policy deploys to either without retraining. Our harness is also flexible and enables different common agentic functionalities (like context management or safety). Training with the mock environments and the Portable Action Layer, the resulting policy Pareto-dominates the GUI-grounded and frontier general-purpose baselines in success rate versus efficiency on both MobileWorld and MobileGym++, and we show it enables efficient control of real phone applications under the memory and latency constraints of on-device deployment.",
+      "external_ids": [
+        "arxiv:2612.06285"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06258",
+      "arxiv_version": "v1",
+      "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+      "authors": [
+        "Sara Rosenthal",
+        "Siva Sankalp Patel",
+        "Kshitij Fadnis",
+        "Sadhana Kumaravel",
+        "Danish Contractor"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06258",
+      "abstract": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to compare. We analyze 11 IF benchmarks to identify gaps in what they test and instantiate a shared suite of 78 constraint types from the instructions for comparison on a common scale. Reasoning directives and in-context examples are rare, while unsolvable instructions are nearly absent. To address these gaps, we introduce PLAIDEval, a benchmark of 1,450 items in five splits: Base, Reason, ICL, Agentic, and Unsolvable. A synthetic pipeline generates each instruction together with its verifiers and a hardening filter selects the final items. On the 1,300 items outside Unsolvable, the best frontier model scores .37 and the best local model scores .25 STRICT (items passing all verifiers), compared with .70-.95 on existing benchmarks, and models fail most on the gap splits. We release the benchmark and verifiers under the Apache 2.0 license at https://github.com/IBM/PLAIDEval.",
+      "external_ids": [
+        "arxiv:2612.06258"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06252",
+      "arxiv_version": "v1",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "authors": [
+        "Xinyue Zhu",
+        "Shuangyu Xie",
+        "Kaiyuan Chen",
+        "Uksang Yoo",
+        "Yuke Zhu",
+        "Linxi Fan",
+        "Spencer Huang",
+        "Ken Goldberg"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06252",
+      "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
+      "external_ids": [
+        "arxiv:2612.06252"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06237",
+      "arxiv_version": "v1",
+      "title": "QAPT: Question-Aware Path Tracing for Vision-Language Models",
+      "authors": [
+        "Jiahui Fan",
+        "Matthias Nießner"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06237",
+      "abstract": "Vision-language models (VLMs) are widely applied and evaluated on rendered images inside embodied-AI or agentic loops, where they serve as a reward or critic model. Recently, physically based path tracing (PT) is increasingly adopted in such pipelines for higher-fidelity rendering, but at considerable sampling cost, especially for difficult light transports. We observe that a visually satisfying full rendering is not always necessary for a VLM to answer the question, and not all pixels and samples contribute equally to the answer accuracy. We propose QAPT, a question-aware PT pipeline that allocates samples with emphasis on the regions and path components that are most relevant to the question. We first introduce a relevance module that predicts the significance of each pixel and path component to the question, and a budget module that predicts the sampling budget. We allocate the samples according to the question relevance. After that, our renderings allow for a fine-tuned sample-aware VLM that ignores regions without useful samples to answer the question more efficiently and accurately. In evaluations on our controlled synthetic VQA dataset, QAPT achieves higher VLM accuracy than rendering and VLM acceleration baselines, using only 0.8 samples per pixel per frame on average. QAPT enables PT with VLM in the loop at an interactive frame rate ($\\sim$10 frames per second) on an NVIDIA RTX 4090 GPU, with $\\sim$+20/54 p.p. success rates and $\\sim$1.6-2.8$\\times$ end-to-end speedup, compared to other rendering baselines in two agentic scenarios.",
+      "external_ids": [
+        "arxiv:2612.06237"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06202",
+      "arxiv_version": "v1",
+      "title": "Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations",
+      "authors": [
+        "Pantazis Deligiannis",
+        "Rahee Ghosh Peshawaria",
+        "Gabriela Martinez Sanchez",
+        "Galen Hunt"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06202",
+      "abstract": "Code migrations recur as platforms, dependencies, and architectural requirements change, and they are costly in legacy code. When each owning team migrates its own code, teams repeat the same reasoning, implementation, and validation, and the migration is complete only when every team finds time for it among its other work. Coding agents can adapt edits to each codebase, but the user directing a migration must still coordinate their work and review the resulting changes across repositories. We present Compose, an agentic system for centralized coordination of code migrations. A contract derived from the user's instructions records the migration goal and constraints, while coding agents make context-specific edits in each repository. Compose captures each repository's changes and validation evidence, groups recurring edits and clusters related groups for review across repositories, and carries review feedback into later, user-authorized iterations. We evaluated Compose on ten historical open-source migrations and a parser SDK migration across 350 repositories at Microsoft. Six open-source migrations met all core requirements in the first iteration, and review feedback led to completion of the other four. In the SDK migration, 285 repositories passed build and corpus regression checks in the first iteration; two more iterations completed it. The 4,036 edit occurrences formed 11 edit groups.",
+      "external_ids": [
+        "arxiv:2612.06202"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06197",
+      "arxiv_version": "v1",
+      "title": "Pegasus: Probabilistic Performance Guarantees for On-Demand Provisioning of Service Compositions",
+      "authors": [
+        "Boris Sedlak",
+        "Milos Gravara",
+        "Victor Casamayor Pujol",
+        "Stefan Nastic",
+        "Schahram Dustdar"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06197",
+      "abstract": "Service providers commonly need to bound performance goals, such as the probability that tail latency will stay below a threshold. Such guarantees are usually based on extensive benchmarking data, which requires providers to deploy entire applications across various configurations. Moreover, agentic environments, where services are generated, composed, and configured on demand, produce spaces that are too vast for empirical benchmarking. This paper presents Pegasus, a framework that provides end-to-end performance bounds of service compositions, using only isolated service benchmarks. Pegasus learns each service's execution time through a Gaussian Process, extracts a conservative queuing bound according to missing evidence, and composes the services with the arrival process in closed form, at a cost linear in the number of services. On 15 compositions of 3 to 6 services across audio, lidar, and vision applications, Pegasus holds on every composition at a median of 1.97x the measured P95 latency, whereas baselines either fail, or only hold at 4.9x. Pegasus needs about 50 benchmark runs per service for providing a reliable guarantee, and it bounds a 63-service application in roughly 10 s. Thus, Pegasus allows providers to give performance guarantees before deploying a whole service composition.",
+      "external_ids": [
+        "arxiv:2612.06197"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06167",
+      "arxiv_version": "v1",
+      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "authors": [
+        "Anja Surina",
+        "Thomas Foster",
+        "Louis Kirsch",
+        "Edward Hughes"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06167",
+      "abstract": "Recursive self-improvement (RSI) is a feedback loop in which improvements to a system also make it better at producing further improvements. As AI models contribute to the research and engineering behind their successors, measuring the strength of this feedback becomes increasingly important. Attempting to detect RSI by looking for accelerating benchmark performance can be misleading - benchmark improvements do not necessarily isolate changes in a system's ability to produce further improvements. We distinguish two roles of a self-improving agent: the editor making a modification and the target being modified. By comparing initial and self-modified agents as editors of the same targets, we can quantify a model's capability to recursively self-improve. We apply our evaluation method to the self-modification of agent harnesses across five models and three benchmarks. Our results show that self-modification improves validation task performance across all models, but evolved editors do not consistently produce better edits than their initial counterparts, even with explicit selection for editor advantage. They do, however, generate fewer tokens per edit. We revisit apparently conflicting evidence from prior work and find that a simple prompt change substantially narrows the reported advantage of evolved editors. By isolating changes in improving ability, our methodology can inform efforts to understand and steer recursive self-improvement.",
+      "external_ids": [
+        "arxiv:2612.06167"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06166",
+      "arxiv_version": "v1",
+      "title": "Experimentally Determined Anisotropic and Temperature-Dependent Electron-Phonon Coupling in the Weyl Semimetal WTe$_2$",
+      "authors": [
+        "Jinghang Dai",
+        "Han Huang",
+        "Gustavo Alvarez",
+        "Joyce Christiansen-Salameh",
+        "Danrui Ni",
+        "Ahmet Alatas",
+        "Mario Medina",
+        "Carla Slebodnick",
+        "Robert J. Cava",
+        "Zhiting Tian"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06166",
+      "abstract": "Electron-phonon coupling (EPC) gives rise to various interesting phenomena in two-dimensional (2D) transition-metal dichalcogenides (TMDs). While mode-resolved and temperature-dependent EPC matrix elements are crucial for understanding these exotic properties, experimental measurements remain limited due to inherent challenges. In this work, we report experimental measurements of phonon mode-resolved EPC in Weyl semimetal T$_d$-WTe$_2$ by combining inelastic X-ray scattering on high-quality WTe$_2$ crystals at 17K and 297K with first-principles calculations to obtain mode-dependent EPC matrix elements. The EPC matrix elements show strong directional anisotropy and temperature dependence. We attribute this behavior to the temperature-induced Lifshitz transition around 160K, where the shift in chemical potential drastically changes the Fermi surface topology and, consequently, the Lindhard response function. Our thermal conductivity calculations, which only consider phonon-phonon scattering, significantly overestimate the experimental values below the Lifshitz transition temperature, providing additional evidence that strong EPC acts as an important phonon-scattering mechanism at low temperatures. Our findings reveal how the unique temperature-dependent and anisotropic EPC of WTe$_2$ strongly influences low-temperature phonon transport across the Lifshitz transition, establish mode-resolved EPC measurements as a sensitive probe of Fermi-surface topology, and can be harnessed for thermal management and phonon engineering in next-generation quantum and electronic applications.",
+      "external_ids": [
+        "arxiv:2612.06166"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06161",
+      "arxiv_version": "v1",
+      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+      "authors": [
+        "Jonathan Liu",
+        "Alex L. Zhang",
+        "Seth Karten"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06161",
+      "abstract": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game. As a result, we present NetHack+, an upgraded game engine with 17 settings for varying game difficulty, 2.1x the throughput of the NetHack Learning Environment (NLE) at 64 games per thread, and integrations into Gym and Prime Intellect's Verifiers. We accomplish this by refactoring NLE to allow saving and restoring game state, configurable game mechanics, and custom observation and action interfaces embedded in modern LLM harnesses (Prime Agent and Claude Code). We also package a new metric BAL$_{min}$ to reward balanced progression in dungeon depth and experience, motivated by successful human runs and designed to limit rewards for agents that descend without gaining experience. Experimentally, interface improvements and continual harness optimization yield modest gains in BAL$_{min}$, reaching approximately 1.5x baseline performance. To demonstrate the utility of checkpointing, we introduce Prime-Agent-Explore (PAE), an orchestrator-based search algorithm that selects saved checkpoints and guides subsequent exploration. Using 30 attempts with full vision, PAE reaches 11.4% BAL$_{min}$ and 34.7% BAL$_{max}$, improving over the single-life baseline by 8.6x and 3.5x, respectively, and exceeding the best of k independent lives with the same number of attempts by 1.6-2.8x. With fog-of-war, PAE reaches 6.0% BAL$_{min}$ and 30.9% BAL$_{max}$, against 4.0% and 13.2% for the strongest single-life entry on the BALROG leaderboard (GPT-6 Astra). We also evaluate PAE on MiniHack, Crafter, and TextWorld, where it improves over a single attempt on all three and reaches the highest reported score on TextWorld.",
+      "external_ids": [
+        "arxiv:2612.06161"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06106",
+      "arxiv_version": "v1",
+      "title": "PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?",
+      "authors": [
+        "Krishna Upadhyay",
+        "Daniel Liu",
+        "A. B. Siddique",
+        "Umar Farooq"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06106",
+      "abstract": "Software that relies on public-key cryptography must migrate to post-quantum cryptography (PQC). Migration requires changes to how software generates and encodes keys, which algorithms it offers to peers, and how it derives shared secrets and produces signatures. Because systems upgrade at different times, migrated software must remain compatible with peers that still use classical algorithms. We present PQCMigrate-Bench, a benchmark of 22 tasks built from real-world PQC changes in 17 open-source repositories spanning nine programming languages. The tasks include bindings to existing PQC libraries, extensions of protocols and key formats, and protocol redesigns. We evaluate GLM 5.3 Flash and GPT-6.2 Sol under a ReAct-style agentic setup, with hidden tests for grading. GLM 5.3 Flash resolved 50% of the tasks and GPT-6.2 Sol resolved 55%. Each migration task involves several components, such as key generation, key encoding, encapsulation, and protocol handshakes. For error analysis, we evaluate each component separately. GPT-6.2 Sol passed all tests for 67% of the components and GLM 5.3 Flash passed for 57%, and most of this difference lies in key encapsulation and decapsulation. We release the benchmark and agentic harness for future research.",
+      "external_ids": [
+        "arxiv:2612.06106"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06080",
+      "arxiv_version": "v1",
+      "title": "Symmetry-Driven Electrical Control of Majorana Fusion and Braiding via Altermagnetism",
+      "authors": [
+        "Wei Tu",
+        "Richang Huang",
+        "Ziye Zhu",
+        "Xunkai Duan",
+        "Yongliang Hu",
+        "Xianzhang Chen",
+        "Wei Qin",
+        "Zhenyu Zhang",
+        "Tong Zhou"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06080",
+      "abstract": "Fusion and braiding of Majorana zero modes (MZMs) are central to establishing their non-Abelian nature and harnessing it for topological quantum computing. These operations require local control of superconducting topology, commonly achieved by electrically tuning the chemical potential. However, disorder-induced potential inhomogeneities complicate such tuning, while gate voltages often simultaneously modify other parameters governing the topological phase, hindering precise MZM control. Here we reveal how magnetic crystal symmetry provides a distinct route to electrical manipulation of MZMs by controlling the spin splitting itself. Combining symmetry analysis, tight-binding models, and first-principles calculations, we show how an electric field transforms a spin-degenerate antiferromagnet into an altermagnet, allowing for continuous tuning and reversal of its characteristic momentum-alternating spin splitting. Integrating such electric-field-controllable altermagnets into planar Josephson junctions enables electrically driven topological transitions and the emergence of MZMs without an applied Zeeman field. Remarkably, through tailored sequences of local gate voltages, we translate electrical control of spin splitting into spatial control of MZMs, thereby establishing protocols for their fusion and braiding in two-dimensional junction networks. Our findings establish a symmetry-driven control principle for topological superconductivity, bridging electrically tunable altermagnetism and programmable Majorana networks.",
+      "external_ids": [
+        "arxiv:2612.06080"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06023",
+      "arxiv_version": "v1",
+      "title": "SoK: Mapping LLM Agent Guardrails Against Real-World Incidents",
+      "authors": [
+        "Yipu Dou"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06023",
+      "abstract": "Runtime defenses for LLM agents, commonly called guardrails, are usually surveyed by the threat they name. That framing obscures what each mechanism actually inspects and leaves real-world failures outside the comparison. We systematize both guardrails and incidents on a shared grid derived from law: the duties an agent owes its principals under agency law, together with non-waivable interests protected in others under tort, privacy, and computer-misuse law. Because the grid is generated from explicit rules and written exceptions rather than assembled ad hoc, missing cells can be identified systematically and individual vocabulary choices can be disputed at the rule level. A second layer enforces traceability: every assertion links a mechanism or incident to a grid proposition, attaches a verbatim quote from the primary source, and carries a signature distinguishing human adjudication from a named model release. Placing mechanisms (what they decide) and incidents (what they breach) on the same coordinates turns coverage into a direct set difference: any proposition breached by an incident but decided by no runtime mechanism is a traceable coverage gap. On an initial model-pre-labeled corpus of 25 research releases and 28 first-party incident disclosures (328 assertions across 68 coded mechanisms, materials, and incidents), runtime mechanisms decide 27 propositions while incidents breach 52, leaving 39 coverage gaps concentrated in final-reply truthfulness, disclosure, task fulfillment, and third-party or user legal interests such as property, personal data, unauthorized access, and deception.",
+      "external_ids": [
+        "arxiv:2612.06023"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06021",
+      "arxiv_version": "v1",
+      "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+      "authors": [
+        "Yanjiang Guo",
+        "Haodong Yan",
+        "Zhide Zhong",
+        "Tun Ban",
+        "Xiang Ji",
+        "Chenxin Liu",
+        "Yichen Liu",
+        "Qingzhou Lu",
+        "Yibo Ma",
+        "Chengming Shi",
+        "Qingyuan Yang",
+        "Puzhen Yuan",
+        "Shunkai Zhou",
+        "Xiang Zhu",
+        "Haoang Li",
+        "Jianyu Chen"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06021",
+      "abstract": "Robot-use agents (RUAs) have demonstrated strong capabilities in robotic manipulation, yet two major barriers hinder their practical deployment: strong performance often relies on frontier proprietary models, and high inference latency can stretch the completion time of a single task to tens of minutes. As an initial effort toward locally deployable, real-time robot-use agents, we introduce Fast-RUA, an agent based on an open-source model. Our approach makes two key design choices. First, we observe that frontier models often perform extensive spatial reasoning and computation, including calculations involving camera intrinsics, extrinsics, and geometric relationships. We enable the model to directly invoke dedicated 3D perception tools to reduce this burden. Second, while reasoning is critical for strong performance, lengthy reasoning traces introduce substantial latency. We train a Qwen model to reason concisely through supervised fine-tuning (SFT) on expert traces with concise reasoning, followed by reinforcement learning (RL) in simulated environments. Together, the tool harness and concise expert traces shorten rollouts, accelerating RL training, and enable the agent to make tool calls in less than one second. On LIBERO, the Fast-RUA learning curve reaches 88.76\\% after 30 RL updates in about 10 hours, above GPT-6 Astra's 80.6\\% reference. On the held-out RoboLab benchmark, the base model achieves 20.0\\%, and LIBERO RL improves paired zero-shot success from 42.1\\% after SFT to 50.8\\%. Fast-RUA also operates zero-shot in real time on long-horizon, real-world tasks.",
+      "external_ids": [
+        "arxiv:2612.06021"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06015",
+      "arxiv_version": "v1",
+      "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
+      "authors": [
+        "Jiale Liu",
+        "Guanguan Ke",
+        "Shaokun Zhang",
+        "Xinchen Zhang",
+        "Huazheng Wang",
+        "Qingyun Wu"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06015",
+      "abstract": "Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. However, existing benchmarks remain fragmented, mostly testing single-turn shape generation without structural physics or relying on model-based judges. We introduce CADAgentBench, an agentic benchmark for end-to-end mechanical engineering workflows across closed-ended reconstruction and open-ended structural design optimization. Each task provides an interactive sandbox with 3D rendering and an in-loop solver, while an isolated rule-based verifier grades true-scale geometry and unseen load checks. We ground 200 public tasks in real industrial parts and published standards, perturbing dimensions to limit reliance on prior knowledge and verifying task solvability. We benchmark 11 frontier LLM agents, finding that the strongest achieves 75.0% overall and different model families lead two different tracks. Trajectory analysis further reveals that dense drawings remain hard despite 3D rendering, whereas design agents overfit in-loop checks and fail the final judge. These findings provide practical guidance for the broader research community.",
+      "external_ids": [
+        "arxiv:2612.06015"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.05986",
+      "arxiv_version": "v1",
+      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "authors": [
+        "Fan Jiang",
+        "Zhaoxu Sun",
+        "Mengchao Wang",
+        "Ziyu Zhu",
+        "Chiyu Wang",
+        "Yunpeng Zhang",
+        "Xue Zheng",
+        "Wenlin Liu",
+        "Yun Wang",
+        "Junfeng Ni",
+        "Mingju Gao",
+        "Hongyu Pan",
+        "Yilun Chen",
+        "Zhongxu Sun",
+        "Yandan Yang",
+        "Fei Yu",
+        "Zengye Ge",
+        "Mingchao Sun",
+        "Yu Liu",
+        "Yongchang Zhang",
+        "Zhicheng Liu",
+        "Zhe Gao",
+        "Tingbing Xu",
+        "Jiacheng Sui",
+        "Junnan Lai",
+        "Nianfei Fan",
+        "Shufeng Liu",
+        "Yuan Liu",
+        "Fei Lu",
+        "Mu Xu",
+        "Ning Guo"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05986",
+      "abstract": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity. Scaling from 150K to 1.2M samples more than doubles physical reliability for both models, lifting previously near-failing dynamics such as gravity into consistent behavior. At 1.2M, data alone brings both models together on local contact, whereas multi-agent reactions and long-term memory plateau at 5B and are unlocked by Halo-30B, which also surpasses Iris-5B's 1.2M score with 37.5% less data. Sustaining this scaling requires a closed-loop stack across data, training, and live interaction: PhysTracer curates temporally annotated causal events, EventAlign binds local prompts to audiovisual latents across shared context, and physics-guided recursive self-improvement turns rollout failures into targeted training data. At inference, few-step causal distillation and FantasyDecoder stream Halo at 720p and 24 FPS with synchronized audio, while FantasyEvo refines offline prompt harnesses for single-pass live steering. Together, these advances chart a full-stack path toward Reliable Physical Intelligence in worlds where users can anticipate the effects of every action.",
+      "external_ids": [
+        "arxiv:2612.05986"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.05848",
+      "arxiv_version": "v1",
+      "title": "Large Language Models for Computational Social Science",
+      "authors": [
+        "Fengli Xu",
+        "Chenyang Shao",
+        "Lin Chen",
+        "Qingbin Zeng",
+        "Zhilong Chen",
+        "Nicholas Sukiennik",
+        "Jingyi Wang",
+        "Chen Gao",
+        "Huandong Wang",
+        "Jianxun Lian",
+        "Qingguo Meng",
+        "Xing Xie",
+        "Yong Li",
+        "James Evans"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05848",
+      "abstract": "Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses, and evaluators that audit and improve research quality. We analyze recent advances across sociology, political science, psychology, anthropology, economics, and related fields, revealing how LLMs accelerate discovery while creating new methodological paradigms. This transformation arrives as society itself becomes saturated with AI agents--making LLMs both our research tools and authentic research subjects. Yet fundamental challenges persist. LLMs struggle with causal inference, raise urgent ethical concerns about privacy and misinformation, and their ability to reproduce social complexity remains uneven and unproven. We identify critical research directions for harnessing LLMs' potential while addressing their limitations. As AI reshapes human society, understanding this transformation requires the very tools driving it--a recursive challenge that will define the future of social science.",
+      "external_ids": [
+        "arxiv:2612.05848"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:53:23+08:00",
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
+    },
+    {
+      "source": "arxiv",
       "arxiv_id": "2612.04338",
       "arxiv_version": "v1",
       "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
@@ -5632,7 +6275,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-11-18T16:19:52+08:00",
-      "last_seen_at": "2026-11-25T17:40:55+08:00"
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
     },
     {
       "source": "arxiv",
@@ -7576,7 +8219,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-25T17:40:55+08:00"
+      "last_seen_at": "2026-12-05T16:53:23+08:00"
     },
     {
       "source": "arxiv",
@@ -8115,7 +8758,7 @@
     }
   ],
   "last_run": {
-    "at": "2026-12-04T09:51:24+08:00",
+    "at": "2026-12-05T16:53:23+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -8126,11 +8769,11 @@
       "\"LLM agent\" harness",
       "test-time harness evolution"
     ],
-    "fetched": 45,
-    "merged": 16,
-    "new": 16
+    "fetched": 55,
+    "merged": 29,
+    "new": 20
   },
   "schema_version": 1,
   "topic": "agent harness",
-  "updated_at": "2026-12-04T09:51:24+08:00"
+  "updated_at": "2026-12-05T16:53:23+08:00"
 }
