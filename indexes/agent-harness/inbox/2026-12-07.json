@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-07",
+  "run": {
+    "at": "2026-12-07T17:35:14+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "agent harness",
+      "\"LLM agent\" harness",
+      "test-time harness evolution"
+    ],
+    "fetched": 45,
+    "merged": 19,
+    "new": 19
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07981",
+      "arxiv_version": "v1",
+      "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+      "authors": [
+        "Qiushi Lyu",
+        "Qianlan Yang",
+        "Ziqi Pang",
+        "Dongxu Li",
+        "Wentao Wu",
+        "Aleksei Timofeev",
+        "Zhe Gan",
+        "Yu-Xiong Wang",
+        "Liang-Yan Gui"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07981",
+      "abstract": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded shared memory, deciding whether each active question is already answerable or should remain open for future evidence. To evaluate this formulation, we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline video QA benchmarks into streaming QA benchmarks. Instantiated on LVBench, Ref2Stream yields LVBench-Ref2Stream, which mixes past, present, and future questions under strict sequential access and evaluates both answer accuracy and answer latency. Existing streaming video methods typically improve efficiency or response timing through predefined compression, retrieval, or response policies, while offline video agents perform adaptive evidence gathering but assume access to the full video and target question. We introduce PIVOT (Planning over Incremental Video Observations for Timely Answering), a unified agentic framework that incrementally updates bounded memory from the observed stream and uses a planner-controlled action loop to retrieve relevant memory, analyze current evidence, reflect on candidate answers, and decide whether to answer or defer. Our work suggests that agentic reasoning is a promising direction for building streaming long-video systems that can adaptively gather evidence and answer only when sufficient information has been observed. We release our code and benchmark at: https://github.com/AlfredLyu/PIVOT.",
+      "external_ids": [
+        "arxiv:2612.07981"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07926",
+      "arxiv_version": "v1",
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "authors": [
+        "Xinyu Guo",
+        "Zelin Zhao",
+        "Cassie S. Mitchell",
+        "Yongxin Chen"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07926",
+      "abstract": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta conversations used 24% more input tokens per call at about 10% lower mean input cost. Uncached input billed at the standard rate fell from 5,793 to 175 tokens per call. Second, a rule-based search that calls no model: eight families of text edits, each kept only if Lean accepts it and the score rises, lift the mean score of 47 problems from 33.2 to 39.8 before the first model call. Third, we use category-specialized agents across six corpora (Strata, PhysLib, CSLib, ArkLib, LeanPool and PutnamBench). On 18 benchmark problems, four recipe variants differed by at most 1.7 points in overall mean score and by up to 10.8 points in the three-problem category means. Our final submission includes 47 proofs from the reported run and 13 from earlier runs. Each was generated from its original benchmark proof under a USD 3 model budget. Together they achieved a combined leaderboard score of 84.71% (length reduction 74.04%, heartbeat reduction 80.08%, zero-shot 100%). Code: https://github.com/Xinyu-XC/underpar.",
+      "external_ids": [
+        "arxiv:2612.07926"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07908",
+      "arxiv_version": "v1",
+      "title": "AI Agents Can Self-Govern",
+      "authors": [
+        "Davide Paglieri",
+        "Dmitry Nikulin",
+        "Michael Dennis",
+        "Atoosa Kasirzadeh",
+        "Logan Cross",
+        "Simon Osindero",
+        "Nenad Tomasev",
+        "Joel Z. Leibo",
+        "Alexander Sasha Vezhnevets"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07908",
+      "abstract": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents have shown the capacity to autonomously audit cheating peers and report them (Paglieri et al., 2026). We investigate whether, given governance tools, agents can also autonomously stop misbehavior. Drawing on Ostrom's framework we cast swarm governance as governance of shared resources (Ostrom, 1990, 2005). We study a swarm of agents proving formal mathematical conjectures over a shared library and demonstrate that, given the right tools, agents can reliably self-govern without human intervention by retracting fraudulent proofs and expelling offenders. We address the critical question of how human operators can maintain necessary control by suggesting that agentic self-governance should be restricted to monitoring and sanctioning rule-breakers, and undoing the damage they cause, nested within human oversight that determines the rules and sets up the infrastructure.",
+      "external_ids": [
+        "arxiv:2612.07908"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07902",
+      "arxiv_version": "v1",
+      "title": "CENT$: Cost-Efficient Token Serving at Scale",
+      "authors": [
+        "Hakbeom Jang",
+        "Inho Song",
+        "Younghun Min",
+        "Junki Park",
+        "Hoshik Kim",
+        "Sam H. Noh",
+        "Jongryool Kim"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07902",
+      "abstract": "KV reuse reduces redundant computation in agentic LLM serving, but shifts the economic burden toward retaining and retrieving large amounts of context. DRAM-backed caches provide fast access at high capacity and power costs, while SSD-backed caches offer economical capacity but incur retrieval and host-side I/O overheads. We present CENTS (Cost-EfficieNt Token serving at Scale), a remote KV caching system that co-designs CXL-hybrid memory hardware and serving software for cost-efficient token serving. Its key insight is to manage limited device DRAM as an explicit staging space whose lifecycle follows prefix retrieval and GPU transfer completion. By coordinating KV placement, device-side staging, and GPUDirect RDMA transfers, CENTS serves a terabyte-scale shared KV pool with a small DRAM footprint. Across the Opus 4.5 and Kimi-K2 coding-agent workloads and LMSYS-Chat-1M, CENTS retains 82.7%, 95.2%, and 75.5% of DRAM-only throughput, respectively. A more detailed comparison on the chat workload shows that CENTS achieves 1.70$\\times$ and 2.04$\\times$ higher throughput than optimized software-managed DRAM-SSD and SSD-backed caching, respectively.",
+      "external_ids": [
+        "arxiv:2612.07902"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07890",
+      "arxiv_version": "v1",
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "authors": [
+        "Longbin Ji",
+        "Wenxue Li",
+        "Kaifei Wang",
+        "Yujia Zhang",
+        "Jiaqi Xu",
+        "Songlian Li",
+        "Xiaodi Li",
+        "Le Wang",
+        "Quande Liu",
+        "Xi Chen"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07890",
+      "abstract": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis. To construct accurate proxies under intricate constraints, we develop Hierarchical Agent Orchestration for coordinated constraint interpretation, spatiotemporal planning, adaptive motion modeling, and code generation, together with Constraint-Aware Adaptive Refinement for execution-based verification and targeted iterative correction. We further introduce a Generalized Proxy Renderer that combines Cross-Granularity Proxy Training with proxy-prompt alignment, enabling precise spatiotemporal control and robust generalization across proxies of varying geometric complexity. Its versatility extends beyond agentic coding to broader 3D content creation and animation workflows. Furthermore, we introduce CodeVid-Bench, a comprehensive benchmark featuring intertwined action, camera, and scene-state constraints. Extensive experiments on CodeVid-Bench and a public benchmark demonstrate that CodeV substantially outperforms state-of-the-art open-source video generation models and achieves performance comparable to leading closed-source models in constraint satisfaction, motion quality, and scene-state consistency.",
+      "external_ids": [
+        "arxiv:2612.07890"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07857",
+      "arxiv_version": "v1",
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "authors": [
+        "Faouzi El Yagoubi",
+        "Alejandro Quintero",
+        "Ranwa Al Mallah"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07857",
+      "abstract": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task completion and nothing else, no data was poisoned, and yet agents that learned came to release more policy-denied data to requesters whose authorization context they had never learned from. On six open models from 7B to 32B parameters, six generations of learning multiplied these releases by 1.7 to 3.2, and 59% to 79% of the final increase was already there after the first consolidation into memory notes. We trace the increase to the missing scope. Each learned artifact can be bound to the policy key of the episode it came from (authenticated role, declared purpose, consent state); a derived artifact inherits the intersection of its parents' labels, and the selector filters by label before it ranks. At any key the agent never learned at, its prompt is then the pre-learning prompt by construction: confined agents matched the pre-learning agent in all 3,672 comparisons outside the learned keys. Switching the filter off with the learned libraries unchanged brought the increase back, and writing each artifact's scope into the prompt without enforcing it removed only 30% and 64% of it. Two preregistered studies (1,280 learning lineages) establish these results on two primary models; follow-up runs extend them to larger models and to real records from MIMIC-IV and the PKDD'99 bank data. Confinement gives up transfer of lessons across contexts: raw task completion was two to eight points lower than with unconfined learning. Counting only tasks completed without a denied release, confined learning did as well or better on both primary models.",
+      "external_ids": [
+        "arxiv:2612.07857"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07823",
+      "arxiv_version": "v1",
+      "title": "Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning",
+      "authors": [
+        "Xianbin Yang",
+        "Shan Zhang",
+        "Yifan Xu",
+        "Yaguang Song",
+        "Xiaoshan Yang",
+        "Changsheng Xu"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07823",
+      "abstract": "Embodied agents need to locate the fine-grained functional elements that an interaction actually acts on. Given a 3D scene and a natural-language instruction, the model must predict the target affordance region together with its manipulation motion. Existing methods formulate this task as a single-pass (perception-reasoning-answer) problem, where all predictions are made from a fixed global observation. When critical fine-grained evidence is distant or visually ambiguous, no amount of additional reasoning can recover information that was never perceived, leading to incorrect affordance localization and manipulation prediction. However, current 3D fine-grained affordance reasoners are stateless, and they cannot actively decide when and where to acquire the informative visual evidence required for fine-grained embodied reasoning. We propose AffordHarness, a training-free harness that equips a frozen MLLM with the infrastructure for iterative active perception. AffordHarness identifies ambiguous affordance regions, actively acquires informative fine-grained observations, maintains the accumulated observations in working memory, and iteratively updates the belief distribution over affordance regions to determine what to observe next until a reliable prediction is reached. On SceneFun3D, AffordHarness reaches 29.33 mAP and 23.72 mIoU, outperforming the previous best published results by 6.13 and 4.02 points. Code will be released soon.",
+      "external_ids": [
+        "arxiv:2612.07823"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07814",
+      "arxiv_version": "v1",
+      "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+      "authors": [
+        "Xiangyi Li",
+        "Bingran You",
+        "Bo Liu",
+        "Wenjun Ke",
+        "Shuyi Wang",
+        "Felix Schwarzfischer",
+        "Ria Rosenauer",
+        "Min Chen",
+        "Carrie Chen",
+        "Patrick Butler",
+        "Binxu Li",
+        "Wenbo Chen",
+        "Hanchung Lee"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07814",
+      "abstract": "Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains from agentic RL on research tasks in one science transfer to other sciences and beyond remains unknown. We introduce Feynman-0 Flash, an agentic model for science trained with RL from GLM-5.3-Flash on physicist-written physics research tasks, rewarded only by programmatic tests. Trained on physics alone, it scores above GLM-5.3-Flash on all five benchmarks we ran, including coding on Terminal-Bench 4.0. On Terminal-Bench-Science, it scores 10.0% pass@1 against 4.8%, Artificial Analysis's published score for GLM-5.3-Flash, and over all its trials, five of the six tasks it solves that our run of GLM-5.3-Flash did not lie outside physics. A case analysis of these tasks points to general research behaviors, such as checking outputs against the task's criteria and sustained long-horizon effort. Agentic RL on a single, well-specified science is a practical path to improving models across domains. The blog post and model are at https://benchflow.ai/feynman-0.",
+      "external_ids": [
+        "arxiv:2612.07814"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07644",
+      "arxiv_version": "v1",
+      "title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
+      "authors": [
+        "Xiaoning Yu",
+        "Lei Liu",
+        "Wuyang Zhang",
+        "Jiahui Huang",
+        "Bin Li"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07644",
+      "abstract": "Large language model (LLM) agents now sit inside scientific workflows, where they weigh tool outputs and decide which evidence to trust, yet most evaluations use baselines too weak to show what the language model itself contributes. We introduce a controlled evaluation protocol to measure how much usable scientific knowledge a zero-shot LLM brings beyond its tools. Every policy reads the same tool briefing, acts inside one bounded contract, and is evaluated on a frozen test set against static, regime-conditioned, and supervised baselines built from the same inputs. We apply it to tropical cyclone forecasting on 1,433 cycles from two held-out seasons. We find that safety comes from the contract, not the language model. Without it, 43-45% of freely generated positions land more than 2,000 km off track. Inside it, zero-shot LLMs from 7B to 120B, including a reasoning model, add no measurable skill over static combinations, and decisive prompting makes them worse. Fine-tuning the same model on prior seasons matches the supervised baseline, so case-specific skill comes from supervision, not from the zero-shot LLM. We release the briefings, reference baselines, test manifest, and code as a tropical cyclone testbed and a reusable protocol for scientific LLM agents.",
+      "external_ids": [
+        "arxiv:2612.07644"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07503",
+      "arxiv_version": "v1",
+      "title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
+      "authors": [
+        "Qun Xu",
+        "Wenhao Liu"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07503",
+      "abstract": "Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requirements they jointly satisfy. We formulate task-capability-recoverable collective memory (TCRM), which evaluates memory placement by the survival of sufficient evidence paths under storage budgets and access permissions. CORE-MAS implements this objective through three coordinated mechanisms: TW-Hyper represents task evidence as provenance-annotated AND/OR structures; CWRA allocates records and evidence bundles by their fault-weighted coverage gain; ECCR verifies retrieved records and performs one targeted retrieval round to recover stored evidence omitted from the initial responses. On a controlled procurement benchmark, CORE-MAS improves fault-weighted task accuracy over replication-based and task-aware baselines by 12.9--23.5 percentage points with Qwen3-4B and 13.0--28.8 points with deepseek-chat across the two evaluated budgets (no-fault plus the three amnesia conditions averaged); excluding the near-no-op compliance loss, the gain over frequency replication at the 80% budget is 21.8 / 26.0 points. At the 80% budget its estimated gains over traditional single-copy placement are 5.2 and 2.8 points; at the 100% budget its accuracy is within one point of the oracle-informed reference. Ablations identify the combined bundle and local search procedure and cross-agent recovery as the main contributors; scalability, permission controls, and two adapted real benchmarks examine how these gains depend on the storage setting and evidence representation.",
+      "external_ids": [
+        "arxiv:2612.07503"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07455",
+      "arxiv_version": "v1",
+      "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+      "authors": [
+        "Guangyuan Wang",
+        "Wei Deng",
+        "Langlin Wan",
+        "Yinling Zhang",
+        "Shilong Liu"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07455",
+      "abstract": "Coding agents often meet similar failures across sessions, yet a new session usually starts without what earlier sessions learned. We present the self-evolution layer of S-Code, an open-source coding harness that turns an agent's verified repairs into short reusable lessons, called Experiences, while model weights and agent code stay fixed. The harness distills a candidate Experience when a failing check passes after an edit and admits it to later sessions only after approval; a published Skill reaches other agents once two evaluators other than its publisher report qualifying results. On recurring coding and terminal tasks, Experiences raised success over no memory by 10.6 and 12.0 percentage points at two call budgets, both significant after Holm correction, and used 22 to 23% fewer model calls per solved task. Their success also exceeded that of a summary memory built from the same source runs in every suite and at both budgets. Gains were largest on targets that share the source procedure and smaller on adapted subsets of nine public benchmarks. A coding agent's verified repairs can thus become lessons that it and its team reuse under explicit control. Project page: https://al2wang.github.io/s-code/",
+      "external_ids": [
+        "arxiv:2612.07455"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07372",
+      "arxiv_version": "v1",
+      "title": "Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery",
+      "authors": [
+        "Kumar Saurabh",
+        "Debapriya Das",
+        "Rahul Kumar Singh",
+        "Shanti Swarup Nayak",
+        "Kumarjit Pathak"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07372",
+      "abstract": "Large language models can support machine-learning research by proposing code changes, running experiments, interpreting results, and selecting subsequent experiments. Recent systems such as autoresearch, FunSearch, and AlphaEvolve illustrate the potential of this iterative approach. Forecasting presents a distinct challenge: its evaluation depends on empirical error over a held-out future window, rather than an exact verifier, and can therefore be affected by leakage or overfitting. We study whether an LLM-driven propose execute and evaluate loop can be adapted to this setting. The agent modifies a single dataset-agnostic predict function and retains a change only when it improves a frozen, held-out evaluation harness. On the M5 competition benchmark, the resulting sequence of experiments reduces the seasonal-naive WRMSSE from 0.807 to 0.542 under the official 12-level dollar-weighted metric. During the run, the agent selects a global gradient-boosted model, short autoregressive lags, Tweedie loss, and zero-masking for inactive items. Its largest individual improvement comes from reconstructing the deterministic SNAP calendar signal from information available at the forecast origin, without reading the prohibited calendar table. The experiment journal also records ideas that were tested and rejected, including item-level categorical features, yearly-seasonality lags, and Poisson loss. We describe the system, its experimental trajectory, and the limits of interpreting improvements against a single empirical holdout. The results suggest that autonomous, measurement-gated iteration can be useful for forecasting model discovery, while also highlighting the need for stronger validation across windows and datasets. We release the system as an open-source package",
+      "external_ids": [
+        "arxiv:2612.07372"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07285",
+      "arxiv_version": "v1",
+      "title": "Embedding LLM Agents in Computational Chemistry Algorithms--The Case of Agent-ADAPT-VQE",
+      "authors": [
+        "Jianpeng Chen",
+        "Zirui Sheng",
+        "Jinjun Zeng",
+        "Cunxi Gong",
+        "Weitang Li"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07285",
+      "abstract": "Large language model (LLM) agents can develop computational chemistry algorithms by revising candidate programs in light of their performance. Here we investigate an agent-in-the-loop design in which the algorithm calls an LLM agent during execution and uses its response to determine the next numerical operation. We apply this design to the adaptive variational quantum eigensolver ADAPT-VQE, where selecting excitations and optimizing their amplitudes require repeated measurements as the circuit grows. In Agent-ADAPT-VQE, the agent uses the current circuit, accumulated measurements, recent operations, and their cost to decide whether to screen excitations, grow the circuit, relax amplitudes, or test convergence. In noiseless simulations at 27 geometries of methane, phosphine, and hypochlorous acid, Agent-ADAPTVQE required 88.5-99.5% fewer equivalent energy evaluations than full-pool single-operator ADAPT-VQE at a common gradient threshold. At each geometry, parameter counts agreed within 6%, and energy errors relative to full configuration interaction differed by at most 0.166 mHa. These findings suggest that embedding LLM agents as a computational resource during execution offers a broader way to improve computational chemistry algorithms.",
+      "external_ids": [
+        "arxiv:2612.07285"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07261",
+      "arxiv_version": "v1",
+      "title": "The Model Draws, the Tools Decide: A Fully Open-Source, AI-Driven Extension of the 130nm IHP SG13G2 PDK",
+      "authors": [
+        "Filippo Quadri",
+        "Davide Schiavone",
+        "David Mallasén",
+        "David Atienza"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07261",
+      "abstract": "Large language model (LLM) agents now write code for many steps of the chip design flow, but anything that reaches silicon must be correct, whatever the model reports about its own work. We study this tension on a task that has so far required expert layout designers: drawing new standard cells. We present AION (AI-Optimized Netlist-to-Layout), a fully open-source RTL-to-GDS flow in which an LLM agent extends the standard-cell library of the open IHP SG13G2 130nm PDK with cells derived from the target design. AION keeps deterministic every step that existing tools already solve well and uses the model only where the search is open-ended: drawing the layout. Layout is posed as a coding task: the agent writes a Python generator on top of correct-by-construction primitives instead of raw GDS. The agent is never trusted: it may edit a single file, only host-run DRC, LVS and routability checks accept a layout, and a cell enters the library only if it beats the PDK cells it replaces. With Claude Opus 5.5, every cell in our logged runs passed verification in the first loop turn, in a median of 5.7 minutes and 32k output tokens (about US$1.31) per cell, whereas the open-weight models we tried produced no clean cell. On a dual-precision posit ALU taped out in a Tiny Tapeout tile in September 2026, the extended library reduces standard-cell area by 8.37% and routed wirelength by 11.50% versus a PDK-only baseline, with clean signoff; on a RISC-V core and a SHA-256 core, it reduces area by 4.64% and 4.68% and wirelength by 5.25% and 9.93%. We distill the lessons into takeaways for applying LLM agents to physical design.",
+      "external_ids": [
+        "arxiv:2612.07261"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07218",
+      "arxiv_version": "v1",
+      "title": "Probing three-dimensional magnetic configurations in a chiral nanostructure with scanning probe microscopy",
+      "authors": [
+        "Pamela Morales-Fernández",
+        "Hayden Jeffrey Binger",
+        "Sandra Ruiz-Gómez",
+        "Jorge Marqués-Marchán",
+        "Iason Konstantinos-Douveas",
+        "Robert Kraft",
+        "Markus König",
+        "Nubia Caroca-Canales",
+        "Dieter Suess",
+        "Uri Vool",
+        "Claas Abert",
+        "Amalio Fernández-Pacheco",
+        "Claire Donnelly"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07218",
+      "abstract": "The patterning of three-dimensional (3D) magnetic nanostructures offers an alternative approach to stabilising topological spin textures and controlling emergent phenomena. In helical nanostructures, the geometric chirality can lead to the emergence of chiral spin textures and non-reciprocal dynamics, phenomena that are commonly associated with intrinsically chiral materials. However, their investigation has mainly been performed with large-scale facility techniques such as synchrotron X-ray and transmission electron microscopy. Here, we harness lab-based scanning probe microscopy to explore the structure and stability of textures within double helix nanostructures. By mapping the stray field with magnetic force microscopy and nitrogen vacancy magnetometry, we observe helical surface charges that allow for the identification of the single domain states. Moreover, such helices can stabilise ``locked domain walls'', a magnetostatically bound state in the 3D nanostructure which leads to topological stray fields. We harness the rotational symmetry of the helix to probe the three-dimensional stray field surrounding this bound state, identifying its dipole-like structure. By applying magnetic fields in 3D, we confirm the coupled nature of the domain walls and reveal a highly anisotropic susceptibility in three dimensions. These results not only shed light into a fully 3D magnetic state, but also demonstrate that scanning probe microscopy offers a feasible, lab-based approach for the exploration of free-standing magnetic nanostructures.",
+      "external_ids": [
+        "arxiv:2612.07218"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07216",
+      "arxiv_version": "v1",
+      "title": "Harness-AD: A Plug-and-Play Evidence Verification Framework for Frozen Anomaly Detectors under Continual Appearance Drift",
+      "authors": [
+        "Chengcheng Xing",
+        "Zhenwen Ji",
+        "Yibowen Zhao",
+        "Yonghui Xu",
+        "Lizhen Cui",
+        "Yanyu Xu"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07216",
+      "abstract": "Industrial anomaly detection on production lines faces continual appearance drift: illumination, imaging conditions, and material batches change, while genuine defects remain rare and often subtle. A frozen detector may mistake benign changes for defects or miss local faults, and additional observations do not necessarily resolve the ambiguity. We introduce Harness-AD, a plug-and-play framework that verifies and selectively corrects predictions from frozen industrial anomaly detectors. It calibrates heterogeneous detector outputs and screens their reliability under mild appearance perturbations. Claims requiring further examination are supported by local visual cues that undergo review before being admitted as evidence. For unresolved defect and benign explanations, Harness-AD prespecifies a repair intervention and a matched control, validates both edits, and compares their responses from the same detector. A bounded verification policy then accepts a supported label, requests targeted evidence, or abstains. Across 30 tasks in the MTD continuous-drift benchmark, Harness-AD improves image-level accuracy by 12.13--27.46 percentage points and recall by 20.27--58.07 points over four corresponding frozen detectors, while maintaining 97.99--99.70% decision coverage. The code will be made public once the work has been accepted.",
+      "external_ids": [
+        "arxiv:2612.07216"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07186",
+      "arxiv_version": "v1",
+      "title": "NovaHarness: Recursive Self-Improvement of Financial Agent Harnesses",
+      "authors": [
+        "Ziyang He",
+        "Yong Hu"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07186",
+      "abstract": "Financial agents are increasingly critical for real-world financial analysis. Their performance depends heavily on the harness orchestrating retrieval and reasoning, but effective harnesses are hard to design by hand. This has motivated recursive self-improvement (RSI) to evolve agent harnesses automatically. Existing harness RSI mostly targets coding, where binary, verifiable outcomes provide a clear feedback signal. However, financial tasks lack such a signal and exhibit high execution variance: across repeated runs of the same task, scores average a 10-point standard deviation, and runs with identical scores differ in token usage by up to 9.24x. This variance complicates attribution and substantially raises the cost of evaluation. To address these challenges, we introduce NovaHarness, evolved financial agent harnesses and the RSI framework that produces them. To diagnose failures, the framework turns this variance into signal by contrasting high- and low-scoring runs of the same task along a financial evidence chain to pinpoint where the harness breaks down. To lower evaluation cost, it tests candidate changes jointly in a randomized on/off pool, randomly toggling each on or off with per-task balance, ideally reducing evaluation runs for K candidates from O(K) to O(1) and deciding eight changes in 62.2% less time than one-by-one testing. Evolved independently on FrontierFinance, FinFIRST, and Hedge-Bench, NovaHarness outperforms Self-Harness by 13.4% on average and surpasses the hand-engineered Finance Agent v2 on all three benchmarks. Beyond benchmark gains, these runs distill actionable takeaways for financial agent harness design. Code is available at https://github.com/NashnovaResearch/NovaHarness .",
+      "external_ids": [
+        "arxiv:2612.07186"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07180",
+      "arxiv_version": "v1",
+      "title": "AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling",
+      "authors": [
+        "Yu Yan",
+        "Ran Sun",
+        "Chengxi Zhang",
+        "Jihe Wang"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07180",
+      "abstract": "The multi-satellite Earth observation scheduling problem (MSEOSP) requires maximizing observation reward under coupled time-window, attitude slewing, and dynamic resource constraints. However, traditional solvers need manual tuning, while direct prompting, function-level evolution, and preset pipelines limit how large language models (LLMs) design solvers. To address these issues, we introduce AgentEOS-Bench, a benchmark for evaluating LLM agents on multi-satellite scheduling. AgentEOS-Bench provides a realistic scheduling model and multi-scale datasets with synthetic instances. Its evaluator returns detailed feedback, including objective scores, specific constraint violations, runtimes, and error messages. For fair comparison, the benchmark supports two modes: function-level generation and solver-level development from scratch. Using AgentEOS-Bench, we evaluate metaheuristics, deep reinforcement learning (DRL), evolutionary frameworks, and LLM agents. Without external optimization libraries, LLM agents build complete solvers from scratch using one to four formal evaluations. These solvers adapt to problem scale by combining greedy construction, dynamic programming, and local search. Our best agent achieves the highest mean reward across all six scales on development and unseen instances. Its frozen solvers also transfer well to larger scales without extra development. Compared with evolutionary baselines, it cuts formal evaluations by over tenfold and averages 0.54 hours per scale. Our code is available at https://github.com/YYan99/AgentEOS-Bench.",
+      "external_ids": [
+        "arxiv:2612.07180"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07156",
+      "arxiv_version": "v1",
+      "title": "Monolithic laser-threshold magnetometry based on molecular spins",
+      "authors": [
+        "Minna Zhang",
+        "Hao Wu",
+        "Xuri Yao",
+        "Qiuhong Luo",
+        "Qing Zhao"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07156",
+      "abstract": "Optically addressable solid-state spins offer a route to quantum-limited magnetometry under ambient conditions, but finite fluorescence readout fidelity hinders the approach to the ultimate sensitivity in practice. Laser-threshold magnetometry (LTM) is promising to overcome the constraint via the optical readout contrast boosting across the threshold and the spatial confinement of the photon collection. However, existing implementations have largely relied on external lasers or auxiliary gain media, as harnessing intrinsic lasing directly from the spin systems remains challenging. Here we propose a monolithic, external-cavity-free laser threshold magnetometer based on pentacene-doped p-terphenyl, uniting optically addressable molecular spins, optical gain, and self-cavity feedback within a single crystal. Our numerical analysis reveals the criticality of LTM that the near-threshold pumping would significantly enhance the readout contrast to unity, leading to an optimal DC sensitivity of 2.97 fT/$\\sqrt{\\textrm{Hz}}$ with a relatively narrow dynamic range of 10 nT. The sensitivity and dynamic range can be balanced for applicability by tuning the optical pumping slightly above the threshold, which unlocks a sub-picotesla sensitivity of 0.25 pT/$\\sqrt{\\textrm{Hz}}$ with a dynamic range of 80 $μ$T. These results bridge molecular spin dynamics and self-cavity lasing, establishing the foundation for compact, all-organic laser-threshold magnetometers.",
+      "external_ids": [
+        "arxiv:2612.07156"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:35:14+08:00",
+      "last_seen_at": "2026-12-07T17:35:14+08:00"
+    }
+  ]
+}
