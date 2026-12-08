@@ -1,0 +1,523 @@
+{
+  "date": "2026-12-08",
+  "run": {
+    "at": "2026-12-08T19:43:45+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "agent harness",
+      "\"LLM agent\" harness",
+      "test-time harness evolution"
+    ],
+    "fetched": 65,
+    "merged": 35,
+    "new": 17
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11686",
+      "arxiv_version": "v1",
+      "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+      "authors": [
+        "Jiahan Zhang",
+        "Shaoteng Liu",
+        "Tianyu Wang",
+        "Chongjian Ge",
+        "Soo Ye Kim",
+        "Yijun Li",
+        "Yuqian Zhou",
+        "Zhifei Zhang",
+        "Haodong Li",
+        "Zhe Lin",
+        "Anand Bhattad"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11686",
+      "abstract": "4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region of a guidance video to the correct reference. Building on this observation, we introduce WorldBind, a single model for 4D composition that makes this correspondence explicit. Paired RGB and XYZ inputs make this correspondence explicit: RGB provides appearance, while shared world coordinates encoded as colors link guidance videos to reference images. We train the model on monocular videos alone with cross-time reprojection, which renders each guidance frame from content observed at other frames. This removes the copying shortcut and needs no authored controls or paired editing data. At inference, an LLM agent helps users author the 4D scene in Blender. One model performs six tasks, surpasses specialized methods on camera retargeting and motion editing, and outperforms standard fine-tuning with fewer training iterations. Our project website is https://worldbind.github.io/.",
+      "external_ids": [
+        "arxiv:2612.11686"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11674",
+      "arxiv_version": "v1",
+      "title": "Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill",
+      "authors": [
+        "Siran Liu",
+        "Changxu Shao",
+        "Jie Hu",
+        "Qian Cheng",
+        "Guancheng Du",
+        "Weikang Wu",
+        "Donghua Jiang",
+        "Theo Tang",
+        "Haimeng Ren",
+        "Zhonghan Lin",
+        "Chuwen Zhang",
+        "Runzhi Fan",
+        "Shengying Wei",
+        "Haipeng Ming",
+        "Yang Xue",
+        "Wei Liu",
+        "Kai Liu",
+        "Jianchen Zhu"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11674",
+      "abstract": "In agentic LLM serving, most prefills append new tokens to a long, mostly cached context. Sparse attention bounds the work per query, and an FP8 KV cache holds nearly twice as many tokens as a BF16 cache. To preserve model accuracy, the attention still computes in BF16, so every entry it reads must first be converted. Serving systems convert either the whole context before the attention, which suits fresh prefills, or each selected entry once per query, which suits decode. Appends fit neither: on each GPU, an append of up to 2K tokens reads only 5-31% of a 64K-208K-token context, and each entry it reads is selected by about 11 of its queries. They call for late materialization, as in column stores: converting only the entries that a request reads, each once, after the indexer has chosen them. Late materialization pays off only when it is chosen per request and hidden under the attention. We present Sieve, a sparse attention operator that reads an FP8 KV cache, computes in BF16, and chooses per request, on the GPU, whether to convert the union of the selections or the whole context. Sieve hides the conversion in a dedicated warp group of a persistent attention kernel, converts into a buffer of fixed size, and computes its results with any number of its blocks resident. Its output is bitwise identical to whole-context conversion. On the prefill steps of an agentic trace replayed on datacenter GPUs, Sieve is $1.43\\times$ faster than whole-context conversion followed by FlashMLA on the 56% of steps that contain only appends, and $1.32\\times$ faster on average.",
+      "external_ids": [
+        "arxiv:2612.11674"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11637",
+      "arxiv_version": "v1",
+      "title": "A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year",
+      "authors": [
+        "Travis A. O'Brien",
+        "Ben Kravitz",
+        "Paul W. Staten",
+        "David A. Lilien",
+        "Chanh Kieu"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11637",
+      "abstract": "Comprehensive Earth System Models (ESMs) take person-millennia to develop and validate, limiting the variety of models available, incorporation of new science, and adaptation to advances in computing. Deep learning neural network models for weather and climate are being developed to speed up these processes, but they have a long way to go before they are trustworthy. Here we demonstrate the creation of a full-fledged physics-based ESM in less than a year by a small team via targeted, systematic use of agentic AI. We demonstrate that this model can produce seasonal forecasts with skill and run times comparable to existing physics-based models. Agentic ESM development cannot replace large modeling teams, but rather relies on and complements their work, greatly expanding the research and education missions that Earth System Modeling can accomplish.",
+      "external_ids": [
+        "arxiv:2612.11637"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11607",
+      "arxiv_version": "v1",
+      "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
+      "authors": [
+        "Xavier Bellekens"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11607",
+      "abstract": "The emergence of agentic offensive frameworks, i.e., open-source tools which hand the conduct of an intrusion to a large language model, was a remarkable development which, in the second half of 2026, moved from research prototypes to the routine tooling of cyber-criminals and state-linked actors alike. This shift generated a body of reporting which is extremely dispersed and is published by vendors, laboratories, agencies and scanning projects, each utilising its own vocabulary, fingerprints and counting rules. This paper analyses the rise of agentic offensive frameworks and highlights the range of events reported globally, from the first academic field observation of an attacking AI agent (October 2024) to the agency alerts of late November 2026. To this end, we propose a novel timeline of 51 reported events, where each event is categorised by framework and by the type of observation it relies upon. The analysis shows how, following what appeared to be a large gap between a framework being named in public and its appearance in governmental alerts (approximately one year), this interval reduced to approximately five weeks. The analysis further reveals that published counts of exposed consoles for a single framework differ by a factor of eight, as sources disagree on fingerprints, time windows and the inclusion of honeypot consoles, and that whilst reports examining operator infrastructure agree that agents operate at machine tempo with little human direction, the few reports which test the results claimed by the agents find many of them to be unfounded. The analysis proceeds to utilise one framework as a case study to demonstrate the path from the first public report to an agency alert. Finally, we reflect on the impact on defenders and on the cyber-security workforce, and outline the measurements which are still lacking. The timeline is released as an open dataset.",
+      "external_ids": [
+        "arxiv:2612.11607"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11599",
+      "arxiv_version": "v1",
+      "title": "Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries",
+      "authors": [
+        "Wenrui Xu"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11599",
+      "abstract": "LLM agents that use tools increasingly rely on escalation guided by uncertainty to decide when a stronger LLM should replace a base LLM's action. However, uncertainty indicates where intervention may be needed, not whether it will help: replacement may Repair an error, repeat the same failure, preserve a correct action, or Damage it. At explicit tool selection boundaries, uncertainty contains transition information beyond error likelihood. We decompose escalation value into error opportunity, conditional Repair rate among base errors, conditional Damage rate among base-correct decisions, and the resulting Repair minus Damage Net mass. With LoTIS (Logit-based Tool-selection Intrinsic Signal), a set of four boundary measures derived from logits, we examine three base LLMs and two strong LLMs across three agent tool selection benchmarks. Regions of high uncertainty contain more base errors, and those errors have higher",
+      "external_ids": [
+        "arxiv:2612.11599"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11592",
+      "arxiv_version": "v1",
+      "title": "LLM agents refine a single-site water model",
+      "authors": [
+        "Alexander Zhao",
+        "Achuth Chandrasekhar",
+        "Dariush M. Heiranian",
+        "Amir Barati Farimani"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11592",
+      "abstract": "Automated fitting can tune the parameters of an interatomic potential, but changing its functional form requires diagnosing why a model fails. We report a proof of concept in which large language model (LLM) agents refine the single-site mW water potential through repeated cycles of proposal, molecular dynamics testing, diagnosis and model freezing, with humans approving each launch. Starting from a polynomial representation of mW, the agents added a coordination embedding and flexible radial terms for pairwise interactions, then pursued a remaining thermal-response error through coefficient optimization, independent agent reviews and falsification tests. The resulting model, LLM-mW, retains the accuracy of mW for ambient structure and energetics, with the density at 298 K within 0.1% of water, the enthalpy of vaporization within 1.2% and a slightly lower radial distribution function error. It gives an isothermal compressibility of $46.4\\times10^{-6}$ bar$^{-1}$ at 298 K, against 45.3 for water and 19.5 for mW, exhibiting a substantial improvement over the original mW model. Among properties never used in fitting, it places the density maximum at 278.5 K, against 277 K for water and below 253 K for mW, predicts the density at 1000 bar within 0.3%, and gives an ice I$_h$ density of 0.916 g cm$^{-3}$, against 0.917 for ice and 0.979 for mW. The agents attributed the remaining expansion error to the thermal-pressure coefficient, which is 4.3 bar K$^{-1}$ in LLM-mW and 5.7 bar K$^{-1}$ in water. A targeted change to three coefficients did not address this deficit. LLM-mW overestimates the melting temperature by about 20 K, with an entropy of melting 17% below experiment, and has a self-diffusion coefficient 2.2 times that of water. We document the agents' decisions, their errors, the human interventions and the computational cost.",
+      "external_ids": [
+        "arxiv:2612.11592"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11570",
+      "arxiv_version": "v1",
+      "title": "PartBloom: Structure First, Detail Blooms",
+      "authors": [
+        "Yuanbo Lyu",
+        "Zhiheng Li",
+        "Saining Zhang",
+        "Junhao Chen",
+        "Hao Zhao"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11570",
+      "abstract": "Generating high-quality 3D assets with explicit part structure from a single image remains challenging. Existing part-aware generation and decomposition methods often require subsequent completion to recover hidden part geometry or exhibit limited generalization across diverse object structures. Recent advances in agentic 3D modeling enable flexible semantic decomposition and structural planning, but generating detailed geometry and high-fidelity appearance through programmatic operations remains challenging. We introduce PartBloom, a framework that combines the structural reasoning of an LLM agent with pretrained 3D generative priors. The agent plans semantic parts and constructs coarse geometry through programmable voxel operations, iteratively reviewing and repairing the results using visual feedback. A generative refinement stage then enriches geometry and appearance while preserving part identities and structure, followed by fused decoding into separate, closed part meshes. Extensive experiments demonstrate that PartBloom achieves strong part-level structural accuracy while preserving the visual fidelity of the underlying 3D generative model.",
+      "external_ids": [
+        "arxiv:2612.11570"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11419",
+      "arxiv_version": "v1",
+      "title": "Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover",
+      "authors": [
+        "Abhishek Malvankar",
+        "Paul Castro"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11419",
+      "abstract": "A serving engine stores a KV cache for each prompt. It reuses the cache of an earlier prompt up to the first token that differs. Agents lose this reuse in two ways. The agent rewrites text it sent earlier, or the engine removes old cache entries when memory is full. We call these losses rewrites and eviction. We measured both losses on the production Claude Code traces that llm-d's benchmarks replay and on other public agent traces. We surveyed the default context management of 19 agent harnesses in source. Production traffic is almost append-only. Each new prompt is usually the previous prompt plus new text, and the remaining losses come from specific agent behaviors. Rewrites and eviction respond differently to cache size. A rewrite breaks reuse even when the cache is unlimited. When the cache is no larger than one node's memory, most misses are evictions. The serving layer can recover a large part of both losses. Our history stabilizer batches an agent's history rewrites, without changing the agent. Alone, it cuts prefill per call by 40% on 100 live SWE-bench tasks, with no measurable change in task success. A residency scheduler keeps an agent's KV cache in memory across tool calls. When both run together, the stabilizer removes 38% of the prefill that the scheduler still leaves, on replays of real agent sessions. We built the history stabilizer and a rewriter for differently spelled tool schemas, both as plugins for the llm-d router.",
+      "external_ids": [
+        "arxiv:2612.11419"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11377",
+      "arxiv_version": "v1",
+      "title": "A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform",
+      "authors": [
+        "Elias Grünewald",
+        "Louis Agha-Mir-Salim",
+        "Anna Brabeck",
+        "Stefanie Schreiter",
+        "Felix Balzer"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11377",
+      "abstract": "Consumer wearables produce continuous physiological time series, yet clinicians rarely consult them, since exploring the data requires dashboards or query languages outside the systems used at the point of care. We present an integration layer that makes wearable data queryable in natural language from within the clinical workflow. An open-source agent platform orchestrates a tool-calling large language model (LLM) that accesses a cloud-native wearable analytics platform exclusively through a narrow connector based on the Model Context Protocol, which exposes patient lookup and windowed time-series aggregation. Data sovereignty is ensured by running inference with open-weight models hosted either on the platform's Kubernetes cluster or on the institution's HPC infrastructure. Both environments are operated on-premises within the hospital, ensuring that no patient data leaves the institutional infrastructure. All components are open source. We describe the architecture, report on a functional end-to-end validation, and outline the integration with a patient data management system, to be evaluated in a registered clinical study in psychiatry.",
+      "external_ids": [
+        "arxiv:2612.11377"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11364",
+      "arxiv_version": "v1",
+      "title": "Callboard: Agent-Assisted Venue Recommendation, Publication Planning and Deadline Tracking",
+      "authors": [
+        "Fabian Lukassen",
+        "Christoph Weisser"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11364",
+      "abstract": "Researchers choose publication venues, plan fallback options and track submission deadlines by hand, often before the dates of the next edition are announced. Callboard is an open-source web application that supports all three steps. Researchers describe their work, upload a draft or paste a paper link, and see the journals and conferences where similar recent papers appeared. For a specific manuscript, a project workspace estimates the probability of acceptance at each candidate outlet with a Bayesian credible interval. The workspace compares venue reputation, deadlines and review duration, and builds sequential submission plans with an in-app agent that uses a large language model (LLM). Researchers follow chosen venues on a personal board and receive upcoming conference deadlines in an iCalendar feed. A shared catalogue stores each key date as confirmed or estimated. A deterministic rule projects the next cycle of a conference, and an LLM agent in the background checks official pages and logs every change publicly. The code is available under the MIT licence at https://github.com/fabian-lu/callboard.",
+      "external_ids": [
+        "arxiv:2612.11364"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11226",
+      "arxiv_version": "v1",
+      "title": "ELLSA-Bench: Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction",
+      "authors": [
+        "Renrui Zhang",
+        "Siyin Wang",
+        "Lei Ding",
+        "Siyuan Hou",
+        "Jun Wang",
+        "Chao Zhang"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11226",
+      "abstract": "Real-world human-robot interaction is inherently continuous, multimodal and situated: robots must perceive, communicate and act while coordinating with humans and the surrounding environment. Despite rapid progress in embodied models, few support real-time omnimodal interaction, while existing benchmarks lack closed-loop settings that jointly evaluate these capabilities. We introduce ELLSA-Bench, a closed-loop benchmark for naturalistic omnimodal human-scene-robot interaction in simulated environments. ELLSA-Bench explicitly models human behaviors through speech, body motion, gestures and lip movements, and evaluates robots across audio-visual perception, spoken communication and physical action. It comprises 40 atomic scenarios across four families and three interaction levels, covering audiovisual grounding, human-robot collaboration, concurrent communication and action and interruption-aware interaction. To capture the continuous nature of real-world interaction, we incorporate full-duplex tasks requiring robots to listen and observe while speaking and acting. For evaluation, an LLM planner is used to generate scene-grounded interaction plans and synthesize temporally coordinated dialogue, human behaviors and robot actions for scalable naturalistic interaction generation. Finally, we introduce two complementary baselines for full-duplex interaction: a streaming end-to-end audio-visual-action model and an asynchronous agent-based framework, Robo-Harness. Experimental results show that current models can perform visual perception, speech interaction and action execution, yet struggle to coordinate these modalities during interaction.",
+      "external_ids": [
+        "arxiv:2612.11226"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11205",
+      "arxiv_version": "v1",
+      "title": "SAIL-RL: Supervising Diffusion Reinforcement Learning with Agents in the Loop",
+      "authors": [
+        "Junyi Wu",
+        "Yuchao Gu",
+        "Junyu Chen",
+        "Wenhang Ge",
+        "Song Han",
+        "Han Cai"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11205",
+      "abstract": "Diffusion reinforcement learning (RL) improves image generation during post-training by using reward feedback to correct generation errors and enhance visual quality. Prior work has largely focused on reward models and optimization algorithms, while often relying on fixed, handcrafted training prompts and scoring criteria. Static supervision falls behind when training tasks no longer expose the model's errors or rubrics fail to distinguish them. To bridge this gap, we introduce SAIL-RL, a training-time harness for diffusion RL that uses rollout feedback to adapt training prompts and rubrics to the model's evolving weaknesses. To achieve this, SAIL-RL co-evolves Prompt Skills and Rubric Skills, reusable strategies for task construction and evaluation. The agent reviews groups of generated images alongside their question-level scores to decide which requirements future prompts should emphasize and which errors their rubrics should penalize. Experiments on FLUX.2 and Z-Image show that SAIL-RL consistently outperforms RL with fixed, handcrafted prompts and rubrics throughout training. With the same RL optimization algorithm, SAIL-RL achieves higher final scores on FLUX.2 than fixed supervision on both CVTG word accuracy (59.53 vs. 41.73) and GenEval2 GM (39.92 vs. 36.10), highlighting the potential of incorporating agents into the RL post-training loop.",
+      "external_ids": [
+        "arxiv:2612.11205"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11187",
+      "arxiv_version": "v1",
+      "title": "Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs",
+      "authors": [
+        "Xiang Zheng",
+        "Ning Xu"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11187",
+      "abstract": "Pretrained AI weather models rival numerical weather prediction on medium-range forecasts, yet long autoregressive rollouts can drift seasonally, weaken ageostrophic circulations, damp small-scale kinetic energy, or blow up. Retraining with physical losses is costly, and gradient fine-tuning with practical short-horizon backpropagation struggles to suppress slow drift. We introduce Physics-Guided Mechanistic Weight Editing, realized by Weight-Space Programming (), a backpropagation-free framework in which LLM agents localize and repair dynamical mismatches inside frozen models. Using linear probes and controlled forward perturbations on interior activations, builds compact edits that are screened against ERA5 interannual variability, WeatherBench 2 short-range skill, and constant-twin shortcut checks. On held-out 2020 data, reduces the annual climate errors of SFNO and Pangu-Weather by up to 76% and their storm-track variance error by up to 85%, and extends the stable rollout of FourCastNet from 7.9 to 101.6 days, while lowering the mean day-5 RMSE of all three models. Ablations show that the agents' structure keeps gradient-trained modules stable and skilful, whereas generic adapters either diverge or trade short-range skill for stability, and that a closed-form write-back fitted to the short-range target alone is less consistent over the year. Code is available at github.com/AGI-2030/WSP-Weather.",
+      "external_ids": [
+        "arxiv:2612.11187"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11154",
+      "arxiv_version": "v1",
+      "title": "Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning",
+      "authors": [
+        "Yuji Wang",
+        "Jilin Yu",
+        "Xiaoyu Wang",
+        "Tianrui Zhu",
+        "Jiajun Dong",
+        "Teng Hu",
+        "Yi Liu",
+        "Dianhai Yu",
+        "Yansong Tang"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11154",
+      "abstract": "Existing Tool-Integrated Visual Reasoning (TIVR) systems predominantly adopt a single-agent ReAct paradigm, where reasoning history, intermediate visual observations, and tool execution traces accumulate within a shared context window. As user queries become more complicated, this increasingly cluttered context degrades planning efficiency and limits scalability on complicated visual reasoning tasks. We present \\textbf{SAGE}, a unified agentic harness for scalable TIVR through \\emph{skill-routed agentic delegation}. SAGE dynamically decomposes complex tasks into localized subtasks and delegates them to transient subagents operating in isolated contexts. Beyond routing task instructions, the orchestrator additionally dispatches reusable procedural skills that encapsulate effective tool-use strategies, enabling subagents to perform efficient visual reasoning without repeatedly reconstructing execution procedures. To support this architecture, we develop an automatic orchestration data engine for training the orchestrator and a trajectory-driven pipeline for constructing reusable visual skills. Extensive experiments across ten challenging visual reasoning benchmark settings demonstrate that SAGE achieves leading or competitive performance, while its context-isolated architecture provides better separation of global planning and local execution contexts. Our results show that skill-routed delegation provides an effective and scalable paradigm for complex tool-integrated visual reasoning.",
+      "external_ids": [
+        "arxiv:2612.11154"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11103",
+      "arxiv_version": "v1",
+      "title": "RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design",
+      "authors": [
+        "Dongzhan Zhou",
+        "Xinchi Zhou",
+        "Ming Yang",
+        "Gang Wu",
+        "Wanli Ouyang",
+        "Weinan Zhang"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11103",
+      "abstract": "Robot-use agents (RUAs) built on large language models solve diverse manipulation tasks without task-specific training, but remain too slow for practical deployment: a single episode often takes tens of minutes, with roughly 80% of total time spent in single-stream token decoding. Optimizing the agent harness alone cannot deliver deployable speed without dedicated low-latency serving. We therefore co-design both the accelerator and the agent harness around this memory-bandwidth bottleneck. On the chip side, we design RUAcc-3D, a realizable 3D-stacked accelerator placing DRAM directly above 128 cores (64 TB/s), paired with co-designed kernels that sustain over 96% of 3D DRAM bandwidth in decode and up to 67.8% whole-chip Tensor MFU in prefill; in architectural simulation, it decodes one stream at about 3,300 tokens per second across contexts up to 640K tokens and retains 85% of its decode speed at one third of its compute-clock frequency. Because decode still dominates on RUAcc-3D, we pair it with a general, stateless tool layer that computes geometry from public observations, refuses unsafe or unreachable actions before execution, and stabilizes low-level motion inside the executor. Evaluated on open-weight DeepSeek-V4.1-Flash, the tool layer raises RoboDojo leaderboard success rate from 11.1% to 29.4% while cutting decode tokens per success by 65%. Combined with RUAcc-3D, inference time per successful task drops on RoboDojo from about 160 minutes on the official API to about 8 minutes on RUAcc-3D and under 3 minutes with the tool layer (56.4x total speedup), and on LIBERO-Pro from about 11 minutes to under half a minute (22.2x total speedup).",
+      "external_ids": [
+        "arxiv:2612.11103"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11081",
+      "arxiv_version": "v1",
+      "title": "SHARD: Sub-Transformer Harnessing for Adaptive Resource-Aware Deployment",
+      "authors": [
+        "Sudaksh Kalra",
+        "Rob Bieman",
+        "Dolly Sapra"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11081",
+      "abstract": "Edge AI systems must deliver on-device inference under strict latency, energy, and memory constraints while adapting to dynamically varying resource budgets at runtime. Vision Transformers (ViTs) achieve state-of-the-art accuracy, but their fixed compute and memory demands hinder edge deployment. We propose SHARD, a sub-transformer harnessing framework that converts a pretrained ViT into a hierarchy of nested sub-transformers for resource-aware adaptive inference. SHARD introduces Head-Aware Sharding, which preserves all attention heads while proportionally scaling their embedding subspaces, maximizing parameter sharing without accuracy degradation. A complementary Delta Runtime Manager enables low-overhead transitions between configurations via incremental parameter loading. On NVIDIA Jetson Orin, SHARD achieves up to 2x faster inference and 65% lower energy per inference than existing approaches, while achieving a more favorable accuracy-FLOPs Pareto frontier.",
+      "external_ids": [
+        "arxiv:2612.11081"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    },
+    {
+      "source": "semanticscholar",
+      "arxiv_id": "2611.01112",
+      "doi": "",
+      "title": "Auriga Technical Report: A Task-Agnostic Agent Harness for Zero-Shot Embodied Manipulation",
+      "authors": [
+        "Cheng-Cheng Wang",
+        "Yuheng Shi",
+        "Siyu Xu",
+        "Yu-Tong Wang",
+        "Jin-Jing Zhao",
+        "Cheng-Hao Xia",
+        "Jin-Qi Liao",
+        "Jian-Kun Peng",
+        "Li-Gong Bi",
+        "Yue-Chuan Ma",
+        "Jia-Qi Liu",
+        "Wen-Bo Wang",
+        "Zi-Jian Wang",
+        "Yue-Min Wu",
+        "Min-Jing Dong",
+        "Xiu Su",
+        "Tao Huang",
+        "Jian-Yuan Guo",
+        "Cheng-Bin Du",
+        "Yun-Ke Wang",
+        "Chang Xu"
+      ],
+      "published": "2026-10-31",
+      "url": "https://arxiv.org/abs/2611.01112",
+      "abstract": "Vision-language models can interpret instructions and plan manipulation tasks, yet struggle when acting directly as robot policies. On RoboDojo, a large planning-execution gap separates high-level task decisions from physical execution: removing arm execution raises GPT-6 Astra's success rate from 22.5% under the reference control interface to 76.2%. We present Auriga, a task-agnostic agent harness that closes 68.3% of this gap in zero-shot manipulation without target-task trials or resets. In Auriga, the model makes all task decisions over an explicit task belief and acts through either direct tool calls or synthesized multi-step Python programs, while the harness supplies calibrated 3D measurements, finger-referenced dual-arm control, and a single admission gateway to the robot. Before motion, the model inspects a visual trajectory preview while simulation is paused; during execution, the harness checks declared stage tolerances and grasp bounds, stopping the robot on divergence and returning the measured discrepancy for in-place recovery. Developed across 13 cross-task capability iterations and frozen for evaluation, Auriga ranks first on the RoboDojo leaderboard with a 57.7% success rate (64.0 Score), more than doubling the reference harness on the same model, and remains first under scene randomization while learned policies drop by up to 33.9%. On RoboCasa365, the same frozen harness reaches a 73.2% success rate, outperforming VLA-assisted agents by up to 23.1% on composite tasks. Project page: https://auriga.stelledge.com/ Code: https://github.com/lose4578/Auriga",
+      "external_ids": [
+        "s2:7a4636a9c4d89b5162f3958d4e0748be75b4f685",
+        "arxiv:2611.01112"
+      ],
+      "sources": [
+        "semanticscholar"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:43:45+08:00",
+      "last_seen_at": "2026-12-08T19:43:45+08:00"
+    }
+  ]
+}
