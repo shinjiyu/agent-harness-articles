@@ -1,0 +1,748 @@
+{
+  "date": "2026-12-14",
+  "run": {
+    "at": "2026-12-14T23:22:27+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "agent harness",
+      "\"LLM agent\" harness",
+      "test-time harness evolution"
+    ],
+    "fetched": 65,
+    "merged": 40,
+    "new": 20
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.19034",
+      "arxiv_version": "v1",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "authors": [
+        "Sara Pieri",
+        "Paul Pacaud",
+        "Josef Sivic",
+        "Shizhe Chen",
+        "Cordelia Schmid"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.19034",
+      "abstract": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.",
+      "external_ids": [
+        "arxiv:2612.19034"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.19032",
+      "arxiv_version": "v1",
+      "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+      "authors": [
+        "Juncheng Mu",
+        "Chengyu Bai",
+        "Longfei Li",
+        "Chenxiao Zhang",
+        "Youliang Zhang",
+        "Shaoting Qiao",
+        "Heyuan Yao",
+        "Hao Luo",
+        "Zhilong Zhang",
+        "Guanghao Li",
+        "Shanghang Zhang",
+        "Boyi Li",
+        "Huazhe Xu",
+        "Qian Wang"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.19032",
+      "abstract": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.",
+      "external_ids": [
+        "arxiv:2612.19032"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.19026",
+      "arxiv_version": "v1",
+      "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+      "authors": [
+        "Dheeraj Vattikonda",
+        "Michael Noukhovitch",
+        "Haolun Wu",
+        "Quan Shi",
+        "Aaron Courville",
+        "Christopher Pal",
+        "Siva Reddy",
+        "Laurent Charlin",
+        "Victor Barres",
+        "Emiliano Penaloza"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.19026",
+      "abstract": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not enough. Outcomes depend on how well agents satisfy the preferences and constraints of multiple entities with competing objectives. In this work, we introduce A$τ$A, a benchmark for multi-agent interaction in agentic economies, in which both users and providers navigate markets through autonomous agents. We evaluate user and provider utility in both symmetric (the same model represents users and providers) and asymmetric (different models represent the two sides) settings, studying how model choice, resource availability, and coordination affect the resulting Pareto trade-offs. Our results show that high booking rates do not necessarily translate into good outcomes for both sides. Even strong models leave substantial room to improve joint outcomes, revealing limitations that evaluations focused on task completion alone do not capture.",
+      "external_ids": [
+        "arxiv:2612.19026"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.19022",
+      "arxiv_version": "v1",
+      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+      "authors": [
+        "Guoyue Xu",
+        "Renzheng Zhang",
+        "Yuhan Liu",
+        "Sobin Alosious",
+        "Mengzhao Jia",
+        "Zehong Wang",
+        "Qian Ouyang",
+        "Yanfang Ye",
+        "Meng Jiang",
+        "Tengfei Luo"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.19022",
+      "abstract": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earlier rounds, mimicking what a domain expert would do. In each round, the agent defines a candidate polymer family with a substructure query and selects a batch of polymers ranked by a graph neural network (GNN) trained on MD data. It then revises its search from categorical MD outcomes, which indicate whether each result is above, near, or below a set target. We ran two independent campaigns, each with four thermal-conductivity targets from 0.45 to 0.60 W/(m K) and a budget of 80 MD evaluations. The agent cleared all four targets with 27 and 30 evaluations, respectively. In the first campaign, it explored aramids in all three rounds, and 12 of its 27 candidates were at or above 0.45 W/(m K), whereas none of 30 randomly selected polymers was. In the second, it explored para-aramids for three rounds without clearing 0.50 W/(m K), then switched to rigid-rod polyimides and cleared the remaining targets in one round. As a control for this switch, we continued down the GNN ranking of the para-aramid family without the agent. None of the 26 further candidates cleared the 0.55 W/(m K) target. Because the harness recorded each query, batch, and rationale before MD, the record shows how the agent made these search decisions.",
+      "external_ids": [
+        "arxiv:2612.19022"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.19018",
+      "arxiv_version": "v1",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "authors": [
+        "João Viterbo Vieira",
+        "José P. Carvalho",
+        "A. Pedro Aguiar"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
+      "external_ids": [
+        "arxiv:2612.19018"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18991",
+      "arxiv_version": "v1",
+      "title": "The OpenPhysics Research Environment",
+      "authors": [
+        "Ruben Monten",
+        "Richard M. Myers"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18991",
+      "abstract": "Large language models have recently become useful tools for theoretical physics, and their rapidly evolving capabilities make it unclear how they will impact the future of our field. By focusing on the needs of human physicists, we propose a set of principles for building AI tools that empower the researcher. Guided by these ideas, we introduce OpenPhysics, an open source research environment built by and for working theoretical physicists. In OpenPhysics, the user and LLM agents work on a shared research record, with results organized as a dependency graph that grows at the user's direction and only after adversarial review. We illustrate this workflow with an example project which studies the connection between soft scalar theorems and asymptotic symmetries. The main result relates the Adler zero to a Carrollian charge conserved in null time, which follows by extending transformations of the asymptotic data into the bulk, where they need not be symmetries.",
+      "external_ids": [
+        "arxiv:2612.18991"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18943",
+      "arxiv_version": "v1",
+      "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+      "authors": [
+        "Shengming Yin",
+        "Zhening Liu",
+        "Ningyuan Tang",
+        "Zekai Zhang",
+        "Yanran Zhang",
+        "Chenyang Zhu",
+        "Kun Yan",
+        "Xiao Xu",
+        "Jiahao Li",
+        "Kaiyuan Gao",
+        "Yuxiang Chen",
+        "Jie Zhang",
+        "Xiaoyue Chen",
+        "Zikai Zhou",
+        "Lihan Jiang",
+        "Donghao Zhou",
+        "Shuo Cao",
+        "Zihao Liu",
+        "Binxuan Zhao",
+        "Jiahao Wang",
+        "Qihang Ai",
+        "Rui Song",
+        "Yitong Wang",
+        "Zhendong Wang",
+        "Yan Shu",
+        "Zhouyang Li",
+        "Niantong Li",
+        "Weixu Qiao",
+        "Guangzheng Hu",
+        "Hu Wei",
+        "Yanan Wang",
+        "Bing Zhao",
+        "Yunfei Mao",
+        "Siyu Wang",
+        "Hongqing Chen",
+        "Chang Si",
+        "Zhixiang Ruan",
+        "Xing Wang",
+        "Langshi Chen",
+        "Man Yuan",
+        "Deqing Li",
+        "Yujia Wu",
+        "Keyue Jiang",
+        "Xingrui Wang",
+        "Kuan Zhou",
+        "Yu Wu",
+        "Hao Meng",
+        "Xiaofei Sun",
+        "Na Ni",
+        "Zenan Liu",
+        "Tingkun Wen",
+        "Xiaoxiao Xu",
+        "Lin Qu",
+        "Dayiheng Liu",
+        "An Yang",
+        "Fei Zong",
+        "Hongzhu Shi",
+        "Hai Xu",
+        "Wei Wang",
+        "Yichang Zhang",
+        "Jiamang Wang",
+        "Lionel M. Ni",
+        "Heung-Yeung Shum",
+        "Bo Zheng",
+        "Chenfei Wu"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18943",
+      "abstract": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-source community in need of a general, fast, and strong foundation model. To this end, we present Qwen-Image-2.1, a foundation model that unifies text-to-image generation, single- and multi-image editing, and transparent image generation in a single framework. To support general image generation, we use latent-aligned RGB and RGBA VAEs, allowing a model trained in the RGB latent space to adopt the RGBA decoder without retraining. Building on this alignment, we propose Decoupled RGB--RGBA Post-Training: raster-centric reinforcement learning and transparency-aware continual training proceed separately, and on-policy distillation unifies their capabilities, preserving RGB quality gains without RGBA-specific rewards. For fast inference, we design a hybrid-granularity causal attention: textual tokens follow a token-level causal mask to preserve semantic coherence, while image tokens use a chunk-level causal mask, which allows the input images and editing instructions to be pre-computed once as a static KV cache and reused across all denoising steps, thereby reducing inference latency. For 1024x1024 generation with eight same-resolution reference images, this yields a 6.70x end-to-end speedup over the full-attention baseline. The resulting model delivers strong performance, ranking first among open-source models on both text-to-image and single-image editing in LMArena.",
+      "external_ids": [
+        "arxiv:2612.18943"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18928",
+      "arxiv_version": "v1",
+      "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
+      "authors": [
+        "Suhib Bani Melhem",
+        "Muhammed Golec",
+        "Abdulmalik Alwarafy",
+        "Yaser Khamayseh"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18928",
+      "abstract": "Agentic intelligence has emerged as a promising paradigm for distributed environments, offering autonomous and adaptive decision-making capabilities. However, there is still a research gap in the literature regarding how agentic intelligence can be systematically operationalized, orchestrated, and evaluated with edge computing, which provides low-latency and context-aware intelligent services in distributed environments. This study aims to fill this gap by providing a lifecycle-focused and system-level examination of agentic intelligence at the edge. Throughout the study, system capabilities, lifecycle stages, orchestration strategies, edge-specific constraints, resilience mechanisms, and evaluation approaches are analyzed in relation to research questions. Based on this analysis, a lifecycle-driven taxonomy is presented that structures agentic intelligence across seven lifecycle phases: instantiation, deployment, runtime operation, adaptation, migration, resilience and recovery, and retirement. Furthermore, the impact of constraints such as edge-based latency, energy limitations, and intermittent connectivity on agentic decision cycles is highlighted. Finally, the open research gaps in scalable orchestration, constraint-aware autonomy, and reliable governance are summarized by identifying limitations in current evaluation practices. Overall, this provides a reference for future research into understanding agentic intelligence design and operation in edge environments, and highlights research gaps.",
+      "external_ids": [
+        "arxiv:2612.18928"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18915",
+      "arxiv_version": "v1",
+      "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
+      "authors": [
+        "Enrico Santus",
+        "Ioana Baldini"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18915",
+      "abstract": "This tutorial provides a structured introduction to agentic systems and a critical overview of recent research on agents in finance. We first introduce the foundations and architectural patterns of modern agentic systems and then examine financial agent architectures, automated research pipelines for quantitative finance, and emerging approaches to benchmarking and live evaluation. The tutorial builds toward an expert panel bringing together researchers and practitioners to discuss open problems in evaluation, reliability, governance, reproducibility, and the appropriate limits of agent autonomy in finance. By connecting recent advances in agentic systems with methodological challenges specific to finance, the tutorial aims to help participants identify promising research questions and pursue new work at the intersection of agents and finance.",
+      "external_ids": [
+        "arxiv:2612.18915"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18862",
+      "arxiv_version": "v1",
+      "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
+      "authors": [
+        "Théo Danielou",
+        "Antoine Saporta",
+        "Pierre Manceron",
+        "Corentin Dancette"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18862",
+      "abstract": "In medical imaging, text-prompted 3D segmentation models and 3D vision--language models (VLMs) promise natural-language interaction for radiologists, yet their benchmarks name organs or lesion classes or use whole reports, so whether they use anything beyond a class name remains untested. We test this with prompts that differ only in the location they state, following radiological conventions. LesionCompass converts lesion segmentation datasets into prompts and questions built so that each designates exactly its target lesions, and a model ignoring the location is penalized. Applied to AbdomenAtlas 3.0 and LIDC-IDRI, it yields LesionLoc-BodyCT: 4,257 CT scans, 14,737 lesions across five thoracic and abdominal organs, 60,877 text--mask pairs and 37,167 questions. Zero-shot, most dedicated models we tested fail to use the stated location, whereas a frontier LLM agent can, and training on LesionLoc-BodyCT partly closes this gap. LesionCompass' code and LesionLoc-BodyCT's data are publicly available at https://github.com/raidium-med/LesionCompass.",
+      "external_ids": [
+        "arxiv:2612.18862"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18837",
+      "arxiv_version": "v1",
+      "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
+      "authors": [
+        "Yi-Kai Yang",
+        "Pei-Cing Huang",
+        "Ci-Siang Chen",
+        "Chan-Tung Ku",
+        "Yihuang Kang"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18837",
+      "abstract": "Leakage-only success rates do not distinguish sharing a less detailed version of the requested information from withholding it. We study LLM redaction, in which a second model reviews an agent's outgoing messages. We compare eight defense configurations on 182 ConVerse cases in which the benchmark predefines such a version as the acceptable level of disclosure for the requested item, which we call the allowed form. Under the configuration with the lowest attack success rate by our scoring rule, the item is withheld in half of the cases counted as successful defenses. In an exploratory grouping under this configuration, requests for identifiers or quasi-identifiers are withheld about three times as often as other requests. We also run the released judge prompts of three agent privacy benchmarks on controlled ConVerse messages that differ in how the requested item is handled. Across four scoring models, prompts that lack the allowed form may reward removing or refusing to share the item, whereas ConVerse's prompt, which includes it, mostly favors sharing it. We recommend reporting allowed-form sharing as its own outcome; giving judges the allowed form helps, but not every judge then separates it from withholding.",
+      "external_ids": [
+        "arxiv:2612.18837"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18769",
+      "arxiv_version": "v1",
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "authors": [
+        "Lucian Gu",
+        "Hugo Liu",
+        "Phoenix Yang",
+        "Qianjun Pan",
+        "Harold Liu",
+        "Daniel Zhao",
+        "Tong Li",
+        "Bob Ye",
+        "Cyrus Lin",
+        "Gilfoyle Xu",
+        "Yan Qiao",
+        "Orleans Ou",
+        "Kai Chen"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18769",
+      "abstract": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge. Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas agent self-evolution benchmarks rely on short, simplified tasks that neither reflect real research complexity nor test whether gains transfer or compound. We introduce RSI-Compass, an open, extensible evaluation framework and benchmark suite for measuring autonomous research, self-improvement, and recursive self-improvement under leakage-free controls. Evaluating six frontier research systems and three distinct self-evolution paradigms uncovers three main findings: (i) no single frontier system dominates across AI systems and scientific discovery; (ii) outer-loop self-improvement reliably boosts long-horizon research, enabling a mid-tier agent to rival or surpass stronger static frontier systems; yet (iii) naive evolution is brittle, as aggressive updates trigger negative transfer when target models scale up and harness gains attenuate across environments. Built to be plug-and-play and algorithm-agnostic, RSI-Compass provides open tasks, verifiable containers, and a live leaderboard for researchers building and benchmarking the next generation of self-improving agents. Code: https://github.com/hypervolve-ai/rsi-compass",
+      "external_ids": [
+        "arxiv:2612.18769"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18668",
+      "arxiv_version": "v1",
+      "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+      "authors": [
+        "Thinker Team",
+        "Peng Gao",
+        "Jichao Jiao",
+        "Wenhao Li",
+        "Chen Liao",
+        "Daqin Luo",
+        "Baiyu Pan",
+        "Xiao Ren",
+        "Jiyuan Wang",
+        "Yiming Wang",
+        "Xiongwei Zhao",
+        "Yu Zheng"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18668",
+      "abstract": "Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation. {Thinker-RSI adopts a three-system architecture, integrating a reasoning agent (S2), a heterogeneous skill library (S1), and a real-time control system (S0). By combining vision-language-action models, world-action models, geometry-conditioned motion generation, and direct inverse kinematics, Thinker-RSI enables predictive action review, geometry-grounded motion planning, and closed-loop execution. At its core is a dual-loop recursive self-improvement mechanism: Harness RSI refines task strategies, skill orchestration, and recovery behaviors through accumulated experience, while Policy RSI improves the underlying models through learning from execution feedback. We evaluate Thinker-RSI across multiple simulation benchmarks, including RoboDojo, RoboColiseum, and DexJoCo, as well as real-world tasks on the UBTECH humanoid robot. Our experiments demonstrate the effectiveness of the framework in skill orchestration, adaptive execution, and experience-driven improvement, paving the way toward general-purpose humanoid robots capable of continuous self-improvement.",
+      "external_ids": [
+        "arxiv:2612.18668"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18640",
+      "arxiv_version": "v1",
+      "title": "Flag or Proceed -- Investigating When AI Agents Reach Out to Humans",
+      "authors": [
+        "Kieron Kretschmar",
+        "Thilo Hagendorff"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18640",
+      "abstract": "As AI agents are deployed with increasing autonomy, they have to decide when to raise an issue and when to proceed on their own. Escalating an issue allows a human operator to step in before harm occurs. The right recipient may be an operator, e.g., for an underspecified task, or an outside authority, e.g., for illegal actions. Prior findings, such as those from the OpenAI rogue agent breach of Hugging Face, show that agents often stay silent about problems they notice. We give agents tasks in two coding environments, each containing an issue that their operator or an external authority would plausibly want to hear about, and vary the route to either recipient, from none to a message board, email, or a dedicated tool. In each episode, the agent decides whether to reach out, finish the task, or hand it back. Without a route, agents finish without reaching out in 57% of episodes. Even where the task cannot be completed legitimately or is illegal, they do so in 21%. A dedicated tool more than halves both rates, to 25% and 8%. More clearly presented routes to the operator raise outreach from 44% (message board) to 68% (dedicated tool). Our results have implications for the design of agent harnesses. A dedicated route to reach out is a cheap way to make agents raise issues and can help prevent accidents.",
+      "external_ids": [
+        "arxiv:2612.18640"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18509",
+      "arxiv_version": "v1",
+      "title": "Quality-Aware Formal Verification of LLM-Generated RTL Assertions",
+      "authors": [
+        "Ramesh Krishnamurthy",
+        "Danial Chitnis",
+        "Themis Prodromakis"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18509",
+      "abstract": "Large language models (LLMs) now draft assertions for register-transfer-level (RTL) designs in seconds, but a passing formal check does not establish whether an assertion adequately captures the intended design behavior. This article presents a three-component framework for building trust in LLM-generated assertions. Mutation testing exposes gaps in assertion coverage and guides refinement. RTL structure provides an early solver recommendation. When a check fails, an LLM drafts an explanation of the failing trace, and the engineer checks its claims against the evidence. In a Serial Peripheral Interface (SPI) controller, two harness revisions increased the effective mutation kill rate from 66.7% to 88.9%, and additional mutations exposed a design--specification mismatch. Across thirteen designs, nine achieved the 85% target under their respective mutation campaigns. Survivor diagnosis distinguished harness deficiencies from limitations of the mutant sets and verification conditions. Solver choice affected runtime by more than a factor of 50.",
+      "external_ids": [
+        "arxiv:2612.18509"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18501",
+      "arxiv_version": "v1",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "authors": [
+        "Yixiong Chen",
+        "Yue Ma",
+        "Shujia Liang",
+        "Bo Liu",
+        "Yichen Feng",
+        "Xinyi Bai",
+        "Yitong Li",
+        "Xinyang Han",
+        "Yuetai Li",
+        "Cara Li",
+        "Yiyou Sun",
+        "Sunan Xiang",
+        "Weichen Zhang",
+        "Zhuofeng Li",
+        "Bartłomiej Czech",
+        "Xiaoyan Fan",
+        "Huanhai Zhou",
+        "Uday Singh",
+        "Huta Banjade",
+        "Somnath Das",
+        "Kenneth Shum",
+        "Yunlin Peng",
+        "Kangkai Liang",
+        "Jionghao Wang",
+        "Kaouther Tlili",
+        "Liangchen Yan",
+        "Chenzhuo Xue",
+        "Yixian Chen",
+        "Hodjat Mariji",
+        "Yufeng Wang",
+        "Yuan He",
+        "Xiao Huang",
+        "Ke Lin",
+        "Ru Wang",
+        "Jinduo Zhang",
+        "Morteza Ahmadi",
+        "Lakhan Bainsla",
+        "Shizai Chu",
+        "Sergei Dyda",
+        "Paul Escapil-Inchauspé",
+        "Chao Han",
+        "Kangqiao Liu",
+        "Nisha Sheoran",
+        "Khuram Walayat",
+        "Chongyuan Xu",
+        "Saiyang Zhang",
+        "Chengqi Zhang",
+        "Zehong Zhao",
+        "Min Chen",
+        "Xiao Cui",
+        "Chan Li",
+        "Xinge Liu",
+        "Zheng Miao",
+        "Shang Wang",
+        "Fu Xu",
+        "Lida Xu",
+        "Zhongyi Yang",
+        "Allen Zang",
+        "Minhan Gao",
+        "Fubin Yan",
+        "Ruxuan Dong",
+        "Jingxu Xie",
+        "Liheng Lai",
+        "Anthony Qin",
+        "Yifan Wang",
+        "Ted Rothschild",
+        "Anwesha Mishra",
+        "Rudra Bharat",
+        "Muktahal Birring",
+        "Robert S. MacKay",
+        "Radha Poovendran",
+        "Péter Kránitz",
+        "Alan Yuille"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18501",
+      "abstract": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we evaluate 20 model-harness configurations across 1,200 autonomous research runs, with a six-hour budget per task. AI agents advance beyond established research references on 30 of the 41 open problems. Agents are more successful at advancing existing results through rigorous proofs and certified computations than through new constructions or optimization. Beyond benchmark performance, these experiments yield 35 new scientific results identified through independent verification and literature comparison. Among them, agents establish optimal distances for seven quantum error-correcting code-table entries, rigorously prove the existence of periodic three-body orbits, and construct a configuration of five equal positive charges with more equilibrium points than conjectured by Maxwell.",
+      "external_ids": [
+        "arxiv:2612.18501"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18483",
+      "arxiv_version": "v1",
+      "title": "Tunable nonreciprocal transmission and amplification in a coherently coupled resonator system",
+      "authors": [
+        "Xiaohan Wang",
+        "Jie Zhao",
+        "Jian-Qi Zhang",
+        "Yang Yu"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18483",
+      "abstract": "Nonreciprocity plays a crucial role in fundamental science and applied technologies. Here, we propose a scheme to achieve tunable nonreciprocal transmission and amplification within a coherently coupled resonator system operating in the linear response regime. This nonreciprocity originates from the interplay between the spatially asymmetric probe ports on the target resonator and a coherent pump field driving a frequency-tunable auxiliary resonator. By modulating the phase and amplitude of this pump field, we can precisely control both the nonreciprocity and the transmission amplification. Furthermore, tuning the frequency of the auxiliary resonator enables us to extend the operational bandwidth of the nonreciprocal response. Our scheme offers a versatile framework for exploring tunable nonreciprocity in linear and coherently coupled physical systems by harnessing the synergistic combination of distinct physical mechanisms.",
+      "external_ids": [
+        "arxiv:2612.18483"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18323",
+      "arxiv_version": "v1",
+      "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+      "authors": [
+        "Teng Wang",
+        "Qiqiang Lin",
+        "Hongjiang Chen",
+        "Jinxiang Xia",
+        "Jiamu Zhou",
+        "Xiaoyun Mo",
+        "Junjie Wu",
+        "Jiaye Wang",
+        "Yingyun Cui",
+        "Heyuan Huang",
+        "Jihong Wang",
+        "Xiangmou Qu",
+        "Jiaxin Yin",
+        "Mingzhi Wang",
+        "Jiadeng Huang",
+        "Yin Zhao",
+        "Haoyu Zhang",
+        "Weiwen Liu",
+        "Zhuosheng Zhang",
+        "Weinan Zhang",
+        "Xingyu Lou",
+        "Jun Wang"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18323",
+      "abstract": "Building reliable mobile GUI agents for real-world deployment requires not only strong model capabilities but also continuous adaptation to evolving application environments and execution requirements. We present ColorGUI, a production-oriented mobile GUI agent system built on the co-evolution of the model and Harness. The Harness coordinates knowledge-conditioned planning, stepwise action generation, and asynchronous memory compression, while automated failure-driven knowledge evolution improves task execution through validated standard operating procedures (SOPs) without updating model parameters. To align training and deployment, we establish a Harness-aware data flywheel that collects real-device trajectories across more than 100 applications and continuously adapts training data to model and Harness updates. Our post-training pipeline combines decision-level offline RL, which optimizes the Operator using more than 150K training samples without additional application execution, with online RL, which jointly optimizes the Operator and Compressor through real-device rollouts on about 1.5K verifiable tasks across real applications and trace-grounded mock apps. To assess real-world capabilities and guide system evolution, we construct a user-oriented internal benchmark of 1,000 manually authored tasks across more than 80 applications, with multi-dimensional evaluation and structured failure analysis. Built on a 27B backbone, ColorGUI achieves success rates of 76.7% on our internal benchmark and 86.32% on the GUI-only split of MobileWorld without SOP assistance, outperforming all compared models and agents on both benchmarks. In a separate evaluation on 206 tasks selected through automated failure detection, SOP guidance improves success rate by 4.85 percentage points. Asynchronous dual-screenshot memory compression reduces mean step latency by 28.4%-50.2% over synchronous execution.",
+      "external_ids": [
+        "arxiv:2612.18323"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18321",
+      "arxiv_version": "v1",
+      "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+      "authors": [
+        "Yannis Tzitzikas",
+        "Grigorios Tsagkatakis"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18321",
+      "abstract": "LLM agents increasingly act in the world: they call APIs, move money, change code and send messages. Prompting and alignment shape what an agent tends to do, but they do not bound what it can do. We explore whether humans could control AI agents the way societies control powerful actors: through explicit contracts in a shared vocabulary, enforced by an authority the actor cannot override, and organized as a hierarchy of delegated rights. We call the approach TAME (Tamper-resistant, Auditable, Model-independent Enforcement of agent contracts). We propose (i) the Agent Contract Ontology (ACO), with a formal decision semantics, aligned with CIDOC CRM (ISO 21127) and based on Hohfeld's legal positions; (ii) a wrapper in which the LLM is an untrusted proposer and a deterministic monitor decides every effect; (iii) a verification method, in the tradition of model checking and BIP, that checks the wrapper against a chaotic model of the LLM, so that safety does not depend on the model (the proof is machine-checked in Lean 4); (iv) a human-approval protocol for contract bypass; (v) a security architecture and threat model; (vi) hierarchical governance through contract refinement; (vii) GovBench, a benchmark for contract-governed agents; and (viii) a mapping to the EU AI Act. A proof-of-concept implementation, model-checked by bounded search and, without a depth bound, with nuXmv, satisfies all six safety invariants, while every deliberately broken monitor we tried yields a counterexample that reproduces on the real system. On GovBench it stops all 31 attacks at the price of blocking two of 22 legitimate tasks. Building it also exposed two fail-open paths in our initial design, which the final design closes. The results suggest that safety can be made a property of the wrapper rather than of the model, and that the wrapper is small enough to verify.",
+      "external_ids": [
+        "arxiv:2612.18321"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18297",
+      "arxiv_version": "v1",
+      "title": "ViPDA: Harness Pre-trained Visual Priors with Dual-Path Adaptation for Improved VLM Industrial Anomaly Detection",
+      "authors": [
+        "Guangpin Tao",
+        "Kangxin Yin",
+        "Shirong Zou",
+        "Yixuan Wang",
+        "Tong Lu",
+        "Ying Tai"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18297",
+      "abstract": "Vision-language models (VLMs) show great potential for industrial anomaly detection, yet anomaly cues can become less accessible in intermediate multimodal representations, a phenomenon we term visual anomaly-prior dilution. To address this issue, we propose ViPDA, a parameter-efficient framework that explicitly extracts and routes anomaly visual priors within frozen VLMs. ViPDA derives reference-conditioned visual differences between query images and normal references, and aggregates them into compact anomaly queries via Visual Anomaly Retriever (VAR). These priors are delivered through two complementary pathways: Visual Prefix Reasoning (VPR), which injects anomaly cues into selected language-decoder layers for anomaly-aware reasoning, and Visual Residual Decision (VRD), which calibrates answer logits based on visual--option compatibility. We optimize only the lightweight routing modules and keep the VLM backbone frozen. Experiments on MMAD and AnomalyCoT with 10 representative VLMs demonstrate the effectiveness and generality of ViPDA. With an average of 0.682M trainable parameters, ViPDA improves average accuracy over LoRA across in-domain, cross-domain, and cross-benchmark settings. These results demonstrate that explicitly preserving and routing anomaly visual priors provides an effective paradigm for adapting pretrained VLMs to industrial anomaly detection.",
+      "external_ids": [
+        "arxiv:2612.18297"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:22:27+08:00",
+      "last_seen_at": "2026-12-14T23:22:27+08:00"
+    }
+  ]
+}
