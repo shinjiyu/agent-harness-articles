@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-16",
+  "run": {
+    "at": "2026-12-16T04:06:37+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "agent harness",
+      "\"LLM agent\" harness",
+      "test-time harness evolution"
+    ],
+    "fetched": 45,
+    "merged": 15,
+    "new": 15
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22959",
+      "arxiv_version": "v1",
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "authors": [
+        "Wenrui Bao",
+        "Anh Dao",
+        "Chetan Choudhary",
+        "Huanrui Yang",
+        "Di Wu",
+        "Yuzhang Shang"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22959",
+      "abstract": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requires precise control rather than reasoning, and that analytic primitives and the VLA have different strengths across atom types. Based on this finding, we propose AtomHarness, an agentic robot organized around atoms instead of per-step LLM calls. An LLM planner translates the instruction into a task-level plan, each atom is executed by an analytic primitive or the frozen VLA according to their strengths, and an LLM agent is invoked only to recover from failures. Without task memory or fine-tuning, AtomHarness raises the success rate of a frozen $π_{0.5}$ by 48.0 points on LIBERO-PRO and 15.8 points on RoboTwin 2.0, and matches Harness VLA on LIBERO-PRO with one seventh of the LLM calls and about 80 times fewer input tokens.",
+      "external_ids": [
+        "arxiv:2612.22959"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:06:37+08:00",
+      "last_seen_at": "2026-12-16T04:06:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22954",
+      "arxiv_version": "v1",
+      "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
+      "authors": [
+        "Wenxuan Hu",
+        "Zhiguo Zeng"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22954",
+      "abstract": "Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how. VLAs fine-tuned from a few demonstrations fail when an object is moved from its demonstrated position, yet current interfaces carry no coordinate frame, require training the low-level policy, or take the skill away from it. We propose a geometric interface. Once per episode, System 2 sends the identities of the grasped object and the placement target and their offsets from the demonstrated positions. System 1 is the frozen VLA inside a test-time kinematic re-anchoring wrapper that maps the policy's state and images into the training frame, maps its actions back through the robot's kinematics, and hands the anchor from the object to the target as transport progresses. The interface is training-free and model-agnostic; with real images it adds under 1% to per-step latency. On LIBERO-PRO's pure position shifts of 7-28 cm, the state-reading pi0.5 rises from 335 to 713 of 750 scenes (95%) when a consistent view is synthesized from one fixed camera with true masks and offsets, and to 706 with deployable perception and no large language model (LLM). Under the official LIBERO-PRO position protocol, which swaps objects, true offsets raise the same policy from 269 to at least 1151 of 2000 episodes with simulator-rendered training-frame views, and a state-free pi0.5 from 692 to 1133 with real images; on a simulated 5-DoF arm, with such views, they raise a single-position SmolVLA from 26 to 235 of 256. Offset errors of 5 mm caused no measurable loss. On an agentic harness's scenes, a two-call harness on the interface solves 10 of a step-by-step planner's 17 at a twentieth of its LLM cost. Geometric messages are a training-free first tier for frozen VLAs, to try before step-by-step planning.",
+      "external_ids": [
+        "arxiv:2612.22954"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:06:37+08:00",
+      "last_seen_at": "2026-12-16T04:06:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22951",
+      "arxiv_version": "v1",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "authors": [
+        "Canyu Zhao",
+        "Xunzhi Xiang",
+        "Zhu Yu",
+        "Wenbo Hu",
+        "Kunhao Liu",
+        "Hao Chen",
+        "Mingyu Liu",
+        "Weijie Wang",
+        "Hua Geng",
+        "Duochao Shi",
+        "Liyang Li",
+        "Ying Shan",
+        "Chunhua Shen"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22951",
+      "abstract": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
+      "external_ids": [
+        "arxiv:2612.22951"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:06:37+08:00",
+      "last_seen_at": "2026-12-16T04:06:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22941",
+      "arxiv_version": "v1",
+      "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+      "authors": [
+        "Manyuan Zhang",
+        "Pingrui Zhang",
+        "Jinjia Lin",
+        "Guanglu Wan",
+        "Jie Hu"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22941",
+      "abstract": "Frontier models such as GPT-6 Astra show that vision-language models (VLMs) can control robots natively as robot-use agents (RUAs), directly outputting end-effector pose targets in native token space without external harnesses or continuous action heads. Yet existing open-weight RUAs apply RL directly to base VLMs without embodied pre-training or multi-task SFT, limiting generalization while requiring slow, multi-second chain-of-thought (CoT) reasoning at every step. We present SPAR (Scaling Pre-training for native Agentic Robot-use), a full-pipeline training paradigm and real-time inference system spanning Continual Pre-Training (CPT), Multi-Task Multimodal Co-SFT, Multi-Turn Agentic RL, and Sub-100 ms Edge Deployment. Our closed-loop physical data engine converts ~500K real-robot trajectories across 7 hardware platforms (~16B unique robot tokens) and 7 simulation suites into replay-verified multi-turn action dialogues. Starting from Qwen3.5-9B, we train SPAR via two-stage embodied CPT (~45B joint tokens), 278K-context Co-SFT, and KL-regularized multi-turn RL with Frontier-Discounted Policy Optimization (FDPO). Despite 3x fewer parameters than PEAR-27B, SPAR-9B reaches 99.55% (zero-CoT Fast) and 99.15% (Think) on LIBERO, 89.71% on LIBERO-Plus, 80.25% on OOD LIBERO-Pro (+27.0 pp over pi_0.5), and 12.27% overall on full dual-arm RoboDojo with non-zero success on 24/54 tasks (2.95x PEAR-27B), while improving 16-benchmark VLM accuracy by +5.09 pp over Base. Scaling to Qwen3.8-27B lifts full RoboDojo to 16.20% overall with non-zero success on 26/54 tasks and VLM accuracy to 76.85% (+6.18 pp over Base). Full-lifecycle training internalizes 3D spatial control from System 2 into System 1: zero-CoT outperforms Think mode on LIBERO and LIBERO-Pro, and runs at 92.0 ms/step (>10 Hz, 12.3x speedup) on one consumer RTX 5090D GPU.",
+      "external_ids": [
+        "arxiv:2612.22941"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:06:37+08:00",
+      "last_seen_at": "2026-12-16T04:06:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22936",
+      "arxiv_version": "v1",
+      "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
+      "authors": [
+        "Yuanzhe Ni",
+        "Zhangzheng Tu",
+        "Yao Mu"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22936",
+      "abstract": "Robot-use-agents (RUAs) built on multimodal large language models (MLLMs) can reason about tasks and generate control programs. However, manipulation tasks often involve complex physical interactions that are difficult to specify explicitly in natural language or code. Action foundation models learn such behaviors from interaction data but may struggle with complex task reasoning and failure recovery. We introduce PRIORA, a RUA harness built around an MLLM. PRIORA integrates multimodal reasoning and learned action priors through a shared action interface. Motion proposals from the action foundation model serve both as executable trajectories and as a basis for the MLLM's own action reasoning and generation. Using multimodal action representations, external tools, and skills, the agent iteratively reasons over candidate motions in the context of the observed environment. It selectively retains, refines, or replaces proposed actions and dynamically adapts language instructions to guide subsequent action generation. With GPT-6.3 Astra and WALL-OSS 1.0 Lite, PRIORA-Full averages 85.28% success across RoboDojo's five capability dimensions and exceeds 80% on 34 of 42 tasks. Across the four non-Open dimensions, mean success rates are 89.31% for PRIORA-Full and 85.42% for PRIORA-RGB, a variant designed for the RoboDojo Agent Track.",
+      "external_ids": [
+        "arxiv:2612.22936"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:06:37+08:00",
+      "last_seen_at": "2026-12-16T04:06:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22840",
+      "arxiv_version": "v1",
+      "title": "Reins: Agentic Autonomous Driving",
+      "authors": [
+        "Ellington Kirby",
+        "Elias Ramzi",
+        "Éloi Zablocki",
+        "Monika Wysoczanska",
+        "Amaia Cardiel",
+        "Andrei Bursuc",
+        "Alexandre Boulch"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22840",
+      "abstract": "Agents autonomously write software and run experiments, yet struggle to drive, a skill most humans learn in hours. We show that with a simple harness and access to tools, they drive competitively from sensor inputs alone. To evaluate Agentic Autonomous Driving, Reins runs a general-purpose agent on existing closed-loop driving benchmarks: the agent looks at the cameras, calls perception tools, writes its own code, and commits to a driving trajectory. In the CARLA simulator, Gemini 4 Neon sets a new camera-only state-of-the-art result on Bench2Drive ahead of GPT-6.2 Sol and Claude Opus 5.5, and sets a new state-of-the-art on Fail2Drive's long-tail scenarios, ahead of every method that drives from sensors, LiDAR included. With privileged perception, every agent drives nearly perfectly. Explaining how the controller executes trajectories matters more than improving perception. Our code is publicly available at https://valeoai.github.io/Reins/",
+      "external_ids": [
+        "arxiv:2612.22840"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:06:37+08:00",
+      "last_seen_at": "2026-12-16T04:06:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22832",
+      "arxiv_version": "v1",
+      "title": "Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities",
+      "authors": [
+        "Xialin He",
+        "Runpei Dong",
+        "Wentao Ni",
+        "Saurabh Gupta",
+        "Ruihan Yang",
+        "C. Karen Liu"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22832",
+      "abstract": "Long-horizon humanoid tasks need diverse capabilities, such as accurate wrist tracking for manipulation, whole-body interaction to carry large objects, and precise foot placement on stairs. Many pretrained motion trackers exist, but each excels at only some. We introduce MATCHA, a scheduler that takes the best of existing trackers to finish a task as the user wants. A user or an LLM agent states what matters as weights over four objectives (world-frame body position, posture, wrist pose, box position and tilt), without naming a tracker. Because handovers between trackers succeed only from suitable states and disturbances can leave the robot behind its reference, MATCHA learns to pick, from the robot's state, which frozen tracker to run and where in the reference to start, rewinding it when the robot lags. On long tasks from clips unused in MATCHA's training, it completes 84.1% in IsaacSim and 68.5% in MuJoCo, 37.6 and 27.7 points above the strongest single tracker, and exceeds three adapted scheduling methods and a hand-written switch told where each activity begins. An LLM agent completes more tasks by stating weights than by picking trackers. On tabletop hand motion in simulation and on a real Unitree G1, the weights steer tracker selection and trade wrist against world-frame accuracy. Rewinding raises completion under strong backward pushes for all six training seeds. On the real G1, MATCHA completes 28 of 30 online runs, against 14 for the hand-written switch.",
+      "external_ids": [
+        "arxiv:2612.22832"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:06:37+08:00",
+      "last_seen_at": "2026-12-16T04:06:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22806",
+      "arxiv_version": "v1",
+      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+      "authors": [
+        "Juan Diego Toscano",
+        "Qile Jiang",
+        "George Em Karniadakis"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22806",
+      "abstract": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, sparse measurements, or a few examples. Trained under a joint-embedding predictive architecture (JEPA), OLM learns an operator latent space that organizes itself by the characteristics of the equations without any labels. Since this space identifies the governing equation of each problem, OLM operates as a predictor-corrector: it returns a fast prediction, which a classical solver then corrects by imposing the identified equation, lowering the error from a few percent to as low as $10^{-11}$. This scheme can be read as a Bayesian update, in which the operator latent space is the prior over PDEs and the solver gives the posterior. As a result, OLM reaches solver precision at a small fraction of the time and cost of frontier LLM agents, identifies the equation even when it changes in time, recovers coupled fields that were never observed, and reconstructs experimental flows, from the wake of a cylinder to the motion of cerebrospinal fluid in the brain of a living mouse. These results suggest that AI for the physical world should embed its equations rather than only describe them, combining the reliability of numerical solvers with the accessibility of written descriptions and measurements.",
+      "external_ids": [
+        "arxiv:2612.22806"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:06:37+08:00",
+      "last_seen_at": "2026-12-16T04:06:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22791",
+      "arxiv_version": "v1",
+      "title": "Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents",
+      "authors": [
+        "Xiaojun Wu",
+        "Cehao Yang",
+        "Chengjin Xu",
+        "Jia Li",
+        "Jian Guo"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22791",
+      "abstract": "Robot-Use Agents (RUAs) control physical manipulators by coupling vision-language models with 3D perception APIs and executable code. Existing RUAs, however, treat RGB-D back-projections and execution feedback as exact point estimates. Under realistic depth calibration drift, sensor noise, or mask dropouts, even online-RL-trained models suffer steep drops in success rate and fall into repetitive empty-grasp loops. We introduce \\textbf{Bayesian-RUA}, a posterior-guided, model-agnostic epistemic control layer that operates without simulator ground truth or episode resets. In \\textbf{Phase~1} (zero training), a Bayesian controller runs four unified primitives through a thin harness adapter: Step-0 1D mixture depth calibration, five-mode discrete failure tracking, failure-gated Bayesian Experimental Design for active wrist verification, and local GP-UCB grasp search with M-open escalation. In \\textbf{Phase~2} (optional post-training), we expose compact \\texttt{[BayesState]} telemetry and adapt open-weight backbones with KL-anchored Bayesian Advantage-Weighted Regression (B-AWR). Across \\textbf{1,992 paired simulation episodes} spanning Fast-RUA (4B, 9B, 27B-RL) on LIBERO-PRO and RoboCasa~365 plus zero-training transfer to PyRUA-Lean, Bayesian-RUA raises 27B-RL Hard-Drift success from 45.8\\% to 79.2\\% ($+33.3$\\,pp, $p=0.0215$) with zero clean regression, enables 4B Phase~2 distillation to match 6.75$\\times$ larger 27B-RL on clean tasks (70.8\\%) while outperforming it by $+11.1$\\,pp on degraded RGB-D, and boosts PyRUA-Lean 3D pick-and-place by $+20.4$\\,pp ($p=0.0347$). Code is available at https://github.com/DataArcTech/Bayesian-RUA",
+      "external_ids": [
+        "arxiv:2612.22791"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:06:37+08:00",
+      "last_seen_at": "2026-12-16T04:06:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22756",
+      "arxiv_version": "v1",
+      "title": "ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution",
+      "authors": [
+        "Mohammad Asadolahi",
+        "Amirfarhad Farhadi",
+        "Azadeh Zamanifar",
+        "Touraj BaniRostam",
+        "Samira Talebi"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22756",
+      "abstract": "LLM agents discover tools in large catalogs such as Model Context Protocol (MCP) servers and Agent Skills, where the capabilities needed for execution may be semantically distant from the task description. We study active tool discovery as an acquisition-control problem, separating which capability to seek (target selection) from how to express the retrieval query (query rendering). We identify the Prerequisite Exposure-Selection Gap: when shown the inferred frontier of unmet prerequisites, LLMs given discretion select an on-frontier capability in at most 20% of decisions across the evaluated model families and reasoning-effort settings. Explicit instruction raises this rate to 77% in the main policy comparison. We formulate Execution-Grounded Capability Acquisition (EGCA), in which evolving execution dependencies determine which capability an agent seeks next. ToolDerive implements EGCA by reasoning backward from the goal when typed execution stalls, identifying an unmet input requirement and retrieving a tool that can supply it without a precompiled dependency graph. At fixed execution states and with identical query rendering, execution-derived targets recover more missing tools from reference routes than matched alternatives. In a prespecified intervention, shifting target selection from an LLM given prerequisite information to the dependency model raises PlanBench-XL task completion from 8.3% to 56.7%. In full-system evaluations with a 20-retrieval cap and the official scorer, ToolDerive solves 70.7% of tasks versus 17.3% for BRIA and 13.3% for MCP-Zero. On MCP-Atlas, it reaches 79.7% mean claim coverage versus 40.1% for BRIA and 54.7% for MCP-Zero.",
+      "external_ids": [
+        "arxiv:2612.22756"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:06:37+08:00",
+      "last_seen_at": "2026-12-16T04:06:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22690",
+      "arxiv_version": "v1",
+      "title": "MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset",
+      "authors": [
+        "Nitya Narahari",
+        "Prerana Somarapu",
+        "Ayush Pandey"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22690",
+      "abstract": "Testing autonomous driving systems in simulation depends on scenarios that reflect real traffic. But writing such scenarios by hand is slow and covers only a narrow range of situations. Here, we present an end-to-end pipeline that uses Multi-Agent Reasoning for CARLA Simulations (MARCS) from the Waymo Open Motion Dataset. This pipeline converts annotated real driving scenes into Scenic programs for CARLA. We use the WOMD-Reasoning dataset that describes each scene in natural language as questions and answers. We design four LLM agents, built on GPT 6 Luna, that specify the key elements of the CARLA simulation: an environment agent, an ego vehicle agent, a surrounding vehicle agent and an interaction agent. Each agent works through a fixed YAML template, and our design ensures that the agents perform their required actions on the YAML step by step. A rule-based step then converts the completed YAML into a simulator-ready specification, and a fifth agent writes a Scenic program from this specification by calling a library of verified driving behaviors. We show the application of our pipeline in running successful CARLA simulations for several real driving scenarios in the WOMD-Reasoning dataset. We evaluate our pipeline on 46 four-way junction cases that include complex ego maneuvers such as turning left, turning right and yielding to surrounding vehicles. In 25 of the 26 cases that required a vehicle to yield, the simulation showed the correct yielding behavior. We compare the performance of MARCS with baseline one-shot and few-shot pipelines using frontier LLM models. We find that our pipeline outperforms the baseline Scenic code generation which fails to simulate several simple scenarios. This demonstrates the utility of our multi-agent pipeline in generating verified and reliable 3D simulations of real autonomous driving scenarios.",
+      "external_ids": [
+        "arxiv:2612.22690"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:06:37+08:00",
+      "last_seen_at": "2026-12-16T04:06:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22689",
+      "arxiv_version": "v1",
+      "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
+      "authors": [
+        "Junle Li",
+        "Weijian Deng",
+        "Hehe Fan"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22689",
+      "abstract": "Improving agent token efficiency requires more than shortening responses, as total cost depends on how the agent executes its workflow. Can recursive self-improvement (RSI) reduce this whole-task cost while keeping quality close to baseline? We adapt five representative methods to revise agent harnesses with the model fixed and select low-cost revisions under a quality constraint. Across five representative benchmarks with independent repetitions, three of the 15 method-benchmark pairs with candidates tested in both runs used fewer tokens at equal or higher mean test quality. AFlow cut token use by 79.7% on HotpotQA by sending fewer repeated demonstrations, while RRSI cut it by 22.7% on ALFWorld by shortening checker responses. Call counts changed little in both cases. On HotpotQA, initial AFlow revisions missed the quality threshold in both runs. Subsequent revisions met it and cut token use further. The benefit of inheritance over direct edits at equal cost remains open.",
+      "external_ids": [
+        "arxiv:2612.22689"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:06:37+08:00",
+      "last_seen_at": "2026-12-16T04:06:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22670",
+      "arxiv_version": "v1",
+      "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
+      "authors": [
+        "Zhengyan Shi",
+        "Yixuan Su",
+        "Anqing Zheng",
+        "Billy Porter",
+        "Jeonghye Kim",
+        "Yao Lu",
+        "Hyunwoo Kim",
+        "Qiang Zhang",
+        "Xingdi Yuan"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22670",
+      "abstract": "Automated evaluation and reinforcement learning (RL) rewards are a primary driving force of recursive self-improvement (RSI), yet as large language models (LLMs) generate benchmarks and RL environments faster than humans can validate them, ensuring their correctness has become a critical bottleneck. Left unchecked, flawed environments distort evaluation signals and corrupt RL training rewards, misdirecting self-improvement. We introduce RSI-Audit to measure autonomous auditing of benchmarks and training environments, curating 40 long-horizon software engineering environments where grader rejections can be verified by code execution and an LLM agent is tasked with outputting the exact set of unfair tests: tests that pass under one reference solution yet falsely reject other valid solutions with zero reward. Every unfair-test label is backed by a concrete valid solution that satisfies the prompt, codebase, and domain conventions yet fails the test, without relying on LLM-judge prompts or cross-model voting. Across 26 frontier LLMs paired with their agent harnesses, Claude Fable 5.2 (max) reaches 57.5% Pass@1 but costs $111 per audit (1.27M output tokens), followed by Claude Opus 5.5 (max), Gemini 4 Neon (xhigh), and Gemini 4 Carbon (high) at 45.0%, 45.0%, and 43.3% Pass@1 (60.0%, 52.5%, and 52.5% Pass@3), seven models at 23.3%--30.0%, and fifteen models at 10.8%--22.5% (vs. 15.0% for an always-empty baseline). These results show that even today's frontier coding LLMs are not yet reliable environment auditors, motivating explicit methods and training to audit benchmarks and training environments as RSI scales across domains.",
+      "external_ids": [
+        "arxiv:2612.22670"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:06:37+08:00",
+      "last_seen_at": "2026-12-16T04:06:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22663",
+      "arxiv_version": "v1",
+      "title": "Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists",
+      "authors": [
+        "Sanket Badhe",
+        "Deep Shah",
+        "Nehal Kathrotia",
+        "Priyanka Tiwari"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22663",
+      "abstract": "Automatic prompt optimization typically relies on specialized search algorithms designed specifically for instruction space. We ask whether an off-the-shelf coding agent, equipped only with standard file and shell tools, can replace dedicated prompt optimizers under bounded evaluation budgets. Empirically, existing approaches exhibit complementary failure modes: specialized optimizers routinely overrun evaluation caps and bloat prompts, whereas unconstrained coding agents overfit to training traces and copy sensitive examples into the prompt. We introduce \\textbf{PS-Harness} (Prompt Scientist-Harness), a lightweight execution environment that bounds an off-the-shelf coding agent through structural length constraints, paired micro-batch screening, and sequential validation racing. Across diverse benchmarks and model families, PS-Harness matches or outperforms specialized prompt optimizers under tight budgets while enforcing strict budget compliance, producing compact instructions, and eliminating training-data memorization.",
+      "external_ids": [
+        "arxiv:2612.22663"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:06:37+08:00",
+      "last_seen_at": "2026-12-16T04:06:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22564",
+      "arxiv_version": "v1",
+      "title": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
+      "authors": [
+        "Zheng Jiang",
+        "Dongyu Chen",
+        "Rui Zhu",
+        "Yiming Chen",
+        "Houde Qian",
+        "Chaoyang Li",
+        "He Wang",
+        "Ling Li",
+        "Bo Peng",
+        "Yuxuan Liu",
+        "Lifeng Sun"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22564",
+      "abstract": "Coding agents can now write executable programs that synthesize three-dimensional scenes and animations. Visually grounded 4D world modeling, however, demands more than matching a single view or scripting a detached motion: an agent must reconstruct an observed 3D scene and then evolve that same world toward a new goal. A scene that looks right from the opening camera can fall apart once motion begins, and an animation that reaches its target can still contradict the observed structure or its own history. Existing benchmarks largely test static procedural modeling, replay of motion already present in the input, or text-only simulation without visual grounding. We introduce 4DCodeArena, a benchmark of 158 tasks (79 image-conditioned and 79 video-prefix tasks) spanning seven scene domains and six task families. Given a visual reference and a goal-focused English specification, an agent works in an isolated container for up to four hours to build an editable Blender scene and render its evolution. Video tasks additionally require reconstructing the full observed prefix in 3D and continuing across the observation boundary while preserving identities, motion phases, and prior state changes. A sealed verifier scores each submission on 4,233 graded atomic checks that separate World Construction from World Transition, combining deterministic Blender program checks with a fixed multi-view visual judge. Evaluating frontier model-harness systems reveals a wide capability gap between the strongest and weakest agents. Weaker systems often produce animations that run but rest on collapsed 3D layouts, while contact-rich physical causality remains the hardest dimension for every system. Even the strongest agents rarely deliver fully defect-free worlds, leaving substantial headroom for future work.",
+      "external_ids": [
+        "arxiv:2612.22564"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:06:37+08:00",
+      "last_seen_at": "2026-12-16T04:06:37+08:00"
+    }
+  ]
+}
