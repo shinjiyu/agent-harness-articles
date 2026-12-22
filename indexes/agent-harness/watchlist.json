@@ -2,6 +2,520 @@
   "candidates": [
     {
       "source": "arxiv",
+      "arxiv_id": "2612.34805",
+      "arxiv_version": "v1",
+      "title": "FraudZero: Taxonomy-Guided Privacy-Preserving Aggregation for Cross-Institution Fraud Reporting",
+      "authors": [
+        "William J. Buchanan",
+        "Jamie Gilchrist",
+        "Nanik Ramchandani"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34805",
+      "abstract": "Financial institutions hold detailed fraud records but face privacy and commercial constraints when sharing them. We present FraudZero, an application architecture that combines shared fraud-category definitions with verifiable distributed aggregation functions (VDAFs) for cross-institution statistical reporting. Institutions locally encode predefined fraud measurements and submit secret-shared inputs to independently operated aggregators; an authorised collector reconstructs only the aggregate result. The prototype uses Prio3 with three aggregators and supports bounded sums and Boolean counts. We evaluate workloads of 10--10,000 synthetic inputs and distinguish per-input cryptographic costs from the sequential-submission overhead of the benchmark harness. At 10,000 inputs, measured end-to-end throughput is 17.1 inputs/s for sum and 10.0 inputs/s for count under this sequential harness; these results are not estimates of concurrent production capacity. The contribution is a domain-specific reporting architecture and a distributed implementation study, not a new VDAF construction. We identify limitations concerning taxonomy consistency, small-cohort inference, reporting truthfulness, and the absence of realistic multi-category and concurrent-deployment experiments.",
+      "external_ids": [
+        "arxiv:2612.34805"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34804",
+      "arxiv_version": "v1",
+      "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
+      "authors": [
+        "Hyojun Ahn",
+        "Emily Jimin Roh",
+        "Hyowoon Seo",
+        "Buru Chang",
+        "Soyi Jung",
+        "Joongheon Kim"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34804",
+      "abstract": "Operators of agentic retrieval-augmented generation (RAG) tutors need to set an average serving-cost target per query, yet reinforcement-learning controllers for agentic RAG take no such target. We introduce ORACLE (Offline RL for Agentic RAG with Cost-aware Lyapunov control in Education), which updates a Lagrangian cost weight from overrun across queries at deployment through a Lyapunov queue. Trained offline with implicit Q-learning on a classroom tutor's logs from roughly 1,500 undergraduates, one checkpoint per seed keeps the five-seed mean held-out cost below five budgets from 500 to 1,300 units. Without the update, a matched weight-conditioned policy with a multiplier calibrated on training queries overruns 600 and 700 by 9% on a later-term, student-disjoint split, and a safety margin chosen on one shift overruns another, while the update holds both budgets. Tighter budgets are overrun where the logs rarely answer early; adding early answers lowers the lowest cost from 398 to 314 units. At 700 ORACLE needs 40% less measured serving time than the strongest cost-blind baseline, with audited completeness 1.3 points lower and 6.7 lower at 450. At 600 and 700 the GPT-4o judge used as its reward scores it 0.18 above a per-budget cost-tuned Search-R1 at lower cost.",
+      "external_ids": [
+        "arxiv:2612.34804"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34791",
+      "arxiv_version": "v1",
+      "title": "SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization",
+      "authors": [
+        "Lubingzhi Guo",
+        "Zixuan Yi",
+        "Javier Sanz-Cruzado",
+        "Richard McCreadie"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34791",
+      "abstract": "Universal Information Extraction (UIE) systems translate free text into structured knowledge automatically given a set of target information types to look for. They are an important foundational technology for the construction of knowledge bases and are increasingly relevant to agentic AI to extract key facts from long contexts. Developing UIE systems is training-intensive; generative models learn from large UIE datasets to increase the range of information types they can accurately recognise. However, it is now common for UIE models be asked to extract content for ad-hoc tasks for which no training data exists. In this paper, we argue that stacking more training datasets is not the only answer; models can learn how to reason more effectively about unseen tasks, and we introduce a new learning framework, SAMPO (Self-Adaptive Reasoning via Masked Preference Optimization), to do this. SAMPO supervises the reasoning process directly using self-generated reasoning traces; it learns how to adapt the reasoning trajectory and stopping criteria per example, a capability that we show transfers to unseen schemas at inference time. Through extensive experiments over 26 zero-shot UIE benchmarks, we show that SAMPO increases extraction effectiveness by a statistically significant margin over the strongest baseline, while also reducing thinking tokens (cost) by 26% on average, balancing extraction effectiveness with computational efficiency on unseen extraction tasks.",
+      "external_ids": [
+        "arxiv:2612.34791"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34785",
+      "arxiv_version": "v1",
+      "title": "ClarifyVA: Uncertainty-Aware Proactive Clarification for Human-LLM Agent Collaborative Visual Analytics",
+      "authors": [
+        "Yuheng Zhao",
+        "Xinhang Xie",
+        "Yicheng Gao",
+        "Tongyu Wu",
+        "Jielin Feng",
+        "Yu Zhang",
+        "Siming Chen"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34785",
+      "abstract": "Large language model (LLM) agents increasingly support visual analytics by generating data processing, statistical analysis, and visualization workflows from natural-language queries. However, ambiguous queries can produce plausible workflows that misalign with users' latent intent, requiring costly post-hoc correction. Preventing such misalignment requires agents to identify consequential ambiguity before execution while avoiding unnecessary interruptions. We introduce ClarifyVA, an uncertainty-aware proactive clarification framework for agentic visual analytics that uses a decision-theoretic method for determining what and whether to clarify. ClarifyVA approximates uncertainty about users' latent analytical intent through a belief distribution over generated candidate plans and identifies key divergent decision dimensions among plans. It selects clarification questions by balancing their expected value of clarification against interaction cost to decide whether and what to clarify. User responses will update the plan belief across multi-turn collaboration, progressively constraining the agent's execution. We implement ClarifyVA as an interactive prototype and evaluate it through a technical evaluation, case studies, and a user study. ClarifyVA improved outcome accuracy and clarification quality on controlled tasks, supported open-ended expert analysis, and increased perceived alignment and trust while reducing workload. These results demonstrate that proactive clarification can support more reliable and efficient human-LLM agent visual analytics.",
+      "external_ids": [
+        "arxiv:2612.34785"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34761",
+      "arxiv_version": "v1",
+      "title": "RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge",
+      "authors": [
+        "Shuochuan Li",
+        "Dong Wang",
+        "Patanamon Thongtanunam",
+        "Zan Wang",
+        "Wentao Zou",
+        "Pengnian Qi",
+        "Guangtai Liang",
+        "Junjie Chen"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34761",
+      "abstract": "Code review is a crucial practice for ensuring software quality, motivating extensive research on automated code review. Recent advances in code agents have further extended automated code review from analyzing isolated code changes to actively exploring repository-level context. However, existing agentic approaches rely on incremental, tool-based exploration and mainly use model parametric knowledge or predefined review rules. Such exploration driven by locally observed evidence may overlook cross-file evidence required for reliable review, while review knowledge in historical reviews (e.g., repository-specific practices and review patterns) remains underutilized. To address these limitations, we propose RAVEN, a repository-aware and review-knowledge-augmented agentic framework for review comment generation. Specifically, RAVEN first constructs a task-oriented repository navigation to guide subsequent agent exploration. It then transforms historical reviews into reusable review knowledge, enabling agents to leverage repository-specific practices and review patterns. Finally, RAVEN leverages a review harness to integrate repository navigation and review knowledge for evidence-grounded review comment generation. We conduct extensive experiments across three contemporary LLMs, showing that RAVEN consistently outperforms strong baselines in both review issue identification and localization, with average F1 improvements of 44.2% and 39.3%, respectively. Human evaluation further confirms substantially higher comment usefulness, highlighting the value of combining repository navigation with reusable review knowledge for more reliable agentic code review.",
+      "external_ids": [
+        "arxiv:2612.34761"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34661",
+      "arxiv_version": "v1",
+      "title": "SAGE: A Guardrailed LLM Tutoring System with Scaffolded Self-Regulated Learning for Adult Education",
+      "authors": [
+        "Kwan Hui Lim",
+        "Jing Ren",
+        "Yimiao Zhang",
+        "Stefanie Chye",
+        "Amy Wong"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34661",
+      "abstract": "We present SAGE (Scaffolded, Audited, Guided Education), a deployable guardrailed LLM tutoring system for adult learners. Left unrestricted, chat assistants often hand over the answer, which can improve in-the-moment performance but may erode the self-regulation that supports durable learning. SAGE wraps a commercial LLM in interface-level guardrails that require learners to engage before the model answers: a lightweight intent classifier routes each turn to one of three self-regulated-learning scaffolds (write-your-approach-first, paraphrase-before-proceeding, attempt-before-reveal), so a request to \"just give me the answer\" is held behind a guided step rather than answered outright. As a secondary safeguard, an online counterfactual fairness audit checks whether the guardrailed tutor responds differently across age band, language dominance, prior education, and digital fluency, while an agentic rectifier regenerates any flagged turn; a pseudonymous interaction log supports per-cohort analytics. The demonstration runs the same business-education prompt through an unrestricted LLM and through SAGE side by side, allowing an attendee to watch the scaffold gate hold the answer, then exercise the counterfactual swap, inspect the per-attribute audit panel, and trigger the rectifier. The system is open-source and available at https://github.com/kwanhui/public-llmLearnFair-CIKM2026 to allow other groups to deploy and audit their own scaffolds.",
+      "external_ids": [
+        "arxiv:2612.34661"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34655",
+      "arxiv_version": "v1",
+      "title": "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization",
+      "authors": [
+        "Peisong Wang",
+        "Aochuan Chen",
+        "Fangwen Mu",
+        "Zhitao Wang",
+        "Zinan Zheng",
+        "Heng Chang",
+        "Jun Zhou",
+        "Long Wang",
+        "Jia Li"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34655",
+      "abstract": "Evaluating whether LLM coding agents can build complete, stateful software systems from dense written specifications remains a critical challenge in software engineering. Existing coding benchmarks primarily focus on short-program synthesis or repository repair, leaving open how faithfully agents implement interdependent rules that only interact over long execution histories. Systematically testing such interactions is also difficult because untargeted execution rarely reaches deep, rule-specific states. To address these challenges, our key idea is to use board game digitization with a non-visual interface to isolate executable rule logic and verify implementations via deterministic differential replay over rule-targeted histories. To this end, we introduce BG-100, a benchmark requiring coding agents to turn the written rules of 100 board games into non-visual Python engines, alongside BG-DIVER, a rule-directed test generator that uses an LLM to guide gameplay toward specific rule preconditions and construct replayable test vectors. By replaying identical action sequences on submitted and verified reference engines, this framework enables reproducible, fine-grained verification of multi-turn rule interactions, quantified by Rule Fidelity, while reaching deep game states that untargeted exploration fails to cover. Across five random seeds, BG-DIVER covers 88.2% of rule requirements on average, compared to 49.6% for untargeted exploration. Evaluating five models on 9,624 hidden tests, GPT-6.1 Sol achieves the highest mean Rule Fidelity (31.45/100) and a 16.0% full-suite pass rate, with interface violations being the most common first failure for every model.",
+      "external_ids": [
+        "arxiv:2612.34655"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34647",
+      "arxiv_version": "v1",
+      "title": "Real-Time Adaptive Tour Recommendation with Agentic AI",
+      "authors": [
+        "Kwan Hui Lim",
+        "Aldy Gunawan",
+        "Carmen Kar Hang Lee"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34647",
+      "abstract": "Tour-recommendation systems, including the recent wave of LLM-based travel planners, typically stop at plan generation: given a user request, they produce a single itinerary and stop. Once the trip starts, however, tourists are left to handle disruptions such as rain, growing queues, transit breakdowns, or user fatigue. We present AdaptTour, an agentic system that continues replanning after departure; its contribution is the overall control architecture. Mid-trip signals (weather, queue length, transit disruption, user fatigue, and free-text feedback) are fused into a single context snapshot, typed triggers pass through a debounced registry, and a replanner locks the executed prefix and re-optimises the tail, re-enforcing every constraint at each pass: money budget, accessibility, per-member vetoes and boosts, and carbon preference. The LLM is used only to score candidates, with a deterministic fallback for omitted candidates, and to generate the rationale presented to the traveller; selection, sequencing, routing, and constraint checking remain deterministic. Weather is live, while crowd, transit, and fatigue are simulated for the demonstration and explicitly labelled as such in the interface. The system provides a curated five-city catalogue of POIs (Singapore, Melbourne, London, New York, Paris), per-city fare tables, five travel modes, and OSRM-routed map polylines cached on disk for offline-capable visualisation. Source code, tests, and JSONL scenario traces are publicly available to support reproduction.",
+      "external_ids": [
+        "arxiv:2612.34647"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34481",
+      "arxiv_version": "v1",
+      "title": "Where Should Agent Experience Live? Exclusive Channel Allocation for LLM Agent Co-Optimization",
+      "authors": [
+        "Shaohua Hu",
+        "Yaohui Jin",
+        "Hao He"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34481",
+      "abstract": "LLM agents store execution experience from trajectories in two media: model parameters and an external harness. Existing co-optimization methods update the two media according to a fixed topology, without considering that the same trajectory update can have different effects in different media. We find that using the same batch of trajectories to update different media induces different agent behaviors, which motivates the medium-allocation problem: which medium should carry the experience borne by a batch of trajectories. We propose \\emph{Exclusive Channel Allocation} (ECA), which compares the two agents that update different media from the same batch of trajectories at each step and allocates each batch to the better one. On AutomationBench and AppWorld, ECA outperforms the strongest baseline by 4.5 and 3.1 points, respectively, supporting the necessity of the allocation problem and the effectiveness of our scheme.",
+      "external_ids": [
+        "arxiv:2612.34481"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34437",
+      "arxiv_version": "v1",
+      "title": "REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents",
+      "authors": [
+        "Fabio Aliberti",
+        "Utkarsh Gupta",
+        "Lara Magdalena Lazier",
+        "Aritra Dhar"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34437",
+      "abstract": "AI agents execute code, commands, and API calls chosen by an LLM. Prompt injection or hallucination can steer the LLM's decisions toward malicious actions. Existing defenses are limited: guardrails are probabilistic, and monitoring models can be prompt-injected. Sandboxes limit the tool's capability and reach, but their isolation mechanisms are static and cannot distinguish benign from malicious operations. Runtime system-call and network tracing, by contrast, expose real-time tool behavior. This can serve as an audit log and enable the harness to intercept the tool in case of suspicious behavior. Tracers differ in what they can observe, their trust assumptions, and overhead, while the isolation mechanism decides whether and how a tracer can run. We study every supported combination of five isolation mechanisms and four system-call tracers to identify combinations suitable for deployment. We observe that running agent workloads is not only non-deterministic, preventing one-to-one comparison, but also costly, which inhibits large datasets and repetitive runs. We build REPLAIER, which replays recorded agent runs without LLM inference to measure each combination's cost, and a discrete-event simulator that projects this cost onto a cluster of agents. Our simulation shows the price of these combinations for a single-host and a scale-out agent deployment scenario.",
+      "external_ids": [
+        "arxiv:2612.34437"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34417",
+      "arxiv_version": "v1",
+      "title": "TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement",
+      "authors": [
+        "Jinfan Liu",
+        "Pei Liu",
+        "Shikun Huang",
+        "Yuru Wang",
+        "Wuze Zhang",
+        "Jun Ma",
+        "Kai Qiu",
+        "Hongwei Xie",
+        "Bin Wang",
+        "Guang Chen",
+        "Hangjun Ye",
+        "Zehan Zhang",
+        "Bingbing Ni"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34417",
+      "abstract": "World action models (WAMs) succeed on most atomic manipulation tasks but fail on long-horizon composite tasks, as they tend to forget the task state across interdependent subtasks. Unaware of the causal effects of their actions, they are also unable to determine where to backtrack after a failure. We cast long-horizon execution in simulation as a search problem and present TreeHarness, a harness that decomposes each task into Task, Subtask, Manipulation, and Step and attributes every failure to the layer where it occurs. Action candidates come from the WAM prompted at multiple task layers and from analytic actions, which improves the exploration of the capability space of the model. The resulting search trees serve as experience for similar situations and as a causal data engine that reveals the capability deficits of the WAM. Fine-tuning the WAM with this engine strengthens its ability to follow instructions at every task layer, which fundamentally improves long-horizon success and points toward recursive self-improvement. On RoboCasa365, TreeHarness with a frozen WAM reaches 78.7% on the official protocol and 75.6% in unseen kitchens without restoring any state, above the policy alone and agent harnesses on the same policy, and 90.6% and 89.6% with checkpoint restore.",
+      "external_ids": [
+        "arxiv:2612.34417"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34369",
+      "arxiv_version": "v1",
+      "title": "Parallel detection of spatiotemporal photon correlations enables efficient sunlight-driven ghost imaging",
+      "authors": [
+        "Jasvinder Brar",
+        "Cheng Li",
+        "Sergei Kulkov",
+        "Andrei Nomerotski",
+        "Hanieh Fattahi"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34369",
+      "abstract": "Harnessing sunlight directly for photonic technologies offers a more sustainable alternative to electrically powered laser sources, yet requires efficient photon detection over a broader spatial spectrum. Here, we demonstrate fast ghost imaging using correlated photon pairs generated by sunlight-pumped spontaneous parametric down-conversion (SPDC). By employing a data-driven, single-photon-sensitive camera with nanosecond timing resolution, we simultaneously resolve spatial and temporal photon correlations across the entire field of view, significantly enhancing the efficiency of ghost image reconstruction. At an average pump power of 300 nW, we obtain a ghost image of a double slit within 160 min, achieving a signal-to-noise ratio of 10.5 and a contrast-to-noise ratio of 4.6. Compared with previous demonstrations of sunlight-pumped SPDC-based ghost imaging, our approach reduces the acquisition time while improving image quality at lower pump powers. Furthermore, the detected photon-pair rate of 21 Hz per uW of pump power is comparable to ghost imaging using laser-pumped SPDC. These results establish sunlight as a viable pump source for correlation-based imaging and pave the way towards photonic quantum technologies with reduced reliance on electrically powered light sources",
+      "external_ids": [
+        "arxiv:2612.34369"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34363",
+      "arxiv_version": "v1",
+      "title": "Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents",
+      "authors": [
+        "Zixuan Chen",
+        "Haiping Wang",
+        "Yuxin Qi",
+        "Zirui Wan",
+        "Hao Wang",
+        "Hao Mei"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34363",
+      "abstract": "Multi-agent large language model (LLM) services often share long contexts from one specialized model to another. Recomputing the receiver's key-value (KV) cache repeats prefix work, but existing state-of-the-art migration methods repair the cache only on the receiver and leave sender compute idle. We present \\solution, which co-schedules sender compute, network transfer, and receiver compute to achieve high-performance KV cache migration. At each layer, \\solution chooses direct KV reuse, sender-side projection, receiver-side projection, or receiver recomputation. Cache-Ready Operation Selection and Scheduling (CROSS) profiles unsafe choices, searches route assignments using measured costs, and validates complete plans end to end against a task-score gate. It returns the minimum-latency validated plan within the screened space under the profiled cost model. We implement \\solution on vLLM and evaluate it on a two-node cluster with 16 A100-80GB GPUs using nine model pairs from 0.5B to 70B parameters and 10 to 400 Gbps links. At 100 Gbps, \\solution reduces time to first token (TTFT) by up to 80.7\\% relative to the state-of-the-art methods. Across 21 cases spanning seven model pairs and three datasets, \\solution loses at most 2.1\\% in absolute task score, while KV projection weights use at most 0.04\\% of GPU memory.",
+      "external_ids": [
+        "arxiv:2612.34363"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34304",
+      "arxiv_version": "v1",
+      "title": "O-Machine: Asynchronous Agent Harnesses for Persistent Intelligence",
+      "authors": [
+        "Xiaohang Nie",
+        "Zhengxi Yu",
+        "Youling Xiang",
+        "Zihan Guo",
+        "Hanwen Zhu",
+        "Yuanjian Zhou",
+        "Weinan Zhang"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34304",
+      "abstract": "As agents take on longer tasks, limited human attention favors a single persistent interface for conversation, external triggers, and background work. A new message may ask an unrelated question or revise a task already underway. A sequential ReAct loop delays the question, while eager execution can make the revision arrive too late. We introduce O-Machine, an asynchronous harness that lets a single agent run multiple tasks concurrently. It runs speculative trajectories on shared snapshots, coalesces revisions while effects remain revocable, and checks semantic commutativity before commit. Across AppWorld with InterventionBench, Gaia2, and 2,000 simulated worlds spanning 8K to 1M initial tokens, O-Machine cuts quick-request latency by a factor of 11 to 18 and session API cost by 38% to 55% relative to queueing. It reduces cost by 16% to 49% relative to buffered strict optimistic concurrency control. In simulation, the mean commit violation rate is 0.14%, with zero uncommitted action leaks.",
+      "external_ids": [
+        "arxiv:2612.34304"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34283",
+      "arxiv_version": "v1",
+      "title": "KMAP-E: A Knowledge-Graph Controlled LLM Peer Learning System with Evidence Traces",
+      "authors": [
+        "Kosei Nakazono",
+        "Qiang Ma"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34283",
+      "abstract": "Large language model (LLM) tutors can reduce learners' opportunities to explain and correct ideas when they disclose answers too early. We present KMAP-E, an evidence-reporting extension of the KMAP multi-agent peer-learning architecture. KMAP-E controls the educational context supplied to LLM agents with a prerequisite graph, scoped peer subgraphs, and access changes based on recorded dialogue evidence. An eight-state interaction record, an explicit action inventory, and turn constraints expose the policy used to select speakers and moves. These records are control variables rather than validated measures of learner knowledge, and graph scoping cannot remove an LLM's parametric knowledge. We report a formative between-subjects pilot with nine students. In 60-minute sessions, KMAP-E's mean test-score gain was 56.7 score units, compared with 100.0 for a definition-focused baseline and 126.7 for a prompt-based knowledge-control baseline. KMAP-E received the highest perceived dialogue-diversity rating (4.67/5), but showed neither a short-session test-gain advantage nor a group-level advantage in exploratory LLM-coded dialogue labels. Thus, the contribution is an auditable control design and a transparent account of its observed trade-offs, not evidence of learning effectiveness.",
+      "external_ids": [
+        "arxiv:2612.34283"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34253",
+      "arxiv_version": "v1",
+      "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+      "authors": [
+        "Seonho An",
+        "Min-Soo Kim"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34253",
+      "abstract": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a coverage--cost trade-off: full-scan retrieval avoids candidate omission but must repeatedly scan the entire interaction history, whereas cascading retrieval reduces cost but risks irreversibly excluding relevant evidence. Iterative retrieval also cannot reliably detect omissions when the retrieved context provides no indication that relevant evidence is missing. We introduce RepeatMem, an attachable retrieval module that materializes reusable, query-independent key-to-session access paths as sessions arrive. At inference time, RepeatMem generates a Boolean selection program based on the given query, derives scope conditions, expands candidates from constituent posting lists, and ranks them using logical distance and key specificity. The resulting scope-aware ranking is fused with the native agent-memory retrieval result. Experiments on three long-term memory benchmarks with three agent memory systems show that RepeatMem consistently improves retrieval accuracy and evidence coverage, as well as downstream answer quality, while remaining far more efficient than full-scan retrieval. Our code is available at this link: https://github.com/asmath472/RepeatMem.",
+      "external_ids": [
+        "arxiv:2612.34253"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34244",
+      "arxiv_version": "v1",
+      "title": "A Recursive Self-Improving Harness for Training-Free Generalist Navigation",
+      "authors": [
+        "Zeyu Jiang",
+        "Yufei Zhang",
+        "Changqing Zhou",
+        "Changhao Chen"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34244",
+      "abstract": "Generalist embodied navigation requires agents to adapt their behavior as task objectives, spatial contexts, and environmental conditions evolve. While recent agentic navigation methods leverage pretrained vision-language models (VLMs) for flexible reasoning, they remain largely task-specific and lack mechanisms for reusing experience across tasks and environments. We introduce RING-Nav, a recursive self-improving (RSI) harness for training-free generalist navigation. RING-Nav maintains a contextualized navigation state (CNS) that unifies task progress, spatial evidence, episodic memory, and tool feedback, enabling a frozen VLM to dynamically orchestrate shared navigation tools. To support continuous improvement across episodes, an RSI experience graph (RSI-EG) records contextualized tool transitions and their outcomes, retrieves relevant past experience, and guides subsequent tool decisions without updating model parameters. RING-Nav thus unifies spatially grounded tool orchestration (SGTO) with experience-driven self-improvement, enabling a single navigation agent to adapt across diverse tasks and environments. Extensive experiments show that RING-Nav achieves higher success rates than representative baselines across both single-task and heterogeneous multi-stage navigation.",
+      "external_ids": [
+        "arxiv:2612.34244"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.34237",
+      "arxiv_version": "v1",
+      "title": "Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction",
+      "authors": [
+        "Yunfei Liu",
+        "Youqiang Gui",
+        "Yu Li"
+      ],
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34237",
+      "abstract": "Real-world social robotics is inherently multimodal, asynchronous, and interruptible. Robots must be capable of perceiving and interpreting human behaviors through visual and auditory channels, promptly providing appropriate verbal and physical feedback. On the human side, users can speak over the robot, reference new objects, or trigger safety protocols at any time, and these interactions may occur in multiple iterative loops. Existing embodied robots still focus on manipulation or co-speech motion generation, and interaction with humans remains underexplored. We propose EIH (Embodied Interaction Harness), a full-dulplex real-time runtime that transforms multimodal sensor streams into typed events, enacts rapid reflex policies with explicit safety and recovery mechanisms, synchronizes speech with motion, and records replayable interaction traces. EIH unifies a voice gateway, visual event sources, and actuators via a shared message bus. On a physical humanoid, session traces compare barge-in halt and recovery against a turn-based control that forbids mid-utterance cancel; matched scripts ablate visual-event commits and the slow deliberation path. We also propose a training-free motion realizer that produces semantically rich, speech-aligned co-speech motion and follows instructions; the system supports plug-and-play modules. Experiments show gains in interaction fluency and robustness, with co-speech motion on the same humanoid.",
+      "external_ids": [
+        "arxiv:2612.34237"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-22T15:25:01+08:00",
+      "last_seen_at": "2026-12-22T15:25:01+08:00"
+    },
+    {
+      "source": "arxiv",
       "arxiv_id": "2612.31359",
       "arxiv_version": "v1",
       "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
@@ -13743,7 +14257,7 @@
     }
   ],
   "last_run": {
-    "at": "2026-12-21T15:01:04+08:00",
+    "at": "2026-12-22T15:25:01+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -13754,11 +14268,11 @@
       "\"LLM agent\" harness",
       "test-time harness evolution"
     ],
-    "fetched": 55,
-    "merged": 23,
-    "new": 13
+    "fetched": 45,
+    "merged": 18,
+    "new": 18
   },
   "schema_version": 1,
   "topic": "agent harness",
-  "updated_at": "2026-12-21T15:01:04+08:00"
+  "updated_at": "2026-12-22T15:25:01+08:00"
 }
