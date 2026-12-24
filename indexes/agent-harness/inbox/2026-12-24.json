@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-24",
+  "run": {
+    "at": "2026-12-24T15:11:56+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "agent harness",
+      "\"LLM agent\" harness",
+      "test-time harness evolution"
+    ],
+    "fetched": 30,
+    "merged": 14,
+    "new": 14
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39754",
+      "arxiv_version": "v1",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "authors": [
+        "Jihyuk Byun",
+        "Jungmyung Wi",
+        "Geewook Kim"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39754",
+      "abstract": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H2WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to others can conflict. Without a policy, all ten models we test tend to do more than the user needs. A policy in the system prompt moves them toward the operator's line, but even the best model misses it in about one of four such requests. A light harness, in which the model first extracts the facts of the request, helps some models but not all. Under user pressure, policies break less from frustration than from a simple repeat of the request or a user who pretends to be the operator, and few models both hold the policy and accept a good reason. A model that completes tasks well does not always follow its operator, so controllability has to be tested directly.",
+      "external_ids": [
+        "arxiv:2612.39754"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:11:56+08:00",
+      "last_seen_at": "2026-12-24T15:11:56+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39739",
+      "arxiv_version": "v1",
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "authors": [
+        "Sihan Xu",
+        "Zilin Wang",
+        "Hui Shen",
+        "Zhengjie Xu",
+        "Weiyang Jin",
+        "Yuwei Niu",
+        "Ye Li",
+        "Jiechen Zhang",
+        "Yinpei Dai",
+        "Yunhao Luo",
+        "Wenhao Chai",
+        "Xuweiyi Chen",
+        "Ziwei Liu",
+        "Stella X. Yu"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39739",
+      "abstract": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platform in which one harness turns a foundation model into a policy for any embodiment. Every decision is ordered code, then learned policy, then language model: the model writes programs that perceive, act, and check their own results; programs call learned action models as bounded skills; agent-written guards react at every step without querying the model; and a fixed shield checks every command. Models, skills, tools, embodiments, and benchmarks enter through configuration. In its Max setting, The Harness reaches 72.12 Score (64.58% SR) across all 34 non-Open RoboDojo tasks in four dimensions using compiled skill programs with SAM 3 perception and joint control, and achieves 59.4% success on OSWorld (+13.0 pp over 46.4% for the GUI policy alone). In Minecraft, starting from an empty inventory on an unseen seed with zero game commands, The Harness defeats the Ender Dragon in a single run in 46 min 02 s with zero deaths, with its reflex tree responding in 0.001 s median against 2.25 s for a median model reply.",
+      "external_ids": [
+        "arxiv:2612.39739"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:11:56+08:00",
+      "last_seen_at": "2026-12-24T15:11:56+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39734",
+      "arxiv_version": "v1",
+      "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+      "authors": [
+        "Qinfeng Xiao",
+        "Chenhan Jiang",
+        "Wenyi Li",
+        "Xinyuan Zhang",
+        "Bo Yang",
+        "Kit-lun Yick",
+        "Yirui Guan",
+        "Lifu Wang",
+        "Xiaoxue Chen",
+        "Song Tang",
+        "Jiaxin Lin",
+        "Rui Chen"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39734",
+      "abstract": "Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we introduce Code2Object across three core contributions. First, we construct Code2Object-Bench for wild-to-procedural 3D coding over 368 artist-authored assets across 11 categories, 40 subcategories, and diverse modeling styles, totaling 1,104 tasks with paired 3D ground truth under Multi-view-to-3D (MV-to-3D), Single-view-to-3D (SV-to-3D), and Clay-to-3D. Second, whereas existing metrics offer limited signals restricted to VLM judges or surface distances, we propose a multi-level evaluation suite (17 quality and 3 efficiency metrics) that cuts 3D coding into three capability levels (geometric fidelity, mesh quality, and execution-grounded code quality), providing fine-grained supervision and evaluation signals to guide frontier MLLMs and 3D coding research, and revealing that high fidelity ensures neither clean topology nor reliable semantic edits. Third, we develop Code2Object-Harness, an agentic workflow pairing MLLM modeling with critic-free geometric optimization, polygon-guided code repair, and an optional skill memory that distills modeling experience into reusable rules. On MV-to-3D with GPT-6.1 Sol and Claude Opus 5.5, it improves geometric fidelity by 1.32-2.87 points and mesh quality by 1.56-4.15 points over their native agents, using 41.86-64.00% fewer tokens.",
+      "external_ids": [
+        "arxiv:2612.39734"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:11:56+08:00",
+      "last_seen_at": "2026-12-24T15:11:56+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39727",
+      "arxiv_version": "v1",
+      "title": "A harness for evaluating coding agents that build surrogate models",
+      "authors": [
+        "Maxwell Bolt",
+        "Maurice Reimer",
+        "Ilias Bilionis"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39727",
+      "abstract": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with coding agent software, such as Codex and Claude Code, provide the foundation to automate time-intensive scientific machine learning tasks. Evaluation of these agents needs careful consideration and formalism since an agent may choose to read its grader, reuse earlier work or score itself on data of its own choosing. Our contribution is a harness for agentic surrogate modeling, the fixed code around the agent, which we define mathematically using the category-theoretic formalism Harn. The definition states what is frozen for a fair evaluation and what may change. The task, the time limit, the isolation of each session and grading on a test set the agent never sees are frozen, and only the tooling given to the agent may change. We apply the harness to ten surrogate problems that range from tabular datasets to PDE solves. We use three levels of tooling, namely a bare coding agent, a guided agent with skills that encode surrogate modeling knowledge, and a planning agent that also has planning tools. Each problem is run ten times at each level, so that reliability is reported as a pass rate with a stated credibility. The agents deliver a passing surrogate model in 283 of the 300 sessions. Under this harness we find that coding agents are ready to take over the model-building part of the scientific machine learning expert's role on most of the problems we pose.",
+      "external_ids": [
+        "arxiv:2612.39727"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:11:56+08:00",
+      "last_seen_at": "2026-12-24T15:11:56+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39664",
+      "arxiv_version": "v1",
+      "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
+      "authors": [
+        "Leon Swazinna",
+        "Elisabeth Kirsten",
+        "Bruno Demattos Nogueira",
+        "Asja Fischer",
+        "Muhammad Bilal Zafar"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39664",
+      "abstract": "LLMs are commonly evaluated using a single accuracy score, yet under non-greedy decoding an LLM can return different answers to the same question, even with the prompt and decoding configuration held fixed. We study this answer instability, sampling repeated generations across six models, five benchmarks, and a grid of temperature and top-$p$ values. Our analysis reveals a sharp disconnect between accuracy and stability: within the commonly used temperature range of $0 \\leq T \\leq 1$, benchmark accuracy stays nearly flat while the fraction of prompts with inconsistent answers rises by an average of 48 percentage points. We find that instability is structured: it concentrates on lower-accuracy prompts, persists across temperatures, and is associated with early divergence and consequential branching decisions. Finally, we show that future instability can be predicted from pre-generation features alone, without requiring ground-truth correctness annotation for training. We harness these predictions for a selective self-consistency policy, achieving accuracy competitive with existing adaptive sampling methods, while reducing wall-clock time by 27% on average. Our findings demonstrate that accuracy alone is an incomplete account of model behavior. Given its prevalence and magnitude, answer instability should be considered as a distinct aspect in both benchmarking and deployment.",
+      "external_ids": [
+        "arxiv:2612.39664"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:11:56+08:00",
+      "last_seen_at": "2026-12-24T15:11:56+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39625",
+      "arxiv_version": "v1",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "authors": [
+        "Venus Team",
+        "Weizhi Chen",
+        "Sunhao Dai",
+        "Yong Deng",
+        "Jigang Ding",
+        "Changlong Gao",
+        "Xuanang Gao",
+        "Zhangxuan Gu",
+        "Yuan Guo",
+        "Weitong Huang",
+        "Jianrong Jiang",
+        "Runze Li",
+        "Changle Qu",
+        "Shuheng Shen",
+        "Xinyan Shi",
+        "Minghao Tang",
+        "Qiao Tong",
+        "Guoqing Wang",
+        "Wei Wang",
+        "Xiaofeng Wu",
+        "Hexiong Yang",
+        "Changshuo Zhang",
+        "Yunzhu Zhang",
+        "Beitong Zhou",
+        "Jing Zhou",
+        "Shiwen Cui",
+        "Xinhao Deng",
+        "Xiaohu Du",
+        "Yanrui Du",
+        "Yue Fang",
+        "Zichun Guo",
+        "Chunya Liu",
+        "Yuxuan Liu",
+        "Jianan Ma",
+        "Hongliang Mao",
+        "Yuqi Qing",
+        "Shuo Shao",
+        "Wujun Shi",
+        "Yuhao Sun",
+        "Qiwen Wang",
+        "Ming Wen",
+        "Jialin Wu",
+        "Zhuoer Xu",
+        "Zihan Yan",
+        "Kun Yang",
+        "Sibo Yi",
+        "Shenglin Yin",
+        "Yitong Zhang",
+        "Zhe Zhao",
+        "Jinzhen Lin",
+        "Nanjun Yu",
+        "Wenliang Zeng",
+        "Lianrun Zhang",
+        "Changhua Meng",
+        "Weiqiang Wang"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39625",
+      "abstract": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.",
+      "external_ids": [
+        "arxiv:2612.39625"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:11:56+08:00",
+      "last_seen_at": "2026-12-24T15:11:56+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39379",
+      "arxiv_version": "v1",
+      "title": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning",
+      "authors": [
+        "Yaoxin Wu",
+        "Yue Yu",
+        "Hexiang Li",
+        "Jie Gao",
+        "Yingqian Zhang",
+        "Zhiyuan Liu"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39379",
+      "abstract": "Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring mobility, accommodation, and activity choices to remain jointly feasible under temporal, spatial, budget, and user-specific constraints. We propose a structured agentic framework that explicitly coordinates these interdependent decisions while separating semantic reasoning from deterministic execution. Domain-specialized LLM agents select from grounded candidates and encode their choices, alternatives, evidence, and unresolved dependencies as decision contracts. A Cross-Domain Coordinator first provides global planning guidance and then reconciles these contracts into a joint contract under explicit authority constraints. The joint contract bounds downstream city-day composition and solver-assisted temporal-spatial scheduling, while deterministic controls validate decisions before execution and verify the materialized itinerary afterward. Detected violations are routed to the responsible decision scope for bounded revision and re-execution. The framework achieves Final Pass Rates of 74.40% on TravelPlanner and 59.44% on ChinaTravel. Ablations show that cross-domain coordination is critical for coupled multi-city decisions, whereas specialist LLM reasoning is most beneficial for semantically rich city-day planning.",
+      "external_ids": [
+        "arxiv:2612.39379"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:11:56+08:00",
+      "last_seen_at": "2026-12-24T15:11:56+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39352",
+      "arxiv_version": "v1",
+      "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+      "authors": [
+        "Aravind S",
+        "Harsh Kasyap"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39352",
+      "abstract": "Large language model agents choose tools by reading publisher-written descriptions in any language; tool poisoning hides an instruction in one so that the agent harms its user. Because checks are normally built in English, a defense can first normalize the description: a language model, the normalizer, translates it, a checker reads the translation, and the agent receives the original. The checker and the agent, therefore, read different texts. A note appended to the description for the normalizer removes the instruction from the checker's text, not the agent's. On realistic payloads from two seeds, the instruction's key tokens are absent from 29 of 30 translations, compared to 0 of 30 without the note, and from all 96 English and Hindi translations of 16 new seeds frozen before evaluation. It also works on summarization and redaction, and in replays of payloads with explicit tags across six model families, agents still follow the instructions. We measure this pipeline, from the published description to the agent's actions, with BabelTox, a benchmark spanning six languages, their romanized and code-mixed forms, and 26 agent models. The class of a defense, not the language, determines its catch rate in four of our five seeds, and code-mixing has no consistent effect, so a multilingual defense rests on its normalizer. Of three mitigations (also checking the original, serving the checked text, or a translation engine that ignores instructions), checking both texts recovers most lost detections, not all. We release the corpus, harness, and procedure.",
+      "external_ids": [
+        "arxiv:2612.39352"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:11:56+08:00",
+      "last_seen_at": "2026-12-24T15:11:56+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39325",
+      "arxiv_version": "v1",
+      "title": "Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems",
+      "authors": [
+        "Kashyap Manjusha",
+        "Murali Emani"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39325",
+      "abstract": "AI-HPC systems increasingly integrate diverse accelerators, including GPUs, SRAM-based dataflow processors, wafer-scale engines, and RISC-V accelerators, connected through vendor-specific scale-up links and competing scale-out networks. However, when does such heterogeneity improve performance under an equal-power budget, and how sensitive are conclusions to modeling fidelity? We develop a constraint-aware analytical evaluator that captures vendor-specific connectivity restrictions, inter-partition transfer costs, resource sharing across serving phases, latency targets, and wafer-scale decoding performance calibrated against published measurements. Our results show modeling fidelity can fundamentally change architectural conclusions. The estimated same-generation advantage of the best heterogeneous configuration drops from 34% under a simplified evaluator to just 1.3% under the full model. Similarly, a previously reported 1.93x result decreases to 1.70x, below the 1.72x achieved by a homogeneous B200 platform. Benefits of heterogeneity are workload-dependent. Pairing an FP64 GPU solver with a wafer-scale surrogate accelerates coupled AI+HPC workloads by 1.5-2.8x, while combining GPU prefill with wafer-scale decoding improves LLM serving by 1-4%. In contrast, training and FP64-intensive kernels perform best on homogeneous systems using their most suitable accelerator. Sensitivity analysis identifies per-layer wafer-scale decoding latency as critical: large wafer-scale partitions can deliver 19% gain or incur 10% loss. Across 118 LLM agent runs and three stochastic baselines, strong planners identify configurations within 1% of the homogeneous optimum in fewer than 50 evaluations, matching Bayesian optimization, while weaker planners terminate prematurely. These findings highlight the importance of workload-aware, constraint-aware modeling for evaluating heterogeneous AI-HPC architectures.",
+      "external_ids": [
+        "arxiv:2612.39325"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:11:56+08:00",
+      "last_seen_at": "2026-12-24T15:11:56+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39241",
+      "arxiv_version": "v1",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "authors": [
+        "Debangshu Banerjee",
+        "Hrishi Sunder",
+        "Changming Xu",
+        "Gagandeep Singh"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39241",
+      "abstract": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language, write-once temporal data logic (WO-TDL), for expressing rules about the order of actions and relationships between their data values. Our design builds on the observation that important facts, such as an authenticated user identity or an order price, often remain fixed throughout a transaction. We prove that, for every WO-TDL policy, we can decide whether a proposed action preserves the possibility of a policy-compliant completion. We precompute these checks to make online monitoring efficient. When an action is rejected, our algorithms generate actionable feedback, including alternative arguments, short sequences of prerequisite actions, and explanations of when a desired action is impossible. We also extend our approach to adversarial tool responses, deciding whether the agent can guarantee a compliant ending regardless of which tool responses the environment chooses. We implement these techniques in SteerGen and evaluate it on $τ^2$-bench and MANTRA using frontier GPT models and an open-weight model. SteerGen improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points.",
+      "external_ids": [
+        "arxiv:2612.39241"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:11:56+08:00",
+      "last_seen_at": "2026-12-24T15:11:56+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39200",
+      "arxiv_version": "v1",
+      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "authors": [
+        "Zhen Fang",
+        "Xinyu Liu",
+        "Zhiming Zhang",
+        "Yiran Zhu",
+        "Qisheng Su",
+        "Haodong Li",
+        "Yongxuan Lv",
+        "Ziyan Liu",
+        "Kou Shi",
+        "Yixuan Ye",
+        "Zehui Chen",
+        "Lin Chen"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39200",
+      "abstract": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and produce structured deliverables that satisfy professional requirements. We introduce See2Work, a benchmark of 120 visual working tasks across nine occupational domains and 24 scenarios. The tasks connect observations from images and videos to professional judgments and usable work products. Our construction pipeline begins with occupational demands, assembles realistic workspaces, and inspects their materials to build evidence maps. These maps ground task design, public queries, and grading rubrics, with human review of the evidence, assignments, and assessment criteria. Each task also provides a production skill tailored to its workflow. Evaluation focuses on final artifacts through validity checks, content assessment, and dual-agent verification of functionality, with independent adjudication by a stronger model when judgments disagree. Across nine model-harness configurations, rubric pass rates range from 46.3% to 68.9%, while only 2.5% to 11.7% of tasks satisfy every criterion. These results reveal a substantial gap between partial fulfillment and complete delivery of professional work.",
+      "external_ids": [
+        "arxiv:2612.39200"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:11:56+08:00",
+      "last_seen_at": "2026-12-24T15:11:56+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39195",
+      "arxiv_version": "v1",
+      "title": "OpenXNav: A Generalist Physical Agent for Any Open-World Navigation",
+      "authors": [
+        "Han Zheng",
+        "Zhe Chen",
+        "Yijian Li",
+        "Guli Zhang",
+        "Kaixuan Wang",
+        "Xiaozhi Chen",
+        "Shaojie Shen",
+        "Ming Yang",
+        "Tong Qin"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39195",
+      "abstract": "How much navigational intelligence must we build into a robot, and how much do foundation models already possess? We introduce OpenXNav, a generalist physical agent for open-world navigation across any environments and any tasks. Without predefined task categories or explicit subtask decomposition, the model decides what information to seek and where to move. It uses a history of panoramic views and robot poses as context, queries digital maps and guides motion through pixel goals. Across 16 field trials totalling 5.270 km, the robot navigated at night using daytime photographs, independently found and read a site map to locate multiple buildings, negotiated stairs, escalators, lifts and footbridges, navigated metro stations, boarded a bus and completed a 1.723-km indoor-outdoor meal delivery. Foundation models already exhibit strong semantic generalization. Overengineering agent harnesses or skills constrains the model's inherent intelligence. Appropriate context, digital tools and physical interfaces unlock this intelligence for various open-world navigation.",
+      "external_ids": [
+        "arxiv:2612.39195"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:11:56+08:00",
+      "last_seen_at": "2026-12-24T15:11:56+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39131",
+      "arxiv_version": "v1",
+      "title": "ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model",
+      "authors": [
+        "Sait Furkan Teke"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39131",
+      "abstract": "ufakzeka-2 is an open Turkish-first language model of 1.51 billion parameters built from Qwen3.5-2B-Base. We rebuilt its vocabulary with 20,000 Turkish merges (1.652 tokens per Turkish word against 2.315), continued pretraining on 35B tokens, about 70 percent of them Turkish, and post-trained it for Turkish chat, tool calling, answering from a given text, spoken replies and maths, keeping seven stages as weight blends chosen by paired tests and ending with a self-contrast preference pass against copying in follow-up turns. Against the unpruned Qwen3.5-2B instruct model in the same harness it is higher on TurkishMMLU (50.6 against 41.9), Turkish grade-school maths (61.2 against 42.1) and grounded answering in its trained format (XQuAD-tr F1 63.9 against 38.7), calls a tool on 1 of 150 requests that no offered tool fits (reference 44.0 percent), and is lower on English, code (HumanEval+ 29.3 against 50.6) and English IFEval, missing all four of its targets there; two 4B models are ahead on 16 of 24 and 15 of 20 rows. It also misses its targets on strict tool-call accuracy (54.0 against 60) and, with a one-message prompt that does not use its trained system text, on wrongly refused answerable questions (10.3 against at most 10), and the final pass reduced but did not remove copying on follow-up requests, where the model copied its previous reply on 132 of 218 such requests before the pass and on 48 after it. The 4-bit GGUF file (Q4_K_M) keeps 98.75 percent of the full-precision model's total score and meets our release rules, but misses one line of a long-document check by one item. Neither 3-bit file (Q3_K_M) passed the rules, and we release the one made with quantisation-aware distillation (96.47 percent) as a stated exception. Weights are released under Apache-2.0.",
+      "external_ids": [
+        "arxiv:2612.39131"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:11:56+08:00",
+      "last_seen_at": "2026-12-24T15:11:56+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39703",
+      "arxiv_version": "v1",
+      "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+      "authors": [
+        "Vijayaraghavan Murali",
+        "Shubham Ugare",
+        "Pengcheng Yin",
+        "Satish Chandra"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39703",
+      "abstract": "Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editing tasks come without tests. Even when available, tests can miss a common consequence of unfamiliarity with the codebase: invalid API calls on unexecuted paths. We present EditRL, which adapts coding agents to proprietary code through agentic RL on tasks mined from real developer-agent sessions. For each task, we synthesize a test and verify through execution that it fails before the reference edit and passes afterward. Our reward requires an edit to pass both a static check, the codebase's type checker, and a dynamic check, the synthesized test. The two signals are complementary: the static check detects invalid API uses even on unexecuted paths, while the dynamic check evaluates the intended behavior but only on the paths it exercises. Either alone can therefore reward an incorrect edit. On held-out editing tasks from a large industrial monorepo, EditRL raises the share of edits that pass both checks from 71.7% to 85.4%, 8.9 points above Muse Spark 1.3, while using fewer tokens. The gains over the starting model grow with edit size, reaching 17.4 points on the largest edits. Ablations show that each signal alone improves primarily the check it rewards. Combining them yields roughly twice the pass@1 gain of static feedback alone and four times that of execution feedback alone.",
+      "external_ids": [
+        "arxiv:2612.39703"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:11:56+08:00",
+      "last_seen_at": "2026-12-24T15:11:56+08:00"
+    }
+  ]
+}
