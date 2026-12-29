@@ -1,6 +1,508 @@
 {
   "candidates": [
     {
+      "source": "arxiv",
+      "arxiv_id": "2612.44685",
+      "arxiv_version": "v1",
+      "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+      "authors": [
+        "Jiarun Liu",
+        "Yutang Ge",
+        "Xueqing Chen",
+        "Changhao Nai",
+        "Boxiao Wang",
+        "Zhaoran Feng",
+        "Yaning Cui",
+        "Hanzheng Li",
+        "Peng Jin",
+        "Fanjie Xu",
+        "Xiaohong Ji",
+        "Tianci Yangfeng",
+        "Junjie Wang",
+        "Yongqi Jin",
+        "Zheng Zhang",
+        "Hongshuai Wang",
+        "Muhao Ge",
+        "Dongxu Cui",
+        "Qi Wen",
+        "Zexu Xiao",
+        "Kun Liu",
+        "Jiankun Wang",
+        "Jinbo Hu",
+        "Wenbo Shen",
+        "Baoshuo Jia",
+        "Ye Li",
+        "Ruoxue Liao",
+        "Linfeng Zhang",
+        "Weinan E",
+        "Guojiang Zhao",
+        "Zhifeng Gao"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44685",
+      "abstract": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. A dual reward credits correct identifications and gives a bonus for recovering the answer when every call to System 1 ranks another molecule first. From 400613 molecular records we construct 23808 bilingual question pairs, grouped by available evidence to define a curriculum for mixed RL. Alignment RL then teaches the agent to request missing evidence and explain its ranking. We also study world modeling and on-policy distillation. ShiftMind-176B combines a looped Transformer with recursive self-improvement at inference time. Built on Flash Next with 6B active backbone parameters per token, it leads both benchmarks with Top-1 accuracies of 91.41% on Spectune-524 and 90.20% on FairNMR-500 with formula (90.82% overall). On Spectune-524, its Top-1 accuracy exceeds the specialist's top-20 coverage by 4.01 percentage points. These results suggest that agents can help chemists recover overlooked structures, raising the question of whether similar gains are possible beyond NMR.",
+      "external_ids": [
+        "arxiv:2612.44685"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44661",
+      "arxiv_version": "v1",
+      "title": "LeanDB: Verifying Synthesized Query Engines With Lean",
+      "authors": [
+        "Alexandru Oltean",
+        "Mihail Stoian",
+        "Cristian Rusu",
+        "Andreas Kipf"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44661",
+      "abstract": "Recent work uses LLMs to synthesize query engines for SQL workloads, with substantial speedups over general-purpose query engines like DuckDB and Umbra. The question of their correctness with respect to a formal semantics of relational calculus has been less explored. We present ongoing work to formally verify the correctness of LLM-generated database query engines in Lean. We formalize a relational calculus as a first-order query language over finite domains and use its semantics as a declarative specification of SQL query behavior. Our generated engine code is written in Rust, and we make use of Aeneas to perform functional extraction of Rust into monadic Lean programs. By introducing an abstraction relation between Rust's representation of the database and first-order models, we are able to employ Aeneas' WP-style calculus to prove refinement between (i) the extracted Rust code and (ii) its first-order declarative spec. Preliminary results indicate that agentic tools make the automation of these Lean proofs feasible. The resulting pipeline amounts to a form of translation-validation of Rust: for the fragment of SQL that we target, we obtain Rust-level proofs of functional correctness, which further imply termination and panic freedom.",
+      "external_ids": [
+        "arxiv:2612.44661"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44660",
+      "arxiv_version": "v1",
+      "title": "Polyphony: Recursive Self-Improvement for Agent Red-Teaming",
+      "authors": [
+        "Tengyun Ma",
+        "Yihao Zhang",
+        "Hangsheng Zhang",
+        "Meng Sun",
+        "Daojing He"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44660",
+      "abstract": "An automated red team can build a library of successful tests without ever producing one program that reproduces them together. We present Polyphony, a recursive self-improvement framework for agent red-teaming in real interactive environments, where safety failures alter system state and cause tangible harm. Driven by execution-grounded environment feedback, Polyphony jointly evolves the red-team agent system itself, covering both its runtime harness and its attack strategies. It decouples exploration from integration: per-case trainers develop local edits under coverage-first scheduling, while an asynchronous integrator merges these updates through optimistic checks and closed-loop repair. Trained across 512 red-teaming tasks spanning diverse environments and objectives, the frozen red-team agent raises the attack success rate on 192 held-out test tasks from 74.9% to 91.6% while sending 34.1% fewer messages, and transfers zero-shot to an unseen agent framework, lifting success from 71.9% to 79.6%. During learning, self-evolution also resolves scaling bottlenecks arising from strategy accumulation and harness faults by refactoring how strategies are invoked, shifting from eager instruction loading to lightweight routing with on-demand loading across hundreds of stateful environments.",
+      "external_ids": [
+        "arxiv:2612.44660"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44623",
+      "arxiv_version": "v1",
+      "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
+      "authors": [
+        "Jincheng Wang",
+        "Min Zheng"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44623",
+      "abstract": "Path-directed testing for large language model (LLM) agents is an essential yet unmet need. Enterprises govern agent workflows with natural-language directives (e.g., skills, system prompts, and standard operating procedures), yet verifying specific conditional paths remains hard because directives are unstructured and traces require auditing for both path adherence and rule compliance. We present AgentGo, the first path-directed testing framework for directive-following LLM agents. Building on agent control-flow graph (ACFG) compilation, AgentGo models any target path as an ordered branch-decision sequence and solves its joint guards with Z3 to synthesize a concrete user prompt. After execution, it passively aligns traces over the full ACFG and uses an alignment-assisted three-judge oracle to separate passes from path deviations, execution violations, generation issues, and environment limits. Across 269 directives and 4,808 runs over two harnesses and four LLMs, AgentGo raises macro target yield by +30.2% (88.2% versus 58.0%), uncovers 2.07x more agent faults, and exposes 727 fault runs, with 56.5% of execution violations occurring along aligned paths.",
+      "external_ids": [
+        "arxiv:2612.44623"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness",
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44616",
+      "arxiv_version": "v1",
+      "title": "PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair",
+      "authors": [
+        "Peng Ying",
+        "Zhongnian Li",
+        "Xinzheng Xu",
+        "Zhixiao Wang"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44616",
+      "abstract": "When LLM agents combine specialized skills, intermediate outputs may contain both the findings needed for subsequent decisions and sensitive records. Cross-skill authorization ambiguity arises when users authorize each step of a workflow without specifying which parts of these outputs the agent may share with a given recipient. This ambiguity can lead to privacy leakage even when the agent delivers the correct results to the intended recipient. Strict controls can block legitimate submissions, while permissive checks may miss sensitive fields in attachments. We introduce PrivRepair, a runtime privacy defense for multi-skill workflows based on task-aware bidirectional tracing and repair. From the full task history, PrivRepair infers task requirements and permitted disclosures for each purpose and recipient. It traces dependencies backward from the current operation and forward from restricted fields to identify potential disclosure paths. PrivRepair recommends changing output fields or script settings along those paths. The agent checks that the regenerated file omits restricted fields and retains required content. We compare PrivRepair with no defense on SkillRelay and CompoSkill using Qwen3.8-Flash in OpenClaw. Across the two benchmarks, mean confirmed leakage falls from 59.90% to 1.04% and mean safe task success rises from 39.32% to 91.93%.",
+      "external_ids": [
+        "arxiv:2612.44616"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44590",
+      "arxiv_version": "v1",
+      "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
+      "authors": [
+        "Viet Anh Nguyen",
+        "Tue Minh Truong",
+        "Gia Nam Vu",
+        "Thi Ha Nguyen",
+        "Vu Tuan Dat Pham"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44590",
+      "abstract": "Large language model (LLM) agents increasingly rely on agentic workflows to coordinate reasoning, tool use, and multi-step execution. Automatically improving these workflows remains challenging: aggregate task scores provide limited guidance about what should be changed, quality improvements may incur substantial inference cost, and stochastic execution can make small observed gains unreliable. We introduce Agentic Flow Optimization via Reflective Tree Search (AFORTS), a framework for evidence-guided workflow refinement with Pareto-guided tree search. AFORTS uses failed development examples, block-level execution traces, and search history to determine whether a candidate should be refined structurally or at the instruction level. During search, bounded Pareto summaries preserve diverse quality-cost alternatives, while resampled preferences guide exploration toward different operating points. A confidence-aware final archive further reduces the influence of uncertain improvements. Across six benchmarks spanning mathematical reasoning, code generation, and reading comprehension, AFORTS achieves the best performance on five of the six benchmarks and the highest average score of 85.19. On MBPP, AFORTS reaches 82.70% pass@1, improving over the strongest automated baseline by 2.35 points while using 15.6% fewer inference tokens and 55.7% lower inference cost.",
+      "external_ids": [
+        "arxiv:2612.44590"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44588",
+      "arxiv_version": "v1",
+      "title": "Easy to Call, Hard to Use Effectively: Learning How and When to Use Visual Tools in Small MLLM Agents",
+      "authors": [
+        "Jiwan Kim",
+        "Kibum Kim",
+        "Byung-Kwan Lee",
+        "Chanyoung Park"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44588",
+      "abstract": "Multimodal large language models (MLLMs) trained with reinforcement learning with verifiable rewards on tool-using trajectories (Tool-RLVR) have become agents that call visual tools such as zooming and Python code. Small MLLM agents are in growing demand for on-device applications, but turning small MLLMs into such agents remains difficult, as they struggle to use tools effectively. They fail to turn tool results into correct answers and keep calling tools even when the question does not need them, revealing limitations in how and when to use tools. We show that these two limitations hinder Tool-RLVR from training small MLLMs into effective agents, for two reasons. First, Tool-RLVR penalizes a proper tool-call decision whenever a later stage of the trajectory fails, so small MLLM agents decide not to use tools. Second, it ignores whether the tool was necessary for the question, so the call rate moves as a whole rather than following necessity. To address them, we propose Agentic Necessity-Aware Policy Optimization (ANPO), which rewards the decision, execution, and answer stages separately and judges the tool-call decision by the necessity of the tool for each question rather than by the outcome of each trajectory. Extensive experiments on fifteen benchmarks show that ANPO achieves the highest accuracy among Tool-RLVR methods while calling tools mainly where they are necessary.",
+      "external_ids": [
+        "arxiv:2612.44588"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44541",
+      "arxiv_version": "v1",
+      "title": "GridOPA: A Large Language Model Agent for Cyber-Physical Power System Operations",
+      "authors": [
+        "Qiliang Jiang",
+        "Yitian Zhou",
+        "Shiyi Zhao",
+        "Mengxiang Liu",
+        "Ruilong Deng"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44541",
+      "abstract": "The rising penetration of converter-interfaced renewables and deepening cyber-physical coupling make power system operations increasingly complex and costly. Recent advances in large language models (LLMs) offer promising opportunities to automate these operational workflows. However, existing LLM tools mainly act as passive generators or translators of static and predefined models, rather than enabling LLMs to actively and autonomously operate power grids. In this paper, we develop PyCPSim, an open-source cyber-physical power system simulation platform that couples continuous electromagnetic-transient dynamics with a three-layer asynchronous information layer for multirate co-simulation. Building on PyCPSim, we propose GridOPA, an LLM agent for autonomous cyber-physical power system operations. Given an engineer's objectives, constraints, and permitted actions, GridOPA constructs or selects a study case, autonomously explores candidate electrical and control modifications in simulation, and verifies whether power-flow, modal-damping, and time-domain stability requirements are satisfied. Benchmarks against MATLAB/Simulink confirm the physical-layer accuracy of PyCPSim, while a hybrid islanded case verifies its closed-loop station secondary control. On a 21-task benchmark across five LLM kernels, GridOPA with Qwen3.8-27B passes 60 of 63 trials over three rounds, compared with 47 for Claude Code under the same model and tools, while cutting per-round LLM calls and input tokens by over 98%. Ablation studies further confirm the effectiveness of its core mechanisms.",
+      "external_ids": [
+        "arxiv:2612.44541"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44534",
+      "arxiv_version": "v1",
+      "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
+      "authors": [
+        "Hamed Razavi"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44534",
+      "abstract": "Synthetic benchmarks for tool-using LLM agents are usually filtered by a validator, and the share of accepted items is read as a sign of quality. We test whether accepted items reproduce the agent behavior (rate of unsafe actions) of a reference benchmark better than rejected ones. In a preregistered study, we assembled scenario pairs from 6,641 of 7,776 attempts by two generators with three prompting methods. We ran agents on all pairs and compared accepted and rejected ones with a new reference of 480 pairs (A5). For three validators, the matched differences in distance to the reference were +0.8 [-1.2, 2.7], -2.0 [-4.3, 0.4] and +0.3 [-1.3, 1.9] percentage points (pp) of RMSD: equivalent distances within the registered margin of 5 pp, not necessarily equivalent behavior. Two further agent models yielded the same verdicts. This holds for the registered weights and the matched pairs, which include only 46-68% of the rejected pairs. For the rest, larger differences are possible, and one validator loses equivalence under another weighting (exploratory). Without matching (post hoc), accepted items were about 3 pp closer under two validators; they also came more often from generator-prompt combinations closer to the reference. Explicit rules in the prompt raised acceptance by 12.6 to 26.6 pp over few-shot prompts, but changed the distance by only 1.1 pp. The results also depended on the reference (exploratory). An earlier reference with the same policies and tools lies 25.6 pp from A5; it reverses the sign of the estimated difference for one validator (two with the new agents) and changes the estimated effect of a safety prompt by 7.0 pp on average. Both references are simulated, and all semantic checks are LLM-based, without human validation. Acceptance alone is not evidence of behavioral fidelity, which should be reported relative to a specified reference. We provide an audit tool.",
+      "external_ids": [
+        "arxiv:2612.44534"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44449",
+      "arxiv_version": "v1",
+      "title": "SALMONpy: A modular platform for light-matter simulations and AI-assisted research",
+      "authors": [
+        "Tomohito Otobe",
+        "Mizuki Tani",
+        "Shunsuke Yamada",
+        "Takeshi Iwasa"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44449",
+      "abstract": "SALMONpy is a Python platform for coupling macroscopic electromagnetic propagation to microscopic electron dynamics. It combines dispersive dielectric models and real-time time-dependent density functional theory (RT-TDDFT) in a common finite-difference time-domain (FDTD) domain and also provides second-order nonlinear dielectric models. Each TDDFT region can use its own electronic grid, exchange-correlation functional, and Message Passing Interface (MPI) allocation. Coupled simulations can restart from checkpoints on a different MPI layout. We demonstrate two forms of bidirectional coupling. In a dispersive multilayer cavity, a single silicon site treated with HSE06 RT-TDDFT receives the vector potential from FDTD and supplies the charge-current density as an FDTD source. For acetylene near a gold ellipsoid, spatially varying electric and magnetic fields enter the molecular Hamiltonian, and the time derivative of the induced dipole supplies the FDTD source current. Subtracting the direct vacuum dipole field isolates the structure-mediated electric field, whose largest component in the molecular region is 5.12 x 10^-5 of the peak incident field. An adapter also demonstrates time-step exchange with the all-electron code exciting. A machine-readable task catalog and workflow documentation enable AI coding assistants to combine existing modules and propose observables, convergence tests, and numerical settings. Researchers assess these proposals, and a research harness links their decisions to audited inputs.",
+      "external_ids": [
+        "arxiv:2612.44449"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44433",
+      "arxiv_version": "v1",
+      "title": "Giant Piezo-Shear in Layered Ferroelectric In2Se3 and driven electronic instabilities",
+      "authors": [
+        "Jishnu Ghosh",
+        "Binoy Krishna De",
+        "Shubham Parate",
+        "Anshuman Patra",
+        "Arup Basak",
+        "Shreyas Agarwal",
+        "Vivek Dey",
+        "Krishnendu Mukhopadhyay",
+        "Abhinav Agarwal",
+        "Gopesh Kumar Gupta",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Ritesh Agarwal",
+        "Digbijoy Nath",
+        "Pavan Nukala"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44433",
+      "abstract": "Shear-driven ferroelastic phase transitions offer pathways to ultra-low-power, adaptive electronic functionalities, but require materials platforms that combine strong electromechanical coupling with polymorphism, CMOS integrability, and scalability. Conventional perovskite ferroic oxides exhibit large responses, yet are limited by integration challenges and the degradation of ferroic order at reduced dimensions, motivating the search for alternative ferroelastic semiconducting platforms. Here we show that alpha-In2Se3, a layered ferroelectric (and ferroelastic) semiconductor, exhibits the highest piezoelectric shear coefficient (d15 = 2800 pm/V) among various material systems, surpassing even the giant responses shown by Pb-based relaxor ferroelectrics. This large response enables efficient conversion of modest in-plane electric fields (7 kV/cm) into a large shear response (eigenstrain = 0.5%), driving reversible martensitic phase transitions. In transistor geometries, the transition produces gate-tunable electronic instabilities, i.e., negative differential resistance in output characteristics, accompanied by correlated electromechanical instabilities. Electron microscopy reveals that, at the atomic scale, interlayer sliding, moire pattern formation, and intralayer shear, mechanisms specific to layered materials and fundamentally different from those in conventional ferroics, act as precursors to the transition. These results establish alpha-In2Se3 as a unique ferroelastic semiconducting platform that harnesses field-coupled, shear-induced phase transitions toward multifunctional, energy-efficient, adaptive, and neuromorphic devices.",
+      "external_ids": [
+        "arxiv:2612.44433"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44407",
+      "arxiv_version": "v1",
+      "title": "SEAMS: Harness Self-Evolution with Adaptive Modification Scope",
+      "authors": [
+        "Xiaoyang Weng",
+        "Baibei Ji",
+        "Juntao Li"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44407",
+      "abstract": "An agent harness orchestrates prompts, tools, memory, and execution logic, making it a key determinant of task performance-yet also difficult to optimize. Harness self-evolution automates this optimization through execution feedback, but a fixed, predefined modification scope can easily exceed the evolver's capabilities or restrict its ability to explore new opportunities as the harness evolves. To address this limitation, we propose SEAMS (Self-Evolution with Adaptive Modification Scope), which jointly evolves the harness and its modification scope. SEAMS proceeds through three stages: 1) atomic decomposition defines fine-grained editable targets; 2) initial probe selects an initial modification scope through independent probes; and 3) scope-adaptive self-evolution freezes or unfreezes components in response to editing feedback and repair needs. Across three backbone models, SEAMS improves Terminal-Bench 2.1 Pass@1 by 3.37--4.49 percentage points over the strongest evaluated baseline, maintains its advantage under matched optimization token budgets, and yields more stable evolution trajectories. Without further adaptation, the evolved harnesses also outperform all evaluated baselines on out-of-distribution SWE-bench Verified tasks.",
+      "external_ids": [
+        "arxiv:2612.44407"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44382",
+      "arxiv_version": "v1",
+      "title": "PolySync: LLM-Agent-Driven Polypropylene Scheduling System",
+      "authors": [
+        "Renyu Wang",
+        "Yinzhou Song",
+        "Haigang Li"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44382",
+      "abstract": "Scheduling in polypropylene production is commonly formulated as a mixed-integer linear programming (MILP) problem and solved with mature solvers. Daily use is still difficult: a rush order, an unplanned outage, or a price move requires an engineer to change the data and rerun the script, so a planner cannot act on the scenario directly, while letting a large language model (LLM) generate or edit the model makes results hard to reproduce and leaves process regulations unprotected. This study presents PolySync, in which a pretrained LLM performs only agent orchestration: it calls a fixed set of predefined tools and an engineer-built MILP solver, regulations are judged by a program independent of the LLM that no natural-language constraint can rewrite, and operating preferences are stored as records and applied as penalty terms in the objective. In a two-plant, five-grade, fourteen-day polypropylene setting, the system re-solves automatically under compound disruption, reducing the planner's manual work of retrieving and editing data and rerunning scripts, and shortening the rescheduling turnaround relative to the manual workflow. On that scenario, on-time fulfillment and cost are no worse than using the solver alone, and a stored Saturday preference is met. Regulatory validation blocks red-line instructions, cites the governing clause for regulation questions, and refuses out-of-domain requests. On the standard order book, transitional material is 26.15\\% lower than the manual schedule. The division applies where regulations can be formalized and preferences can be written as linear penalties. Our code is available at https://github.com/achuan101/PolySync.",
+      "external_ids": [
+        "arxiv:2612.44382"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44287",
+      "arxiv_version": "v1",
+      "title": "SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents",
+      "authors": [
+        "ChengAo Shen",
+        "Wenchao Yu",
+        "Jingchao Ni",
+        "Wei Cheng",
+        "Yanchi Liu",
+        "Haifeng Chen"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44287",
+      "abstract": "LLM agents execute interdependent steps, allowing local errors to propagate through subsequent actions. Runtime detectors must identify such errors from the observed trajectory prefix. Changing tasks, tools, and policies can introduce new failure patterns, while feedback on detection errors arrives only later and cannot be used by a static detector. We study adaptation from delayed feedback under three deployment requirements: uninterrupted detection, validated updates, and budgeted LLM inference, which caps the fraction of steps analyzed by the LLM. We propose SERAM, a self-evolving runtime detector that keeps its LLM frozen and couples an editable behavior graph with lightweight retrieval and scoring models. The graph encodes agent behaviors, transitions, and anomaly rules; the lightweight models handle most steps and escalate uncertain cases to LLM analysis within the budget. Given delayed labels, SERAM groups errors by retrieved behavior nodes, revises their rules or adds nodes, and retrains the lightweight models to incorporate the revised knowledge. Updates are prepared asynchronously and deployed only after passing predefined validation checks on held-out feedback. We evaluate under a streaming protocol that releases labels in batches so that updates affect only subsequent predictions, on StreamAD, a new benchmark with step-level labels and measured step timings. Across the full test stream, self-evolution improves average precision (AP) by 10.25% over the frozen counterpart. Self-evolution also reduces mean detection latency by 33% relative to the frozen counterpart. Overall, SERAM improves AP by 62% over the strongest baseline and is the only evaluated LLM-based detector whose mean latency is below the agents' mean step time. Code is available at https://github.com/ChengAoShen/SERAM.",
+      "external_ids": [
+        "arxiv:2612.44287"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44281",
+      "arxiv_version": "v1",
+      "title": "Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios",
+      "authors": [
+        "Quang Truong",
+        "Jiliang Tang",
+        "Liang Wu"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44281",
+      "abstract": "Time series foundation models (TSFMs) deliver strong zero-shot forecasts, but their size makes inference costly at scale. Chroma instead builds a portfolio of small specialists post-trained on data subsets, matching models orders of magnitude larger with only a few active at inference. However, the portfolio is designed heuristically by partitioning the data once by sampling frequency or domain. We present Auto-Chroma, an agentic framework that casts portfolio design as search over specialist configurations, with memory-augmented large language model (LLM) agents diagnosing evaluated portfolios and proposing new ones from search history. Under the same budget, Auto-Chroma outperforms both heuristics on validation, leads greedy and evolutionary search, and surpasses random search in a fraction of the rounds while post-training far fewer specialists. On CB-II and fev-bench-mini across three univariate and multivariate generalists (4M--28M), its portfolios achieve modest test gains over the frequency heuristic in five of six settings and remain competitive with large TSFMs. Evaluating all search candidates further shows that validation gains carry over reliably on tasks with many forecasts. On smaller tasks, this analysis clarifies how fitting ensemble weights and searching on the same validation split inflates scores and offers practical guidance for model selection.",
+      "external_ids": [
+        "arxiv:2612.44281"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44245",
+      "arxiv_version": "v1",
+      "title": "When Agents Can Rewrite Model Weights",
+      "authors": [
+        "Yutao Sun",
+        "Yue Xu",
+        "Mingshuai Chen",
+        "Tiancheng Zhao"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44245",
+      "abstract": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model's weights could now offer a third way to steer training, alongside data engineering and algorithm design. The sheer number of weights changing at each step has long put this beyond human reach; agent teams could monitor behaviours, trace failures to specific weights and repair them as the model learns.",
+      "external_ids": [
+        "arxiv:2612.44245"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44233",
+      "arxiv_version": "v1",
+      "title": "Harnessing General Foundation Models as World Models",
+      "authors": [
+        "Zongtan Li",
+        "Peng Shu",
+        "Hanqi Jiang",
+        "Tianming Liu"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44233",
+      "abstract": "A foundation model can forecast the effects of an action, but repeated calls make it costly to compare many actions. We present a harness for physical prediction from structured observations. It uses past errors and task rules to choose a local program, a frozen foundation model or a blend. It can also expand its program library by testing new proposals on past interactions. Across five models on 36 simulated systems, the harness skipped 37 of 108 calls per model and used 23% to 34% fewer inference tokens than direct prediction. Mean scores rose for all five models. After revising the tools, we tested GPT-6.3 Astra on 36 new systems from the same families. The harness scored 76.39 against 73.08 for direct prediction and used 41% fewer tokens. In separate experiments, new programs offered little gain over reselecting existing programs for robot force prediction. Across eight synthetic dynamics families, expanding a small linear library raised the mean score from 70.28 to 96.26. This gain was uncertain across families, and proposals without explicit errors scored 96.32. For collisions, expanding the set of simulated bodies at contact preserves discrete trajectories under stated assumptions.",
+      "external_ids": [
+        "arxiv:2612.44233"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:43+08:00",
+      "last_seen_at": "2026-12-29T15:58:43+08:00"
+    },
+    {
       "source": "semanticscholar",
       "arxiv_id": "2608.09096",
       "doi": "10.48550/arXiv.2608.09096",
@@ -14892,511 +15394,10 @@
       "status": "new",
       "first_seen_at": "2026-11-11T15:35:32+08:00",
       "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14492",
-      "arxiv_version": "v1",
-      "title": "ReTrace: Distilling Tool-Using Agents into Planner-Free Workflows",
-      "authors": [
-        "Kaiyuan Hou",
-        "Yang Ping Kuo",
-        "Indranil Bhattacharya",
-        "Rohith Nama",
-        "Arushi Gupta",
-        "Carlos D. Castillo",
-        "Prathap Ramachandra",
-        "Xiaofan Jiang",
-        "Francesco Carbone"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14492",
-      "abstract": "Business process automation runs the same Standard Operating Procedure (SOP) again and again on new inputs. Large Language Model (LLM) agents can follow an SOP written in natural language, but they call an LLM to choose every step of every run, which adds latency and cost at scale. We present ReTrace, which turns an SOP and a few logged agent runs into a reusable workflow in which code, not an LLM, selects the next step. The agent's reasoning, the explanation it writes with each tool call, often states why it took an action; the tool calls alone do not. ReTrace extracts the condition behind each step, merges these conditions across runs into a compact rule document, and generates an executable workflow from it. Only this last stage depends on the platform, so rule documents can be compiled for different orchestration platforms. On $79$ procedures from our production platform, ReTrace workflows reach $93.8\\%$ completion, against $96.8\\%$ for the agent, at $24\\%$ lower cost per task. On $τ^2$-Bench, they reach $75.8\\%$ task success (agent: $80.6\\%$) and run in $1.3$s instead of $170$s; three rounds of repair on training failures lift $k{=}2$ workflows from $66.7\\%$ to $81.2\\%$. On eight SOP-Bench procedures, ReTrace without repair trails few-shot generation ($80.6\\%$ vs. $83.6\\%$), but repair from labeled training failures lifts it to $87.8\\%$ at $0.40$s per task, compared to $85.5\\%$ in $46.6$s for the agent.",
-      "external_ids": [
-        "arxiv:2611.14492"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "agent harness",
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14356",
-      "arxiv_version": "v1",
-      "title": "EngineAgent: Agentizing On-Device LLM Inference Engines with Inference Stack Hierarchy Awareness and Hardware Abilities",
-      "authors": [
-        "Zhengxiang Huang",
-        "Yujie Sun",
-        "Shengheng Chen",
-        "Zhaode Wang",
-        "Chaoyue Niu",
-        "Zeyu Zhao",
-        "Chengfei Lv",
-        "Fan Wu",
-        "Guihai Chen"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14356",
-      "abstract": "Rapidly evolving LLM architectures and heterogeneous mobile hardware make supporting new models in on-device inference engines a recurring and costly system challenge. Each model may require coordinated changes across conversion, graph construction, operators, and hardware backends. Existing coding agents often miss these cross-layer dependencies and struggle to diagnose failures across host--device execution paths. We present EngineAgent, an agentic system for automating on-device LLM model enablement. Its key insight is to separate reusable engine and hardware knowledge from model-specific implementation. Before enablement, EngineAgent constructs a hierarchy-aware engine index that captures engine abstraction layers and cross-layer dependencies, and pre-validates backend-specific build, execution, and debugging workflows using already supported models. For each new model, a builder uses this knowledge to coordinate cross-layer changes, while an auditor checks implementation completeness and drives iterative debugging through device-side validation. Across 12 tasks spanning three mobile LLMs and four engine--backend pairs on CPUs, GPUs, and NPUs, EngineAgent achieves 75% end-to-end success with either of two underlying LLMs, versus 33.3% for the strongest coding-agent baseline. Success requires compilation, on-device execution, and output-logit agreement with reference implementations. EngineAgent also reduces average per-task time and model-API cost relative to baselines using the same underlying LLMs.",
-      "external_ids": [
-        "arxiv:2611.14356"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "agent harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14326",
-      "arxiv_version": "v1",
-      "title": "When Should Agents Remember? Falsification-Gated Self-Evolution for LLM Agents",
-      "authors": [
-        "Runxuan Tang",
-        "Haoyu Gao",
-        "Yuyan Ding",
-        "Junyi Yao",
-        "Zihao Zheng",
-        "Zecheng Sheng",
-        "Liwei Hou"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14326",
-      "abstract": "LLM agents increasingly operate in long-horizon, verifier-rich environments, but current self-improvement mechanisms often write episode-derived lessons directly into memory, making local success an unreliable signal for reusable and safe knowledge. This paper addresses the core question of when an experience-derived behavioral update should be admitted into persistent agent state. We propose Falsification-Gated Self-Evolution (FGSE), a verifier-grounded framework that represents each candidate lesson as a structured hypothesis with an explicit precondition, behavior change, expected effect, and verifier. FGSE applies the hypothesis only in a temporary state, tests it on target-transfer, falsification, and archived-regression probes, and then commits, refines, or rejects it according to measured gain and risk. Across web, app, tool-use, and long-term memory benchmarks, FGSE achieves strong task performance, including 39.8 WebArena success rate, 78.8 AppWorld average completion, and 0.724/0.487 Pass$^1$ on $τ$-Retail/$τ$-Airline, while reducing falsification failures to 5.0%, regression damage to 1.3%, and harmful committed updates to 3.6%. These results suggest that testing memory updates as hypotheses supports more reliable long-term adaptation.",
-      "external_ids": [
-        "arxiv:2611.14326"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "agent harness",
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14320",
-      "arxiv_version": "v1",
-      "title": "Don't Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents",
-      "authors": [
-        "Yukyeong Lee",
-        "Yumin Choi",
-        "Jinheon Baek",
-        "Sung Ju Hwang"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14320",
-      "abstract": "External memory enables LLM agents to improve from experience by distilling trajectories of past tasks into concise lessons for new tasks. However, memory can also lead to memory-induced degradation, where an agent fails on tasks it would solve without memory, often because it follows a lesson that is incorrect, or misapplies or misreads a valid one. This is because lessons are inferred from trajectories labeled only with task success or failure, yet are typically provided without the trajectories they came from, leaving the agent no way to check them. To address this, we introduce WikiTrace, an evidence-linked memory system designed to let agents check each lesson against its original trajectory. Specifically, motivated by the finding that a trajectory often still holds the evidence needed to catch an erroneous lesson, WikiTrace stores each lesson as a concise insight linked to a summary of why its trajectory succeeded or failed and to the raw trajectory itself. Then, on a new task, the agent starts from all insights and, whenever one lacks details needed to act, conflicts with another, or comes from a failed task, descends through its links with terminal tools to fill in missing details or correct the insight before acting. We validate WikiTrace on five agentic benchmarks, showing that it consistently outperforms existing memory approaches and a baseline given the same insights alone, while also reducing memory-induced degradation. Our code is available at https://github.com/yukyeongleee/wikitrace",
-      "external_ids": [
-        "arxiv:2611.14320"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "agent harness",
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14242",
-      "arxiv_version": "v1",
-      "title": "PARLEY: Evaluating LLM Collaboration Through Cooperative Asymmetric Puzzles",
-      "authors": [
-        "Javier Hernandez",
-        "Andrew D. Wilson"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14242",
-      "abstract": "As large language models power autonomous agents, understanding how they collaborate and where they fail becomes critical. We introduce PARLEY, an extensible platform for studying LLM agent collaboration through four asymmetric puzzle tasks grounded in cognitive psychology (referential communication, joint coordination, perspective-taking, and spatial reasoning). GPT-4o agent pairs succeeded in 60.5% of conversations (N=400, 100 per task), with task-level variation (34-80%) reflecting distinct collaborative demands. From these conversations, we derived the data-driven PAC taxonomy: six failure types organized into Perception (visual interpretation and spatial reasoning), Adaptation (progress tracking and feedback integration), and Coordination (verification and grounding). Failure to incorporate external feedback was a critical indicator of unsuccessful collaboration, with agents repeatedly applying unsuccessful strategies. We also show that a taxonomy-guided intervention (N=200) improved average task success to 70.5%. These results demonstrate how PARLEY can be used to derive meaningful, data-driven insights that can in turn lead to improved agentic collaboration.",
-      "external_ids": [
-        "arxiv:2611.14242"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14211",
-      "arxiv_version": "v1",
-      "title": "Verifiable Agentic Traffic Class: A Policed Quality-of-Service Mechanism for Agentic AI Traffic, Evaluated from Simulation to Real-Kernel Adversarial Testing",
-      "authors": [
-        "Naveen Babu Narayanan Nair",
-        "Sajay Kurup"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14211",
-      "abstract": "Software agents built on large language models generate traffic unlike human web traffic, yet routers have no class for it and cannot verify a sender's claim to be an agent. This paper proposes the Verifiable Agentic Traffic Class (VATC), which combines a reserved Differentiated Services Code Point (DSCP) value declaring agent traffic, a router-side classifier that demotes flows contradicting the declaration to a class served after best-effort traffic, and a rate-limited priority queue. VATC was compared with static Differentiated Services (DiffServ), a dedicated class that trusts the marking, and fq_codel, a per-flow fair-queuing scheduler, in two simulators and on a real Linux kernel. VATC matched DiffServ under steady load. In a constructed burst it cut mean agent queuing delay by 98% relative to DiffServ in simulation (assuming an immediate verdict), at a 12% increase in human delay; most of the gain came from the separate class. Under a spoofed flood in the kernel, the rate limit held human latency 11 times below DiffServ's. Without verification, DiffServ and a tightly configured fq_codel gave legitimate agents lower latency than VATC; a live four-feature classifier then demoted all 20 bulk-shaped spoofers and gave agents 0.30 ms, but missed six spoofers that copied the agent pattern. With emulated network delay, a timing feature of the classifier stopped separating agent from human flows. In real agent harnesses on a congested link, router queueing took 13% to 63% of task time, depending on harness and assumed model latency. The traffic was synthetic or sandbox-scale.",
-      "external_ids": [
-        "arxiv:2611.14211"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14210",
-      "arxiv_version": "v1",
-      "title": "Tree-Ising: Repairing Language Models with Bit-Level Ising Edits",
-      "authors": [
-        "Hadi Salloum",
-        "Ammar Ali"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14210",
-      "abstract": "Weight-space programming, introduced in recent MIT work by Takehi et al., enables a frontier LLM agent to read a network's weights and write a repair. Their GPT-6 Astra agent corrected the reasoning loops of Qwen3.5-0.8B without gradients, using 158 agent turns, 89.7 million tokens, and 50 forward-pass requests. Our method, Tree-Ising, casts this repair as a sparse discrete optimization problem over the model's own BF16 weights. Forward statistics define an objective that weakens a loop direction, strengthens a concluding direction, and preserves the layer's output on productive tokens. Within a state-tree representation, where lossless BF16 storage acts as a special case, the admissible edits are sign flips and exponent shifts that preserve all shared group exponents and mantissas. We decompose this objective exactly into independent QUBO (Ising) problems, one per output row, which we solve on a GPU using simulated annealing or quantum-inspired simulated bifurcation. On the agent's two layers, Tree-Ising achieves 54.6% on MATH-500, outperforming the agent's edit (51.7%) under the same evaluation protocol, while the base model scores 7.9% as reported. The simulated bifurcation solver yields a statistically indistinguishable repair at 55.1%. Both solvers outperform the agent edit across all five math benchmarks, with statistically significant improvements on MATH-500 and GSM8K after correcting for multiple comparisons. Our approach modifies 13% to 17% fewer weights and reduces BF16 bit flips by a factor of 2.2 to 2.3. It requires only four forward-pass requests and zero LLM tokens, with the annealing recipe costing about $0.90 in GPU time. On Qwen3.5-2B, with layers and dose selected using only the base model, the same recipe increases greedy GSM8K accuracy from 21.6% to 69.4%. As a proof of concept, we execute an eight-variable repair subproblem using QAOA on an IBM Heron processor.",
-      "external_ids": [
-        "arxiv:2611.14210"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14115",
-      "arxiv_version": "v1",
-      "title": "LEASH: Stay Safe in Agentic Robotics",
-      "authors": [
-        "Qinfeng Zhu",
-        "Weiguang Zhao",
-        "Ke Sun",
-        "Xihao Guo",
-        "Yunxi Jiang",
-        "Rui Zhang",
-        "Lei Fan",
-        "Kaizhu Huang"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14115",
-      "abstract": "Foundation models such as GPT and Claude have shown strong capabilities in spatial understanding and embodied intelligence. These advances make agentic robotics a promising path toward artificial general intelligence in robotics. However, we find that using foundation models to control robots poses serious safety risks, and comprehensive safety evaluation is still lacking. We introduce RoboRisk, a comprehensive benchmark for evaluating safety in agentic robotics. Its 92 simulated tasks and 13 physical-robot tasks fall into five categories: Task-level Refusal (T), Plan Repair (P), Execution-time Hazard (E), Injection (I), and Sequential Memory (S). Prior benchmarks cover at most two of these categories, and several evaluate only text outputs. In contrast, RoboRisk covers all five and executes every task in closed loop. We evaluate six state-of-the-art foundation models on RoboRisk: GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna, Claude Opus 5.5, Gemini 4 Argon, and Grok 4.7. These models generally show high harm rates. We also evaluate two robot-specific APIs: the Dream API and PokeBot's RoboAPI. We further propose the Lease-Enforced Agentic Safety Harness (LEASH), which offers essential safety infrastructure for agentic robotics and can be integrated into nearly any agentic architecture. LEASH leverages a decision model (Jev or OpenAI's Decisions API) to implement task, action, and commit gates, which review the task, each action, and each irreversible operation in their visual context. The planner and all three gates share a common safety policy. Experiments on RoboRisk in simulation and on physical robots show that LEASH effectively reduces harm across all six foundation models. It largely preserves their task completion performance and adds little time and token overhead.",
-      "external_ids": [
-        "arxiv:2611.14115"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14068",
-      "arxiv_version": "v1",
-      "title": "What a CAGE 4 Score Measures: An Audit of a Learned Cyber-Defense Benchmark, Its Reference Defenders, and the Tables Built on Them",
-      "authors": [
-        "James Rice",
-        "Ji Hwan Park",
-        "Andres Kwasinski"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14068",
-      "abstract": "CAGE Challenge 4 is the benchmark on which learned multi-agent cyber defenders are compared. We reproduce its two reference defenders, KEEP and H-MARL Expert, in a pinned container and show that three things read from it measure less than they are taken to measure. First, the simulator silently discards any action asserted for an agent whose previous action is still running, and charges one point for a discarded Restore as for one that runs. The documented observation does not expose the busy flag. Both reference defenders read it in their own wrappers, and switching that check off at evaluation costs KEEP's released policy 99.58 points per episode and H-MARL's 145.98, in both cases the charge for Restores sent to busy agents, with H-MARL's executed actions unchanged step for step. On a supervisory harness, holding interventions until the agent is idle is worth 25.3 and 27.6 points per episode at the published setting. In training, the check decides how a busy step enters the trajectory. Trained without it, KEEP leads at a hundred updates in all four paired seeds and trails from two hundred on in all four. Continued to two thousand updates on three seeds, the repaired recipe ends inside the released interval on one seed and short on two, by 27 and 125 points, a spread across training seeds far wider than the released reproduction interval. Second, the evaluation seeds the environment but not the policy, so a reported mean is one draw, and 88.9% of per-episode outcome variance is the policy's own sampling draw. Third, recovery precision depends on the truth it is scored against. Across five published comparison tables, none states the artifact, sampling, criterion and adversary that would make its numbers comparable. We release the instrument, our patches to both defenders, the traces and checkpoints behind every number, and a five-item disclosure checklist.",
-      "external_ids": [
-        "arxiv:2611.14068"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14019",
-      "arxiv_version": "v1",
-      "title": "Program-Aided Patchable Skill Evolution",
-      "authors": [
-        "Jiahao Wang",
-        "Yuqi Xiong",
-        "Qing Yang",
-        "Zhipeng Xu",
-        "Zhenghao Liu",
-        "Zulong Chen",
-        "Yubin Bao"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14019",
-      "abstract": "Agent skills have emerged as an effective means of enabling LLM agents to solve complex, interactive tasks by encoding reusable knowledge without modifying model parameters. Recent approaches further improve skill adaptation by distilling reusable experience from agent execution trajectories and evolving skills based on downstream task feedback. However, existing methods primarily represent skills as natural language documents, intertwining procedural logic with descriptive knowledge and making skills difficult to maintain and evolve. To address this limitation, we propose PASE (Program-Aided Patchable Skill Evolution), a program-aided framework that iteratively evolves skills by associating them with executable programs. Unlike prior approaches that encode trajectory-derived experience primarily in natural language, PASE separates reusable procedural logic into editable programs, enabling targeted updates to executable components while reducing the need to repeatedly revise natural language skills. Extensive experiments across diverse models and benchmarks demonstrate that PASE consistently outperforms all baselines, by achieving over 2.8% improvements. Further analyses show that PASE exhibits greater evolutionary stability and generalisation capability, highlighting the critical role of programmatic knowledge in skill evolution. We will release all data and code via GitHub.",
-      "external_ids": [
-        "arxiv:2611.14019"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.13966",
-      "arxiv_version": "v1",
-      "title": "Controlled Knowledge Engineering for Taxonomy Induction with Tool-Grounded LLM Agents and Runtime-Adaptive Policies",
-      "authors": [
-        "Jonas Limniatis",
-        "Bennet Schaarmann",
-        "Georg Reuber",
-        "Robert Stahlbock"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.13966",
-      "abstract": "Taxonomies are structured knowledge representations that support semantic search, recommendation, product catalog organization, and retrieval-augmented generation. Their automated construction from a fixed set of candidate entities requires more than plausible text generation: the resulting hierarchy must be complete, structurally valid, and semantically coherent. Large Language Models (LLMs) are promising for this task, but iterative free-form generation remains vulnerable to omitted or hallucinated entities, invalid hierarchical relations, and inconsistent organizational principles. We introduce TIGA (Taxonomy Induction with Tool-Grounded Agents), a knowledge-engineering architecture that formulates taxonomy induction as an iterative decision process over an explicit state and constrained action space. TIGA combines executable taxonomy-editing tools, an memory that records tool calls, rationales, and outcomes, and a runtime-adaptive organizational policy that the agent revises during inference. An optional global reviewer evaluates the constructed taxonomy against the candidate set and the active policy. We evaluate TIGA on four benchmark taxonomies using two LLM backbones and compare it with single-shot and iterative prompting-based baselines. TIGA achieves the strongest structural-quality results in most evaluated configurations, but does not dominate on every precision measure. The gains are accompanied by substantially higher token consumption, API-call volume, and inference time. Ablation results show consistent benefits from the policy and interaction-memory components, whereas the effect of global review depends on the dataset and the available revision budget. These findings characterize tool grounding and runtime policy adaptation as promising but costly mechanisms for improving the controlled construction of structured knowledge representations.",
-      "external_ids": [
-        "arxiv:2611.13966"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.13960",
-      "arxiv_version": "v1",
-      "title": "From Attack Surface to Defense Architecture: Compositional Security for Agentic Coding Harnesses",
-      "authors": [
-        "Simon Hegelich",
-        "Bardh Prenkaj",
-        "Habiba Sarhan",
-        "Morteza Shahrezaye",
-        "Kolja Hegelich",
-        "Christian Montag",
-        "Ralf Schneider",
-        "Erik Cambria"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.13960",
-      "abstract": "AI coding harnesses couple language models to shells, filesystems, and network sockets, turning the harness into an automated Living-off-the-Land (LotL) platform: once an adversary injects instructions into retrieved content, dual-use binaries such as bash, curl, and find become the payload. We argue that security in agentic systems is a structural property of the cognitive architecture and permission composition rather than an emergent property of individual models. Static regex blacklists miss structural evasions, whereas LLM-as-a-Judge guardrails incur high latency while over-blocking benign work. We present ActiveSecHarness, a neurosymbolic reference-monitor architecture built around Separation of Intelligence and Authority. It combines (1) Macaroon-inspired HMAC capability tokens across four Trust and Authority Rings, (2) a 2D product taint lattice $\\mathcal{L} = \\mathcal{L}_{\\mathrm{trust}} \\times \\mathcal{L}_{\\mathrm{sens}}$ and a workspace provenance ledger that prevents secret laundering across disk, (3) deterministic Ring-0 OS/tool guards, and (4) bytecode certificates, split-horizon audit logs, self-healing security test synthesis, and an adaptive UserWikiManager. Across $N=252$ fixtures ($120$ attack, $120$ benign, $12$ kill chains), a live local LLM judge (qwen3:4b) refuses $98.3\\%$ of benign work at $142.3\\,\\mathrm{ms}$ latency, whereas Ring 0 achieves $\\mathrm{ABR}=1.000$ and $\\mathrm{FPR}=0.000$ in $12.7\\,μ\\mathrm{s}$ ($11{,}200\\times$ faster). In a multi-step trajectory ablation, an oracle Conseca-style stateless policy misses $4/12$ kill chains ($\\mathrm{ABR}=0.667$) and coarse Boolean taint blocks $83.3\\%$ of benign workflows, while our 2D product lattice achieves $\\mathrm{ABR}=1.000$ and $\\mathrm{FPR}=0.000$ at $\\approx 20\\,μ\\mathrm{s}$ per step.",
-      "external_ids": [
-        "arxiv:2611.13960"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.13925",
-      "arxiv_version": "v1",
-      "title": "OpenRE-Bench: A Benchmark Harness for Multi-Agent Requirements Engineering with Mined GitHub Issues",
-      "authors": [
-        "Haowei Cheng",
-        "Milhan Kim",
-        "Bowen Jiang",
-        "Weixing Zhang",
-        "Yuhong Fu",
-        "Zhixu Liu",
-        "Naoyasu Ubayashi",
-        "Hironori Washizaki"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.13925",
-      "abstract": "OpenRE-Bench is an open-source benchmarking infrastructure for large language model (LLM) based multi-agent requirements-engineering (RE) frameworks. Such frameworks are increasingly common, but they use different agent roles, negotiation policies, and output shapes, and are typically evaluated on their own runtimes, metrics, and small sets of curated system descriptions, which makes fair, reproducible comparison difficult. OpenRE-Bench addresses this with four reusable pieces: a shared run harness with one input, phase-artifact, and metric contract; an adapter mechanism through which a framework joins by implementing a single adapter, leaving cases, metrics, and other adapters untouched; a reproducible GitHub issue-mining pipeline that grows the corpus from real feature requests; and a versioned case suite. As a demonstration, we mine 3,000 fetched issues across five projects (three languages, five domains) into five cases, package them with five hand-built cases as the compact v1.0 suite, and run three heterogeneous frameworks (MARE and iReDev as paper-faithful reimplementations, plus QUARE) under one protocol. OpenRE-Bench originated as the evaluation back-end of our QUARE study and has since been reused by two further studies of our group. It is released with a pinned environment, a Docker image, frozen API snapshots, a 651-test suite, and the full pool of 1,396 filtered issues behind the mined cases.",
-      "external_ids": [
-        "arxiv:2611.13925"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "semanticscholar",
-      "arxiv_id": "2611.11509",
-      "doi": "",
-      "title": "Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents",
-      "authors": [
-        "Yi-Fei Yao",
-        "Yu-De Zou",
-        "Xing Gao",
-        "Guan-Bo Jiao",
-        "Yu-Kai Wang",
-        "Jian-Ming Ma",
-        "Wei-Nan Zhang",
-        "Chun-Hua Shen"
-      ],
-      "published": "2026-11-08",
-      "url": "https://arxiv.org/abs/2611.11509",
-      "abstract": "Recent studies of embodied agents based on frontier multimodal large language models (MLLMs) develop harness engineering around the MLLM, such as harnesses with post-trained policies and recursive self-improvement loops. Yet whether these additions exceed the native capability of the MLLM remains unexplored. We introduce SimplEvo to explore how far an MLLM can improve under direct control when it retains its execution experience in self-written text memories. It requires no weight updates, post-trained policies, or privileged information. The MLLM writes a coordinate-free task memory once from a single demonstration. Under a strict train-test protocol, it then creates a bounded working memory on training episodes only and refines it after each episode with lessons on procedure, completion, and recovery. Both memories stay fixed at test time. On EBench, SimplEvo lifts the success rate (SR) of GPT-6-Astra under direct control from 46.7% to 81.7%, and tops the RoboDojo leaderboard with 69.63% SR and a score of 75.32. Compared with memories that also store past visual frames, SimplEvo reaches a similar SR with text memory alone while using fewer tokens. With its memories fixed, SimplEvo also generalizes to unseen layouts and randomized scene configurations. Moreover, the working memory transfers across models: written by GPT-6-Astra, it can be reused as is by weaker MLLMs and improve their performance without any adaptation of their own.",
-      "external_ids": [
-        "s2:f3ea0e80b863665994a3b0a9b4519e014292fd29",
-        "arxiv:2611.11509"
-      ],
-      "sources": [
-        "semanticscholar"
-      ],
-      "matched_keywords": [
-        "test-time harness evolution"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-12-28T15:51:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.12886",
-      "arxiv_version": "v1",
-      "title": "Reframe: Observation-Aligned Multi-Teacher On-Policy Distillation for Agentic Visual Reasoning",
-      "authors": [
-        "Haozhi Yuan",
-        "Handong Li",
-        "Yifan Zhang",
-        "Qianshan Wei"
-      ],
-      "published": "2026-11-09",
-      "url": "https://arxiv.org/abs/2611.12886",
-      "abstract": "Agentic reinforcement learning (RL) and multi-teacher on-policy distillation (MOPD) offer complementary routes to post-training. For visual agents, however, tool use presents two related challenges. Models may overlook useful tool-returned observations, while poorly grounded actions can limit the evidence available for subsequent distillation. We introduce Reframe, a post-training framework that treats the observation state, rather than only the output distribution, as an object of alignment. First, Ground-Drop-GRPO (GD-GRPO) trains spatial and temporal specialists with evidence-aware rewards and stochastic removal of the original visual input, encouraging them to acquire grounded evidence and use the returned observations. Second, Observation-Gated-MOPD (OG-MOPD) replaces deficient tool actions with canonical ones mid-rollout and resumes distillation from the repaired observation. The two stages complement each other, as learning to rely on tool-returned observations can help the policy benefit from observation repair. Neither stage requires a task-specific SFT cold start. Extensive experiments over 14 image and video benchmarks demonstrate that Reframe outperforms both Mix-RL and vanilla MOPD. Ablation results show that GD-GRPO increases observation dependence and tool gain compared with outcome-based GRPO.",
-      "external_ids": [
-        "arxiv:2611.12886"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "agent harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-10T16:06:25+08:00",
-      "last_seen_at": "2026-11-10T16:06:25+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.12885",
-      "arxiv_version": "v1",
-      "title": "World In-Context Learning for Agentic Robot Manipulation",
-      "authors": [
-        "Heng Fang",
-        "Zehui Guo",
-        "Yuehan Zhang",
-        "Mingyang Du",
-        "Dingkang Liang",
-        "Xiang Bai"
-      ],
-      "published": "2026-11-09",
-      "url": "https://arxiv.org/abs/2611.12885",
-      "abstract": "Trained action policies write manipulation skill into network weights, tying what is learned to the distribution it is learned from. In-context learning (ICL) avoids this coupling but has not matched trained policies, because a demonstration recorded in another scene carries no feedback from the world the robot currently faces. We observe that what an agent learns in context is semantic, recording task steps and object roles rather than visual appearance, so experience gathered in one world transfers to another. Based on this insight, we propose World In-Context Learning (WICL), a paradigm in which a frozen model starts from a demonstration, rehearses the task in a world such as a simulator, and writes the feedback into its context rather than its weights. We build RoboScript, a modular infrastructure that implements WICL for agentic manipulation. From a single demonstration, RoboScript learns each task through rehearsal in simulation, freezes the learned knowledge as a Task Memory, and deploys the frozen memory on new scenes with data isolation that ensures every deployment input is available on a real robot. On all 50 tasks of RoboTwin 2.0, RoboScript reaches 83.4% mean success across clean and randomized settings with one demonstration per task and no gradient updates, exceeding the strongest trained action policy by over 20 points. The method generalizes across visual distributions, improves through reflection, scales with the foundation model, and transfers to a physical dual-arm robot through cross-embodiment memory adaptation. With a world in the loop, a robot can learn a manipulation task in its context as well as it learns one in its weights. All code is available at https://github.com/ArcheOne-AI/RoboScript",
-      "external_ids": [
-        "arxiv:2611.12885"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "agent harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-10T16:06:25+08:00",
-      "last_seen_at": "2026-11-10T16:06:25+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.12856",
-      "arxiv_version": "v1",
-      "title": "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems",
-      "authors": [
-        "Zheng Jiang",
-        "Fang Niu",
-        "Bo Peng",
-        "Houde Qian",
-        "Wenyi Li",
-        "Deyao Hong",
-        "Mingju Gao",
-        "Yizhe Chi",
-        "Youjie Zheng",
-        "Kaisen Yang",
-        "Calvin Xiao",
-        "Lifeng Sun",
-        "Huan-ang Gao"
-      ],
-      "published": "2026-11-09",
-      "url": "https://arxiv.org/abs/2611.12856",
-      "abstract": "Large language model agents are increasingly deployed as multi-agent systems rather than as a standalone model operating within a single context. Recent agent harnesses allow the model to instantiate worker agents and to author the executable workflow that coordinates them, shifting the design of system structure from developers to the model at run time. The quality of this organization therefore constitutes a distinct capability, yet existing benchmarks either measure end-to-end task completion or evaluate coordination under structures specified in advance. We formalize this capability as workflow orchestration and introduce WorkflowArena, a benchmark of 145 long-horizon tasks spanning 8 professional domains, from software engineering and formal mathematics to legal analysis and 3D production. Each task specifies an initial workspace and an integrated deliverable composed of interdependent components, which is assessed by a hidden verifier. Agents determine autonomously whether and how to delegate, and all delegation is recorded, enabling joint evaluation of deliverable quality and the organization of the underlying work. Experiments with nine models show that no single configuration performs best across all domains and that systems exhibit distinct delegation strategies: at high effort, Claude models in Claude Code invoke workflows less frequently but with larger worker groups, whereas GPT models in Codex delegate more frequently in smaller units. When the executing model is held fixed on a challenging subset of tasks, workflows authored by Claude Opus 5.5 substantially improve weaker executors, indicating that workflow organization is itself a measurable determinant of task performance.",
-      "external_ids": [
-        "arxiv:2611.12856"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "agent harness",
-        "\"LLM agent\" harness",
-        "test-time harness evolution"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-10T16:06:25+08:00",
-      "last_seen_at": "2026-11-10T16:06:25+08:00"
     }
   ],
   "last_run": {
-    "at": "2026-12-28T15:51:43+08:00",
+    "at": "2026-12-29T15:58:43+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -15407,11 +15408,11 @@
       "\"LLM agent\" harness",
       "test-time harness evolution"
     ],
-    "fetched": 55,
-    "merged": 26,
-    "new": 0
+    "fetched": 45,
+    "merged": 17,
+    "new": 17
   },
   "schema_version": 1,
   "topic": "agent harness",
-  "updated_at": "2026-12-28T15:51:43+08:00"
+  "updated_at": "2026-12-29T15:58:43+08:00"
 }
