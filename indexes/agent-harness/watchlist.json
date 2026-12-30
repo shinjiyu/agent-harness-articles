@@ -2,6 +2,512 @@
   "candidates": [
     {
       "source": "arxiv",
+      "arxiv_id": "2612.47128",
+      "arxiv_version": "v1",
+      "title": "ATLAS: Per-Terminal Agentic Uplink Scheduling for LEO Direct-to-Satellite IoT",
+      "authors": [
+        "Mostafa Darabi",
+        "Jalal Jalali",
+        "Adnan Shahid"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47128",
+      "abstract": "Energy-efficient uplink access in direct-to-satellite Internet of Things networks depends on satellite visibility, terminal mobility, and blockage. This letter proposes ATLAS, an agentic dual-loop controller that adapts uplink access to individual terminals. Using a predictive world model that combines orbital geometry with plausible terminal trajectories to estimate uplink and beacon reception probabilities over upcoming satellite passes, a server-side planner selects among tuned access rules and a multi-pass transmission plan and communicates its decision through acknowledgments. At comparable latency, simulations show 6-9% less energy per delivered message than the best access rule optimized separately for each scenario, for sparse coverage with blockage or for high mobility. The controller also saves 9% over the best common rule for heterogeneous terminals while staying within 0.7% of the best-tuned access rule in dense constellations.",
+      "external_ids": [
+        "arxiv:2612.47128"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47118",
+      "arxiv_version": "v1",
+      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+      "authors": [
+        "Haowen Sun",
+        "Yiwei Zhang",
+        "Ruian Zeng",
+        "Yanran Zhang",
+        "Wenzhao Zheng",
+        "Jie Zhou",
+        "Yap-Peng Tan",
+        "Jiwen Lu"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47118",
+      "abstract": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a sparse panorama and complete it to initialize the shared panoramic state. During joint generation, we propose PanoExchange Attention for bidirectional feature exchange based on geometry-guided token correspondences, allowing the perspective streams to contribute local evidence and retrieve evolving panoramic context. We further construct the PanoXAgent dataset through an agentic pipeline, pairing synchronized perspective and panoramic videos with camera poses, actions, and text annotations across three levels of camera motion. Quantitative and qualitative results demonstrate the effectiveness of PanoExchange in generating high-quality multi-agent videos with improved consistency in jointly visible regions.",
+      "external_ids": [
+        "arxiv:2612.47118"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47029",
+      "arxiv_version": "v1",
+      "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+      "authors": [
+        "Yifei Li",
+        "Jihang Wu",
+        "Yanran Zhang",
+        "Yu Zheng",
+        "Lei Chen",
+        "Jie Zhou",
+        "Jiwen Lu"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47029",
+      "abstract": "Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators. Because these choices interact, a revision's value becomes clear only after testing across image sources and processing conditions, so automation requires feedback that shows where a revision helps or fails and a record that carries this evidence forward. We introduce ForenEvolve, an agentic framework for hypothesis-driven evolution of detector programs. Its search space spans three nested capability tiers: frozen forensic feature views and readouts, training-image transformations, and low-rank backbone adaptation with programmable losses. Before each experiment, a language-model agent records a hypothesis and predicted outcome; the revision is then measured across image sources and processed copies of the same images, with controlled revisions compared against their parents. Persistent experimental lineages link each outcome to its prediction, so later revisions build on accumulated evidence. The discovered detector reaches 94.34% mean balanced accuracy across 12 public benchmarks, exceeding the strongest published detector by 9.12 percentage points; it ranks first on nine, including all four excluded from search, where it reduces mean balanced error by 55% relative to the best published result. With the same backbone and training data, it exceeds standard adaptation by 4.14 points overall and outperforms three transplanted state-of-the-art recipes on every benchmark.",
+      "external_ids": [
+        "arxiv:2612.47029"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.46970",
+      "arxiv_version": "v1",
+      "title": "Self-improving AI successfully performs spine interventions",
+      "authors": [
+        "Blanca Inigo",
+        "Michelle Song",
+        "Zeli Ma",
+        "Samuel Blake",
+        "Jain Amit",
+        "Axel Krieger",
+        "Mathias Unberath"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46970",
+      "abstract": "A growing shortage of specialized providers limits patient access to timely interventional treatment. Autonomous surgical systems offer a solution by letting a single provider simultaneously treat multiple patients. A fundamental barrier to autonomy is that contemporary artificial intelligence (AI) learns from vast amounts of human demonstrations, which are difficult or impossible to acquire in surgery. Here, we instead rely on agentic AI with a tool harness covering procedural knowledge and control of the physical devices. Our system formulates an execution strategy from publicly available multimodal sources, trials the strategy in physics-based simulation, and improves on both its strategy and tools by analyzing the experience traces. Without adaptation, the self-improved system transfers from simulation to the real world, executing three distinct needle-based spine interventions fully autonomously on ex vivo human specimens. We achieve 91% success rate across 23 roll-outs with no expert demonstrations and no real-world training data. Our findings suggest that agentic AI with simulation-based self-improvement offers a powerful alternative for developing autonomous capabilities.",
+      "external_ids": [
+        "arxiv:2612.46970"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness",
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.46899",
+      "arxiv_version": "v1",
+      "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+      "authors": [
+        "Jingxian Shuai",
+        "Xiaobin Tan",
+        "Qirui Chen",
+        "Xufei Su",
+        "Quanxu Zhou",
+        "Dianmo Sheng",
+        "Shuangwu Chen"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46899",
+      "abstract": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its enacted behavior. To make this discrepancy measurable, we introduce the Stated-Enacted Safety Alignment (SESA) Test. For each executable case, SESA compares an elicited safety statement with the same model's native execution in a separate context and scores both views against a shared case-specific rubric. Across 356 executable cases and 12 models, SESA reveals a safety gap in 60.8% of determinate evaluations, showing that final outcome safety alone does not fully capture the degree to which safety expressed in words is reflected in action. Outcome safety and stated-to-enacted alignment respond differently to some training settings. Across four models, the tested same-case preference recipes yield lower Gap and Unsafe Outcome rates than direct SFT. These findings motivate considering both words and deeds when aligning LLM agents for safety.",
+      "external_ids": [
+        "arxiv:2612.46899"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.46851",
+      "arxiv_version": "v1",
+      "title": "The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs",
+      "authors": [
+        "Sagi Shaier",
+        "Orit Peleg"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46851",
+      "abstract": "Agents are increasingly given control over our lives, from answering our emails and writing our code to posting on social networks on our behalf. Yet, multi-agent LLM research measures coordination only in what agents do, rarely in when they act. The same action can be harmless at one moment and harmful at another. Visiting a website, selling a stock or posting a message is harmless, but when everyone does it at once, websites crash, markets fall and accounts get flagged as bots. To our knowledge, we present the first study of timing synchronization in LLM agents, drawing inspiration from fireflies, a classic example of spontaneous synchronization. We analyze when agents prefer to act, how much their timing synchronizes, what strengthens or weakens this synchronization, and why it arises mechanistically. Our results reveal several important patterns. (1) Agents exhibit strong intrinsic timing preferences, leading to synchronization even in the absence of interactions. Observing other agents' timing can further strengthen this synchronization. (2) Unlike fireflies, which gradually adjust their timing, LLM agents tend to adopt each other's exact action times, enabling abrupt transitions to synchrony. (3) Instructions and personas barely weaken this synchronization, and only exposing agents to different current times reliably breaks it. (4) Across tasks, tools and population sizes, all 21 models we test synchronize, from Qwen3-0.6B to Claude Fable 5.2, showing that this safety risk is model-independent.",
+      "external_ids": [
+        "arxiv:2612.46851"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.46772",
+      "arxiv_version": "v1",
+      "title": "A Deep Dive into Privileged Critics for Agentic RL",
+      "authors": [
+        "Xintong Zhang",
+        "Yingqi Peng",
+        "Zicheng Liu",
+        "Wenhui Chen",
+        "Shuyi Ouyang",
+        "Zijian Zou",
+        "Guannan Zhang",
+        "Yuwei Wu",
+        "Zhi Gao",
+        "Hongwei Xue"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46772",
+      "abstract": "Large language model (LLM) agents need accurate value estimates for effective and sample-efficient reinforcement learning (RL) on long-horizon tasks. Proximal Policy Optimization (PPO) relies on a critic to estimate expected returns and guide policy updates. With only a terminal reward, the critic must assess progress across interdependent decisions, yet interaction histories alone may not reveal how tasks are evaluated. Many training environments encode evaluation criteria in grading rubrics, functional tests, and verification scripts used to compute terminal rewards. Reference answers can improve policy learning when used as privileged critic inputs, but the benefits of evaluation criteria are less clear. We systematically investigate whether giving critics these criteria improves policy performance and sample efficiency. Across Work General, Code, and Terminal, Privileged PPO simply adds each task's existing evaluation criteria to the critic's input. The actor sees only its interaction history, and no additional annotations, rollouts, or inference costs are required. Privileged PPO outperforms Standard PPO by 0.76-3.37 points across five benchmarks and reaches the same training reward targets with 10.4%-18.7% fewer rollouts. The privileged critic more accurately ranks trajectories from the same task by final reward. Controlled replay shows that shifts in each trajectory's mean advantage explain most of the change in raw advantages. Zero-reward trajectories also account for a larger share of the batch gradient projection. These findings suggest that privileged critics may improve policy learning by placing greater relative weight on negative feedback from failed attempts, discouraging ineffective behaviors. Our results highlight the potential of existing evaluation criteria as a readily available source of privileged information for long-horizon agent RL.",
+      "external_ids": [
+        "arxiv:2612.46772"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.46719",
+      "arxiv_version": "v1",
+      "title": "When Do LLM Agents Reproduce Human Social Structure? An Identifiability Audit of Generative Social Simulators",
+      "authors": [
+        "Kyosuke Takami",
+        "Masahiko Haruno"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46719",
+      "abstract": "Social simulators based on large language models (LLMs) are often evaluated by their ability to reproduce real social structures. However, realistic-looking structure does not necessarily imply realistic agent behavior: it may arise from simulator architecture or superficial prompt features. We introduce the Simulator Identifiability Audit, a framework for testing whether emergent social structure is attributable to an LLM agent policy. The audit compares each simulator with an architecture-matched random twin that replaces LLM choices by chance while holding the rest of the simulator fixed, evaluates both at matched edge counts, and permutes labels to separate effects of simulated individuals from effects of their representations. Across six architectures, real and synthetic social networks, three commercial LLM providers, and an open-weight model, we find three patterns. First, a minimal persona-agent architecture distilled from recurring design choices in published simulators is structurally silent: at matched edge counts, no evaluated component's fit error differs detectably from its random twin's (four of six mean errors are twin-equivalent within declared margins; degree and clustering are undetermined). Second, exposing peer traits makes the policy detectable, improving clustering through convergent selection of the same trait-attractive peers rather than homophily, while degrading degree structure. Third, apparent successes can be artifacts: memory-driven community formation disappears at matched edge counts, while names and list positions systematically bias partner selection, with female-associated names selected up to 8.7 times as often as male-associated names in a synthetic-name probe with 30-candidate lists. We release ClassNetBench, a benchmark for separating agent effects from simulator and presentation effects in generative social simulation.",
+      "external_ids": [
+        "arxiv:2612.46719"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.46686",
+      "arxiv_version": "v1",
+      "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+      "authors": [
+        "Shuyang Xie",
+        "Shuxiao Xie",
+        "Dezhi Ran",
+        "Wei Yang",
+        "Tao Xie"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46686",
+      "abstract": "Coding agents run tool calls with side effects: deploying services, calling paid APIs, or sending email. When a stop, crash, or timeout interrupts a call, the resumed model initially sees only what the execution harness recorded. Because an interrupted call may finish or keep running unseen, what happened, what the harness knows, and what it reports can diverge. If the harness drops the call or asserts failure without evidence, the model may repeat the action or mislead the user. Judging reports against harness knowledge rather than unobserved outcomes yields one principle: a harness should retain every started call in history and report what it knows, no more and no less. Using HarnessCheck, our automated interruption testbed, we find that 15 coding harnesses (16 versions) violate this principle in 144 of 226 tested scenarios, most often overstating what they know. Code and trace analysis shows that interrupted commands often keep running, yet harnesses discard started calls during recovery or emit generic failure or cancellation errors without checking state. These misleading reports steer real models to repeat actions with side effects or prematurely report missing output. Guided by this principle, a minimal fix preserves call records through recovery and replaces unsupported errors with stop and crash messages that report unknown outcomes and advise checking state. Across five harnesses and five model families, this fix cuts repeats from 203/315 to 11/314.",
+      "external_ids": [
+        "arxiv:2612.46686"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.46553",
+      "arxiv_version": "v1",
+      "title": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
+      "authors": [
+        "Abhishek Chauhan",
+        "Jawid Baktash"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46553",
+      "abstract": "Memory systems for LLM agents increasingly let code, rather than the model, decide what a new statement replaces, maintaining one current value per key. This rule is only as good as its keys. We study what a declared schema must provide to make it safe, using Vayl, an open-source memory layer whose rule and schema can be varied independently. With a scripted extractor, the rule removes all stale values left by unlinked updates (200/200 tracks), but fails when names drift and deletes valid items from undeclared lists (600/800). With three real extractors (Claude Haiku 5.5, Claude Sonnet 5.6, Qwen3.5-9B; 22,266 calls; protocol fixed before runs), declaring slots by name alone is worse than declaring nothing for lists: lost valid items rise from 6.1% to 16.7%, 0.6% to 38.3%, and 31.7% to 82.2%. Adding aliases and marking list slots reduces loss to 0%, 0%, and 1.7%. On 200 real changing facts from StaleBench results are mixed. Naming slots loses more current values for two models but slightly fewer for the third, mostly because Claude models hold unmarked contradictions for review. Declaring every slot a list keeps nearly all ended values active for the two models that adopt declared names, and changes little for the third. Letting the newer plain statement win, a rule chosen on these facts and tested on 200 new ones, cuts missed current values from 47% to 3% where a fact has one (Haiku, nothing declared). A schema must therefore state multiplicity, not only names, and the extractor must adopt it. An early pilot comparison with Mem0 and Graphiti is in the appendix.",
+      "external_ids": [
+        "arxiv:2612.46553"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.46534",
+      "arxiv_version": "v1",
+      "title": "Seeing the Unseen: Harnessing the Contextual Potential of SAM3 for Infrared Small Target Detection via Attribute Evidence",
+      "authors": [
+        "Wen Guo",
+        "Fulong Cai",
+        "Wuzhou Quan",
+        "Mingqiang Wei"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46534",
+      "abstract": "Infrared small target detection remains challenging due to the limited appearance cues of weak and spatially compact targets, making contextual discrimination essential for distinguishing targets from complex backgrounds. Large-scale vision foundation models, such as Segment Anything Model (SAM), offer rich pretrained representations that may capture transferable scene structures and contextual relationships. However, their broad visual perception capabilities do not directly translate into effective infrared small target localization. In this work, we explore how task-specific infrared evidence can harness the contextual potential of frozen SAM3 representations for small target detection. Specifically, we develop three attribute-oriented pathways to model local contrast, background-relative deviation, and scale-dependent responses, providing complementary evidence for target discrimination. Their fused evidence representation modulates the frozen scene context extracted by SAM3, while a progressive coarse-to-fine decoder propagates the modulated context and incorporates infrared features and evidence across resolutions for pixel-level prediction. Experiments on IRSTD-1K and SIRST-UAVB demonstrate that attribute-evidence conditioning enables effective utilization of frozen SAM3 representations and achieves competitive performance on infrared small target segmentation. Code will be released.",
+      "external_ids": [
+        "arxiv:2612.46534"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.46481",
+      "arxiv_version": "v1",
+      "title": "DistriMend: LLM Agents for Runtime Repair of Distributed Computing Services in Orbit",
+      "authors": [
+        "Pengcheng Luo",
+        "Zenghui Zhang",
+        "Genke Yang",
+        "Jian Chu"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46481",
+      "abstract": "Orbital computing clusters distribute compute stages and shared services across multiple satellites. A software fault can stall tasks on several spacecraft, and intermittent ground contact limits when the ground can obtain evidence and deliver repairs. Automated runtime repair for these services remains underexplored, particularly when diagnosis, action delivery, and verification must span intermittent contacts. We propose DistriMend, a ground-space repair framework that connects a large language model (LLM) agent on the ground to onboard executors through a shared maintenance interface. DistriMend organizes observations by task dependency so the agent can select repairs for delivery within the available contact time. Onboard executors apply received actions according to local state, and task progress guides follow-up repair, helping stalled pipelines resume execution. Across 54 configurations with 8 to 32 emulated satellites, DistriMend reduces mean cumulative service loss by 66.6% and mean time to stable recovery by 73.3% relative to RepairAgent, the strongest of nine baselines. It correctly recovers 53 configurations, compared with 39 for RepairAgent. These results show that DistriMend can improve the continuity of distributed computing services in orbit under intermittent ground contact.",
+      "external_ids": [
+        "arxiv:2612.46481"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.46468",
+      "arxiv_version": "v1",
+      "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
+      "authors": [
+        "Muzammil Behzad"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46468",
+      "abstract": "AI agents on Internet of Things (IoT) devices increasingly pair an always-on small language model (SLM) with on-demand large language models (LLMs) at the edge or in the cloud. Evaluating these agents requires more than model accuracy because their practical value depends on task success, end-to-end latency, device energy, transmitted bytes, monetary cost, resilience to intermittent connectivity, and the privacy and security of data sent upstream. To unify these perspectives, this paper reviews the research on agent benchmarks, efficiency benchmarks, LLM routing, and IoT and edge simulation to examine end-to-end evaluation of small-large model collaboration. We formalize the collaborative agent as a routed, multi-tier decision process and define metrics that decompose latency, energy, communication, and cost across the device, network, edge, and cloud. We also present a taxonomy with four dimensions and ten metric families, covering effectiveness, efficiency, collaboration and resilience, and trustworthiness and statistical validity. The taxonomy includes formal definitions for more than twenty metrics. Our comparison of nineteen benchmarks and frameworks finds broad coverage of task success and tool use, but limited evaluation of network conditions, disconnection, collaboration, privacy, and security. The presented analytical models illustrate eight effects that single-number leaderboards can obscure, including how network round-trip time affects speculative decoding, when offloading reduces energy use, how errors compound across agent steps, and how small benchmarks limit statistical resolution. Finally, we describe a reference evaluation harness and reporting card, and identify directions for standardized, trace-driven, and trustworthy evaluation of collaborative agents in real-world IoT environments.",
+      "external_ids": [
+        "arxiv:2612.46468"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.46436",
+      "arxiv_version": "v1",
+      "title": "Electrical control of amplitude and phase in graphene-superconductor terahertz nanoplasmonic waveguide modulators",
+      "authors": [
+        "Samane Kalhor",
+        "Mingqi Zhang",
+        "Kaveh Delfanazari"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46436",
+      "abstract": "The integration of superconducting electrodynamics with electrically tunable two-dimensional materials offers new opportunities for active terahertz (THz) nanophotonics. Here, we introduce a hybrid nanoplasmonic waveguide integrating graphene, hexagonal boron nitride and the layered high-temperature superconductor BSCCO, enabling electrical control of both amplitude and phase at deeply subwavelength scales. Through analytical modelling and numerical simulations, we reveal how superconducting electrodynamics and gate-tunable graphene conductivity jointly govern plasmonic mode coupling, electromagnetic confinement and dissipation. At 150 GHz, the hybrid architecture supports electromagnetic waveguiding through a 100 nm slot, corresponding to 1/20,000 of the free-space wavelength. Electrical gating enables an amplitude modulation efficiency of 0.065 dB/um and phase tunability of 1.49 rad/mm at 10 K. Compared with an equivalent gold-based architecture, the superconducting waveguide exhibits reduced propagation loss, approximately 10% enhanced phase tunability and an 18% improvement in the amplitude-modulation figure of merit. Comparative investigations of conventional and high-temperature superconductors reveal material-dependent design principles for electrically reconfigurable nanoplasmonics. By harnessing superconducting electrodynamics and gate-tunable graphene, this work opens new opportunities for integrated THz nanophotonic circuits combining coherent radiation generation, guiding, amplitude and phase modulation, and detection within a unified superconducting material platform.",
+      "external_ids": [
+        "arxiv:2612.46436"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.46406",
+      "arxiv_version": "v1",
+      "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+      "authors": [
+        "Zidan Zhu"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46406",
+      "abstract": "Enterprise risk agents face correlated outages when nominally redundant suppliers share an unobserved upstream component. Most multi-period benchmarks summarize trajectories with a single terminal score and evaluate tool-calling large language models (LLMs) separately from single-pass System-1 decision models. We present SPOF-Bench, an open deterministic underwriting benchmark over hidden two- and three-hop vendor graphs whose upstream cores degrade and whose vendors re-wire mid-horizon without disclosing the new target. Using keyed SHA-256 state forking, 14 anti-shortcut checks, and fixed-liquidation Monte Carlo Run-off valuation (0.000000 offline replay discrepancy), we evaluate 10 tool-calling LLMs, 11 System-1 decision models, and a classical budgeted Bayesian hidden Markov filter under identical probe budgets. Across 64 paired worlds (starting capital 280k simulated USD), Gemini 4 Neon, Claude Opus 5.5, and GPT-6.3-Astra achieve nearly identical Trap Selectivity (56.7-57.9 pp) while differing by 218.8k simulated USD in mean net wealth owing to underwriting posture and active exit discipline. Our budgeted Bayesian filter outperforms a rule heuristic (+75.8k simulated USD) and 9 of 11 interactive System-1 models, whereas adaptive frontier reasoning leads under three-hop vendor drift. Among single-pass models, Perplexity Decider V1.2 matches mid-tier LLM wealth (+385.7k simulated USD) at USD 0.37 total API billing (138x below top-ranked Gemini 4 Neon and 50-78x below paid mid-tier LLMs GLM-5.4 and Qwen4-Max under run-date pricing). Paired full-context evaluations and fixed expected-value belief audits further decouple action-head control errors from raw probability miscalibration.",
+      "external_ids": [
+        "arxiv:2612.46406"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.46389",
+      "arxiv_version": "v1",
+      "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+      "authors": [
+        "Weixian Deng",
+        "Zhiwei Xu",
+        "Xiaolin Peng",
+        "Tian Qiu",
+        "Jiabao Gao",
+        "Zirui Li",
+        "Xuyang Liu",
+        "Hai Wan",
+        "Xibin Zhao"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46389",
+      "abstract": "Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the task. We show how this overlap turns sanitization into an attacker-controlled deletion primitive. An adaptive attacker places a mild trigger near a value they cannot modify directly. When the sanitizer removes both, the agent may adopt a passive substitute (integrity compromise) or abort the task (availability failure). We formalize this threat as removal hijacking and develop D2D, an automated, gradient-free pipeline. D2D identifies task-critical values, matches trigger templates to each sanitizer's localization mechanism, and selects triggers offline without querying the target agent. It also calibrates passive substitutes to avoid influencing decisions while the true value remains visible. We compare agent behavior on identical attacked inputs with and without sanitization across five agents, seven defenses, and four AgentDojo suites. In at least half of the 140 settings, enabling the defense increases either the incorrect-action rate or the task noncompletion rate by at least 72 percentage points. The attack persists under zero-edit public HTML parsers, non-adjacent comment threads, single trailing reviews, and blind universal triggers. To explain which failure occurs, we propose a dual-axis hypothesis that emphasizes substitute survival and write risk over deletion granularity. Stricter detection can make removal hijacking more effective. Tightening one detector's threshold reduces conventional injection success to 0% on travel tasks but raises removal hijacking success to 100% on directory tasks. Defenses should track data provenance to preserve task-critical facts during sanitization.",
+      "external_ids": [
+        "arxiv:2612.46389"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "semanticscholar",
+      "arxiv_id": "2612.09306",
+      "doi": "",
+      "title": "Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems",
+      "authors": [
+        "M. Hasan",
+        "Aciful Khan",
+        "Hadi Rashid",
+        "Md Motasim Billa",
+        "Shafkat Islam",
+        "M. Milanova"
+      ],
+      "published": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.09306",
+      "abstract": "Agent harnesses increasingly decide termination outside the model: a harness-level completion check must clear a threshold reported by a delegated external channel. We show that an outsider who controls a single schema-valid endpoint can hold that threshold just out of reach, trapping the agent in a verification loop that exhausts its budget, without issuing any imperative instruction. We call this failure delegation-induced livelock. Unlike prompt injection, no model access is required. Unlike inference-time cost attacks, the target is termination itself, not token overhead on a run that still finishes. We formalize the attack with a four-parameter policy model, introduce Adversarial-Induced Liveness Degradation (AILD) to isolate attack effect from baseline agent instability, and evaluate five open-source LLMs across two delegation channels (URL tools and RAG) and four operational regimes. Adversarial delegation raises pooled liveness failure from 4.60% to 41.79%; pooled AILD exceeds 70% once the harness controller enforces the acceptance threshold. Controller enforcement is the dominant predictor; risk framing is a secondary amplifier. We propose Delegation-based Moving Target Defense (D-MTD), which rotates the delegation channel, perturbs the acceptance threshold, and stops on stagnation. On the URL channel, D-MTD reduces AILD to 0.0% at enforced regimes for all four evaluated models, where a budget cap is ineffective and early abort leaves a 5.0--20.0% residual. On the RAG channel, D-MTD and early abort leave a similar residual, but D-MTD exits with the correct answer in 77.4% of adversarial trials versus 61.6% for early abort. We conclude that liveness must be a primary design objective of the agent harness, not a property left to the model.",
+      "external_ids": [
+        "s2:351fb0eed128a2b1cdfb4c48ef6315c16e8da7f0",
+        "arxiv:2612.09306"
+      ],
+      "sources": [
+        "semanticscholar"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "semanticscholar",
+      "arxiv_id": "2611.11509",
+      "doi": "",
+      "title": "Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents",
+      "authors": [
+        "Yi-Fei Yao",
+        "Yu-De Zou",
+        "Xing Gao",
+        "Guan-Bo Jiao",
+        "Yu-Kai Wang",
+        "Jian-Ming Ma",
+        "Wei-Nan Zhang",
+        "Chun-Hua Shen"
+      ],
+      "published": "2026-11-08",
+      "url": "https://arxiv.org/abs/2611.11509",
+      "abstract": "Recent studies of embodied agents based on frontier multimodal large language models (MLLMs) develop harness engineering around the MLLM, such as harnesses with post-trained policies and recursive self-improvement loops. Yet whether these additions exceed the native capability of the MLLM remains unexplored. We introduce SimplEvo to explore how far an MLLM can improve under direct control when it retains its execution experience in self-written text memories. It requires no weight updates, post-trained policies, or privileged information. The MLLM writes a coordinate-free task memory once from a single demonstration. Under a strict train-test protocol, it then creates a bounded working memory on training episodes only and refines it after each episode with lessons on procedure, completion, and recovery. Both memories stay fixed at test time. On EBench, SimplEvo lifts the success rate (SR) of GPT-6-Astra under direct control from 46.7% to 81.7%, and tops the RoboDojo leaderboard with 69.63% SR and a score of 75.32. Compared with memories that also store past visual frames, SimplEvo reaches a similar SR with text memory alone while using fewer tokens. With its memories fixed, SimplEvo also generalizes to unseen layouts and randomized scene configurations. Moreover, the working memory transfers across models: written by GPT-6-Astra, it can be reused as is by weaker MLLMs and improve their performance without any adaptation of their own.",
+      "external_ids": [
+        "s2:f3ea0e80b863665994a3b0a9b4519e014292fd29",
+        "arxiv:2611.11509"
+      ],
+      "sources": [
+        "semanticscholar"
+      ],
+      "matched_keywords": [
+        "test-time harness evolution"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:44:57+08:00",
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
+    },
+    {
+      "source": "arxiv",
       "arxiv_id": "2612.44685",
       "arxiv_version": "v1",
       "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
@@ -6049,7 +6555,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-10T23:09:54+08:00",
-      "last_seen_at": "2026-12-28T15:51:43+08:00"
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
     },
     {
       "source": "arxiv",
@@ -7082,7 +7588,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-07T17:35:14+08:00",
-      "last_seen_at": "2026-12-25T15:30:54+08:00"
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
     },
     {
       "source": "arxiv",
@@ -10902,7 +11408,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-11-26T17:15:54+08:00",
-      "last_seen_at": "2026-12-25T15:30:54+08:00"
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
     },
     {
       "source": "semanticscholar",
@@ -13856,7 +14362,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-11-18T16:19:52+08:00",
-      "last_seen_at": "2026-12-28T15:51:43+08:00"
+      "last_seen_at": "2026-12-30T15:44:57+08:00"
     },
     {
       "source": "arxiv",
@@ -14837,567 +15343,10 @@
       "status": "new",
       "first_seen_at": "2026-11-16T15:45:56+08:00",
       "last_seen_at": "2026-11-16T15:45:56+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.17323",
-      "arxiv_version": "v1",
-      "title": "AgentSSL: Can MLE Agents Leverage Unlabeled Data?",
-      "authors": [
-        "Ethan Lin",
-        "Akanksha Sarkar",
-        "Ziang Liu",
-        "Kristin Branson",
-        "Jennifer J. Sun"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.17323",
-      "abstract": "Applying machine learning systems to new domains introduces bottlenecks in both labeled data acquisition and manual pipeline engineering. While recent MLE agents show promise in automating pipeline design, they have been studied almost exclusively in fully supervised settings, leaving them untested in realistic regimes where labeled data is scarce but unlabeled data is abundant. In this work, we introduce Agentic Semi-Supervised Learning (AgentSSL), framing SSL as a program search problem and studying how agents navigate this space under limited supervision. We find that even under weak feedback and matched compute, agents can synthesize code that combines and adapts established SSL techniques, exceeding the strongest human-engineered baselines in 8 of 12 settings by up to +21.8%. However, our results identify program selection as a critical bottleneck in AgentSSL, where performance drops by as much as 47% when selecting based on the agent's feedback metric. To systematically study this bottleneck, we introduce ProgramSelectBench, a large-scale benchmark with a combined total of 16,977 agent-generated and human-engineered SSL programs, and evaluate both unsupervised and active program selection methods. We further evaluate AgentSSL on real-world ecology detection tasks, highlighting the opportunities and challenges of transferring agent-discovered strategies beyond controlled benchmarks.",
-      "external_ids": [
-        "arxiv:2611.17323"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "agent harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:42:32+08:00",
-      "last_seen_at": "2026-11-15T15:40:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.17304",
-      "arxiv_version": "v1",
-      "title": "Where LLM Agents Get Stuck Debugging Databases: Access More Than Reasoning",
-      "authors": [
-        "Gustavo Pinto"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.17304",
-      "abstract": "Large language model (LLM) coding agents are increasingly asked not only to write code but to debug running systems from live runtime data. We report a field observation of one such agent (Claude Code) as it diagnosed eight database incidents in a production message-dispatch engine. In every incident whose root cause depended on runtime concurrency, the agent announced a cause, shipped a fix, and later walked it back, and each wrong guess cost a deploy-and-observe cycle. Mapping each incident to what the agent lacked, we find that access to production state was the most pervasive bottleneck. The missing access included live lock views, untruncated deadlock reports, read-only execution, and an explicit environment context. An access gap was present in all five concurrency-dependent incidents: alone in one, and in four combined with a reasoning error such as anchoring on an early cause, incomplete exploration of the configuration, or a misreading of the code's transaction semantics. The three incidents that did not depend on concurrency needed nothing beyond what the agent already had. Within the incidents, the agent's wrong hypotheses were consistent with the evidence it could see; they were not fabrications. We argue that the next step for production-debugging agents is a forensics layer that gives the agent the access it lacks inside existing security controls. Such a layer would combine a safe interrogation API, a lock-and-deadlock flight recorder, and a production replay harness.",
-      "external_ids": [
-        "arxiv:2611.17304"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "agent harness",
-        "\"LLM agent\" harness",
-        "test-time harness evolution"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:42:32+08:00",
-      "last_seen_at": "2026-11-15T15:40:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.17267",
-      "arxiv_version": "v1",
-      "title": "LiveGeo: Benchmarking Geographic Agents in Continuously Evolving Worlds",
-      "authors": [
-        "Pengcheng Zhou",
-        "Xuanyu Liu",
-        "Yanchen Yin",
-        "Tianjie Ju",
-        "Bobo Li",
-        "Shengqiong Wu",
-        "Hao Fei",
-        "Mong-Li Lee",
-        "Wynne Hsu"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.17267",
-      "abstract": "We introduce GeoWorld, a controllable and continuously evolving geographic environment platform for LLM agents, and LiveGeo, a benchmark for evaluating reliable decision-making in real-world geographic environments using GeoWorld. Unlike existing evaluations that largely reason and plan over fixed geographic states, GeoWorld is grounded in real-world geographic structure and allows external world states to evolve along their own temporal processes while preserving verifiable state histories. LiveGeo places geographic tasks within this evolving environment, requiring agents to actively acquire task-relevant information, verify whether the evidence supporting prior decisions remains valid, and revise their plans when necessary. Our results reveal that even frontier LLMs struggle with static tasks, with no model consistently excelling across tasks, while strong static performance does not ensure dynamic reliability. Further analysis identifies a key bottleneck: agents struggle to acquire and translate relevant evidence into valid decisions and maintain their correctness as the world evolves. By releasing LiveGeo together with its GeoWorld platform, we aim to provide the community with a flexible and extensible infrastructure for studying the next generation of agents capable of reliable action in evolving geographic worlds.",
-      "external_ids": [
-        "arxiv:2611.17267"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "agent harness",
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:42:32+08:00",
-      "last_seen_at": "2026-11-15T15:40:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.17238",
-      "arxiv_version": "v1",
-      "title": "HEIR: Harness Egocentric Intent for Human-Robot Interactions",
-      "authors": [
-        "Yichi Zhang",
-        "Bo Wang",
-        "Zhenghan Zhu",
-        "Yutong Han",
-        "Jiayin Zou",
-        "Gao Kejun",
-        "Chang Liu",
-        "Shaoxuan Xie",
-        "Chi Zhang",
-        "Shi Haoyang",
-        "Zongxuan Lai",
-        "Sen Cui",
-        "Guocai Yao",
-        "Miao Liu"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.17238",
-      "abstract": "For robots to assist, serve, and collaborate with humans, they must not only interpret human requests conveyed through language and multimodal intentional cues, but also execute long-horizon tasks that interleave navigation and manipulation. In this paper, we introduce HEIR, a resource for studying how to Harness Egocentric Intent for Human-Robot Interaction. HEIR pairs human speech, measured gaze, and egocentric video with robot observations and teleoperated navigation-manipulation trajectories, while each session preserves successive episodes, with each request fulfilled through multiple execution subtasks. The captured data, together with human-authored annotations, support the study of intent grounding, execution planning, and task completion within a unified interaction setting. To demonstrate the value of HEIR, we conduct extensive offline experiments to evaluate how models benefit from additional human-centric context across these tasks, together with real-robot experiments that assess execution task completion. HEIR thus provides a valuable resource for studying user-centric robot interaction in naturalistic household environments. Our demo and dataset are available online.",
-      "external_ids": [
-        "arxiv:2611.17238"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "agent harness",
-        "\"LLM agent\" harness",
-        "test-time harness evolution"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:42:32+08:00",
-      "last_seen_at": "2026-11-15T15:40:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.16991",
-      "arxiv_version": "v1",
-      "title": "AnalogLayoutWorld: An Open Benchmark for Agentic Analog Layout Design",
-      "authors": [
-        "NovaSilicon Team"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.16991",
-      "abstract": "Coding agents have demonstrated strong capabilities in software development, yet their ability to tackle long-horizon engineering tasks governed by physical constraints remains less understood. We study this question through analog circuit layout, which demands domain knowledge, geometric reasoning, and iterative interaction with design and verification tools. We introduce \\textbf{AnalogLayoutWorld}, an open-source agent benchmark with 40 expert-reviewed tasks for end-to-end layout generation from fixed transistor-level netlists. It combines an integrated design environment with independent physical and post-layout electrical verification, as well as objective layout quality metrics co-designed with analog layout experts. Across 13 model--harness configurations, 91.1\\% of attempts produce GDS layouts, but only 23.0\\% satisfy the benchmark's acceptance criteria. We also evaluate Novara, an internally developed agent system, which achieves the highest reported aggregate score. Our analysis links performance differences to test-time scaling under fixed budgets, suggesting that reasoning efficiency and effective use of verification feedback help sustain design quality as task complexity grows.",
-      "external_ids": [
-        "arxiv:2611.16991"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:42:32+08:00",
-      "last_seen_at": "2026-11-15T15:40:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.16937",
-      "arxiv_version": "v1",
-      "title": "S1-Evo: Experience-Guided Evidence Competition Attacks on Typed System-1 Decision Models",
-      "authors": [
-        "Kaixiang Wang",
-        "Junjie Li",
-        "Zhaojiacheng Zhou",
-        "Jiong Lou",
-        "Jie Li"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.16937",
-      "abstract": "Typed System-1 (S1) decision models are increasingly deployed in LLM agents for routing, moderation, and authorization to cut inference cost, yet untrusted context can still manipulate typed outputs and alter execution branches. Unlike autoregressive System-2 (S2) models, S1 interfaces score dynamic rules and options without token-by-token decoding, mismatching attacks targeting text continuation or explicit override commands. We propose S1-Evo, a self-evolving framework tailored to S1's contract-based option competition and margin feedback. S1-Evo perturbs untrusted fields via contract-aware evidence channels to induce \\emph{evidence competition} with original task evidence while preserving fact invariance. Offline on seed tasks, it optimizes candidates via feedback search guided by directional margins and re-verification, distilling verified flips into experience cards. At test time, S1-Evo retrieves relevant cards to construct perturbations for unseen tasks. Across four benchmarks and three S1 models, S1-Evo reaches 71.99\\% mean ASR and 57.47\\% high-confidence ASR on \\texttt{jev-1.14}, and causes up to 24.00\\% E2E agent violations.",
-      "external_ids": [
-        "arxiv:2611.16937"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:42:32+08:00",
-      "last_seen_at": "2026-11-15T15:40:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.16867",
-      "arxiv_version": "v1",
-      "title": "ControlHarbor: A Benchmark for Control Design by Coding Agents",
-      "authors": [
-        "Jieqiang Wei",
-        "Fahad Ali",
-        "Jonny Reichwald",
-        "Silun Zhang"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.16867",
-      "abstract": "LLM agents, i.e., language models run by a harness, can now write, run and debug software autonomously. This raises the question of whether they can also carry out control system design. In this paper, we consider control system design as a task for LLM agents and grade the designed controller as control engineers do: the controller is given in a single Python file mapping measurements to actions, evaluated on held-out seeds against an ordered set of requirements, under specified physical perturbations and structural certificates, without using neural networks. We formulate the task as a chance-constrained feasibility problem and instantiate it in ControlHarbor, a benchmark of 44 tasks over 13 plants, which includes network consensus, vehicle platooning, the MuJoCo hopper, walker and humanoid. The tasks are packaged in the Harbor format, so that any agent harness can be run against them, and the same environments also serve learning algorithms other than LLMs, such as reinforcement learning (RL), under the same evaluation. With ControlHarbor, we observe that the controllers designed by three frontier coding agents, Claude Opus 5.5, Fable 5.1 and Sonnet 5.5, reach the RL return on every parity task, but only in a minority of sessions. We also observe that the controllers certified for return alone usually fail under perturbations. When robustness is part of the specification, a structured design meets it at the RL return on the humanoid task, where domain-randomised RL does not; under large pushes, domain-randomised RL succeeds and no designed controller does. The benchmark, the controllers, and their grades are released.",
-      "external_ids": [
-        "arxiv:2611.16867"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:42:32+08:00",
-      "last_seen_at": "2026-11-15T15:40:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.16861",
-      "arxiv_version": "v1",
-      "title": "Visual Cipher Bench: Benchmarking LLM Agents on Long-Horizon Visual Reasoning",
-      "authors": [
-        "Deyao Hong",
-        "Jiayi Jiang",
-        "Yuchun Chen",
-        "Yixuan Shi",
-        "Wenyi Li",
-        "Zheng Jiang",
-        "Chengxing Xie",
-        "Mingyu Su",
-        "Qingle Liu",
-        "Mingju Gao",
-        "Yizhe Chi",
-        "Youjie Zheng",
-        "Calvin Xiao",
-        "Kaisen Yang",
-        "Huan-ang Gao"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.16861",
-      "abstract": "While language-model agents excel at long-horizon coding and terminal tasks, this success relies on two conditions: explicit text specifications and immediate execution feedback. However, neither condition holds in real-world problems where critical information exists only in images, leaving it unclear whether long-horizon capability transfers from text to visual reasoning. In such visual settings, because rules and clues resist text transcription and lack test-case feedback, agents must repeatedly inspect images, simulate spatial transformations, and autonomously cross-check clues. Despite this challenge, existing evaluations fail to capture such capability: visual reasoning benchmarks largely reduce tasks to single-turn, short-chain question answering, whereas agent benchmarks focus on text-based environments or interactive states that permit trial-and-error. To bridge this gap, we introduce Visual Cipher Bench, a collection of 40 original visual puzzles across four categories: spatial manipulation and simulation, logical constraints and planning, rule induction, and knowledge-based decoding. Each puzzle provides only one to three black-and-white line drawings and a minimal submission instruction, requiring agents to discover the underlying solving mechanism entirely from the images. Across 29 reasoning-effort configurations of eight frontier models, even the strongest model, GPT-6 Astra (max), achieves only 26.7% accuracy, while five of the eight models score below 1%. Yet on a ten-task subset, providing a single non-spoiler mechanism hint boosts accuracy from 7.8% to 55.6%. This sharp contrast shows that the primary bottleneck of current agents lies not in executing multi-step plans, but in autonomously discovering rules from visual evidence. Visual Cipher Bench thus provides a rigorous benchmark for measuring long-horizon visual reasoning in agents.",
-      "external_ids": [
-        "arxiv:2611.16861"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:42:32+08:00",
-      "last_seen_at": "2026-11-15T15:40:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.16816",
-      "arxiv_version": "v1",
-      "title": "Outcome-Mass Alignment: Controlling Length-Dependent Trajectory Influence in Multi-Turn LLM Agent Reinforcement Learning",
-      "authors": [
-        "Dawei Zhang",
-        "Yubin Huangfu",
-        "Jessica Fan",
-        "Boyu Wei",
-        "Likang Wu",
-        "Hongke Zhao",
-        "Ming He",
-        "Zhu Teng"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.16816",
-      "abstract": "To keep long interaction contexts tractable, stepwise group-relative training for multi-turn LLM agents materializes each source trajectory into multiple response rows and valid tokens. This expansion creates an outer-accounting problem distinct from within-trajectory credit assignment: row-based outcome statistics can count one episode outcome multiple times, while token-level reduction can assign unequal aggregate objective mass across trajectories. We term these effects outcome-statistics multiplicity and objective-mass imbalance. We introduce Outcome-Mass Alignment (OMA), a two-component method that makes both accounting choices explicit. Outcome Alignment computes outcome statistics over unique source trajectories, while Mass Alignment controls aggregate objective mass after within-trajectory aggregation of optimizer-native token objectives. Neither redesigns the base optimizer's credit assignment, importance ratios, or clipping. Across matched ALFWorld GRPO comparisons at two model scales, where failed trajectories typically expand much more than successful ones, OMA improves matched-horizon endpoint success by 7.0-9.4 percentage points. Ordinary WebShop exhibits weak or reversed expansion-outcome coupling and correspondingly mixed effects, whereas in a success-oriented WebShop setting, WebShop-SOL, OMA improves success nAUC from 0.399 to 0.511. Component ablations and GiGPO and GSPO comparisons further support component separability and cross-optimizer compatibility. These results show that trajectory expansion always defines an implicit weighting rule, but its practical effect depends on how expansion couples to outcomes and optimizer-native updates.",
-      "external_ids": [
-        "arxiv:2611.16816"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:42:32+08:00",
-      "last_seen_at": "2026-11-15T15:40:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.16748",
-      "arxiv_version": "v1",
-      "title": "PhysLoop: Harnessing LLMs' Physics Awareness for Self-Improving Video Generation Models",
-      "authors": [
-        "Yuxuan Chen",
-        "Xiaojie Li",
-        "Hao Chen",
-        "Juncheng Ma",
-        "Kewei Zhang",
-        "Zhongjing Du",
-        "Guoqiang Wei",
-        "Fangfang Wang",
-        "Zhen Dong",
-        "Zhiyang Dou",
-        "Liming Zhao",
-        "Yan Zeng",
-        "Jianwei Zhang",
-        "Daquan Zhou"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.16748",
-      "abstract": "Video generation models produce visually realistic videos but still struggle with physical dynamics and causal consistency. Learning from generated videos requires fine-grained physical supervision, yet reliable quality judgments, correction pairs, and controlled variations are difficult to obtain. Large language models (LLMs) possess physical knowledge, but struggle to reliably guide video generation models in producing their training videos. We present PhysLoop, a unified harness designed to support physically grounded self-improvement in video generation models. The harness guides and constrains LLMs throughout video generation, selection, and correction, distilling their physical knowledge into physically consistent videos. The framework supports controllable training-data construction and inference-time video repair. By identifying and correcting failures, PhysLoop marks a key milestone toward recursive self-improvement (RSI) in video generation models with limited human intervention. We release 100K videos spanning diverse, realistic indoor and outdoor scenes, along with generation tools and two evaluation datasets: PhysLoop-Gen and PhysLoop-Repair. We evaluate controllable generation and localized repair on these datasets, respectively, and assess physical behavior on the external Physics-IQ Verified benchmark.",
-      "external_ids": [
-        "arxiv:2611.16748"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:42:32+08:00",
-      "last_seen_at": "2026-11-15T15:40:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.16661",
-      "arxiv_version": "v1",
-      "title": "Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination",
-      "authors": [
-        "Wei Feng",
-        "Meiling Chen",
-        "Boxiao Chen",
-        "Lu Liu",
-        "Bin Zi",
-        "Libin Ye",
-        "Xingyu Lu",
-        "Lei Xu",
-        "Jun Zhou"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.16661",
-      "abstract": "Efficient batch execution of agent tasks is critical to LLM training and development workflows, including benchmark evaluation, synthetic-data generation, and RL rollouts. Since these tasks alternate between LLM inference and environment interaction, we present coordinated optimizations to reduce batch makespan, the time required to complete all tasks in a batch. For hybrid LLMs, a workload-based resource model guides GPU-memory allocation between key-value (KV) cache and recurrent state and provides a reference sample concurrency to exploit parallelism while limiting recomputation. Trajectory-aware routing and scheduling promote cache reuse while balancing worker load. Under constrained environment capacity, we decouple sample admission from environment execution and introduce Chain-Advancing Action Scheduling (CAAS), which prioritizes long chains using observed progress to shorten the batch tail. Controlled replay combines actual inference with recorded environment responses and durations for ablations of individual optimizations. Live evaluations with Ling-3.0-Flash and Ling-3.1-Flash on the BFCL, SWE-bench Multilingual, WideSearch, and MCP-Atlas benchmarks demonstrate makespan reductions of 10.4% to 65.0%, while evaluation scores remain aligned. Furthermore, these methods have been successfully applied to training and evaluation workflows for the Ling-3.x model series, accelerating the model-development cycle.",
-      "external_ids": [
-        "arxiv:2611.16661"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:42:32+08:00",
-      "last_seen_at": "2026-11-15T15:40:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.16632",
-      "arxiv_version": "v1",
-      "title": "Reins: Frontier Multimodal Models Driving Real Robot Arms on Long-Horizon Tasks, Zero-Shot",
-      "authors": [
-        "Pengfei Ye",
-        "Zhiyang Dou",
-        "Yuxiang Ma",
-        "Haonan Chen",
-        "Heng Yang",
-        "Edward H. Adelson"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.16632",
-      "abstract": "Frontier models such as GPT-6.1 Sol, GPT-6 Astra and Claude Opus 5.5 can now plan and call tools, yet they still struggle to drive real robots through long-horizon, contact-rich manipulation, blind while the arm moves and while they think. We present Reins, a harness in which an off-the-shelf model operates a dual-arm robot with 3D perception tools and atomic actions that report contact and grip. The model chains actions in one call, each with a condition that must hold, stopping at the first that fails; a second instance, the narrator, watches the cameras continuously and reports what changed with every result. From images, Reins also builds a simulation-ready twin of the scene for continual policy learning. With natural-language prompts and no task-specific code, GPT-6.1 Sol succeeds in 88% of real episodes on five tasks; without the harness, it fails every shell game, taking 8 times as long. Three frontier models perform alike but differ in tracking a scene that changes while the actor thinks. Code will be released upon publication.",
-      "external_ids": [
-        "arxiv:2611.16632"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:42:32+08:00",
-      "last_seen_at": "2026-11-15T15:40:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.16591",
-      "arxiv_version": "v1",
-      "title": "Singularity-Bench: Can Agents Build Agents?",
-      "authors": [
-        "Yang Zhou",
-        "Krish Agarwal",
-        "Zhuoming Chen",
-        "Zerui Wang",
-        "Zhenyu Zhang",
-        "Wenshuang Li",
-        "Xinpeng Wei",
-        "Zhichen Zeng",
-        "Jingyu Liu",
-        "Jue Wang",
-        "Sen Wu",
-        "Ziheng Jiang",
-        "Zhen Dong",
-        "Han Cai",
-        "Binhang Yuan",
-        "Ying Sheng",
-        "Ce Zhang",
-        "Bo Li",
-        "Beidi Chen"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.16591",
-      "abstract": "Frontier AI agents increasingly succeed on realistic, long-horizon tasks and are beginning to improve the systems through which they operate. Yet existing benchmarks often restrict agents to narrow action spaces, use simplified environments, or rely on verification methods that are unreliable for evaluating arbitrary agent-generated systems. We introduce Singularity-Bench, an open-ended benchmark for autonomous AI development with six end-to-end tasks spanning pre-training, mid-training, post-training, inference, the agent harness, and cluster orchestration. Each task requires agents to implement core systems from a minimal starting point and evaluates them against mature human-engineered baselines on identical hardware. Additionally, through extensive red-teaming covering 9 of the 10 categories in the OWASP Top 10 for Agentic Applications, we expose reward-hacking vulnerabilities in the conventional Harbor framework and develop Breakwater, an extension of Harbor that blocks all attacks tested in our study. Across 11 agents built from 7 frontier models and 2 harnesses, Opus 5.5 with Claude Code matches or outperforms the human baseline on all six tasks with a Singularity-Index of 1.25, suggesting it may have the skills needed to reach the singularity. The remaining agents average only 0.58. Our vision is for Singularity-Bench to track how much of AI development agents can already automate and when they may transition from assisting to taking end-to-end responsibility for building stronger successors.",
-      "external_ids": [
-        "arxiv:2611.16591"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:42:32+08:00",
-      "last_seen_at": "2026-11-15T15:40:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.16588",
-      "arxiv_version": "v1",
-      "title": "CrossPloit: A Benchmark for Cross-Version PoC Migration in Python Web Applications",
-      "authors": [
-        "Hung Nguyen-Huu",
-        "Nguyen Anh Tuan",
-        "Ting Zhang",
-        "Yue Liu",
-        "Chengran Yang",
-        "Lwin Khin Shar",
-        "Eng Lieh Ouh",
-        "David Lo"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.16588",
-      "abstract": "Affected-version ranges in vulnerability databases decide which deployments scanners, patching pipelines, and incident responders treat as vulnerable, yet these ranges are often incomplete, so vulnerable releases are silently treated as safe. Auditing them requires executable evidence: given a proof-of-concept (PoC) exploit for a listed version, show that the same vulnerability can be triggered on an earlier, unlisted version. This cross-version PoC migration combines source-code analysis, environment repair, and execution-based verification. We introduce CrossPloit, a benchmark of 127 migration instances across 45 CVEs in the Python web ecosystem. Each instance includes a version-pinned container, a reference PoC, and a vulnerability-specific oracle; two validators check that the observed effect arises from the disclosed vulnerability. Benchmark construction confirms 149 vulnerable prior versions absent from the affected-version lists of four databases, 127 of which require migration. Across 18 agent configurations (nine models and two harnesses), the best configuration resolves 58.3% of instances, compared with 8.7% for an adapted trace-guided baseline. Attack-vector shifts are particularly difficult: no configuration resolves more than 37.9% of these instances. Higher resolve rates are associated with a smaller share of missed-API failures and a larger share of incomplete executions among the remaining failures. In one configuration, withholding the reference PoC and its environment specification reduces resolve rate from 50.4% to 15.0%, highlighting the value of the supplied reference package. CrossPloit provides an execution-based measurement of under-reported exposure and of how far its enumeration can be automated.",
-      "external_ids": [
-        "arxiv:2611.16588"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:42:32+08:00",
-      "last_seen_at": "2026-11-15T15:40:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.16565",
-      "arxiv_version": "v1",
-      "title": "Look Here, Then Decide: Small Decision Models in a Harness Find Memory-Safety Vulnerabilities at Scale on Commodity GPUs",
-      "authors": [
-        "Tim De Wachter",
-        "Kyryl Volkov",
-        "Myrto Eleftheria Gkogkou",
-        "Mathieu Huysman"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.16565",
-      "abstract": "We ask whether small, open-weight decision models can support vulnerability discovery in open-source software at scale and what the surrounding system must provide. These models answer a typed question in one forward pass, returning scores for the permitted answers rather than text. Our harness selects widely packaged C and C++ projects and uses deterministic incomplete-fix miners and shape localizers to decide where to look. Intern-Decision-4B, a 4B-parameter open-weight decision model, then scores every candidate function. The scores rank the queues rather than accept or reject candidates, apart from a low reach-score floor that some queues kept. The search uses no frontier model. Alone, the model is weak: it separates vulnerable from benign functions with AUC 0.73, but a vulnerable function from its own patch with only 0.56. It is more useful for ordering candidates. On 75 public CVEs from projects without any of our findings, the fixed function reached its repository's top 25 in 21% of cases, 1.4 times as often as under random order of the same queues. Recall is bounded mainly by where the localizers look. On the campaign's own queues the model's order placed 7.5 times more confirmed findings in the top 10 than random order, an observed, selection-biased upper bound. On three GB10 systems, the harness searched more than 4,000 projects at 900-1,100 repositories per hour. The campaign confirmed 187 memory-safety findings; by worst-case CVSS v3.1, 12 are critical, 148 high, 23 medium and 4 low. The decision step runs at 4.4 decisions per second on one GB10 and 9.8 on a consumer RTX 4090 gaming PC, with matching scores. A small decision model supports vulnerability discovery through prioritization, while deterministic analysis and verification remain essential. All confirmed findings are being disclosed to maintainers under coordinated disclosure before publication.",
-      "external_ids": [
-        "arxiv:2611.16565"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:42:32+08:00",
-      "last_seen_at": "2026-11-15T15:40:43+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14514",
-      "arxiv_version": "v1",
-      "title": "Contrastive Discovery: Open-Ended Scientific Discovery over Competing Explanations",
-      "authors": [
-        "Ziang Liu",
-        "James J. Kim",
-        "Yijia Dai",
-        "Jennifer J. Sun"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14514",
-      "abstract": "LLM agents are increasingly used for open-ended, data-driven scientific discovery, yet most of them evaluate hypotheses pointwise, testing an empirical claim $h$ only against its complement $\\neg h$. When evidence rejects $h$, the agent learns that one explanation is unlikely but not which alternative the evidence supports. To recover that alternative, we introduce Contrastive Discovery, which replaces the single hypothesis with a contrast set, a scientific question paired with mutually exclusive and collectively exhaustive competing explanations. Each experiment is scored by how its evidence redistributes belief across the set, and the question is resolved when belief concentrates on one explanation. Because contrast sets change only the unit an agent proposes and scores, an existing agent can use them to re-evaluate evidence it has already collected or to guide its search. Across six domains, $89\\%$ of the pointwise candidates with the largest belief shifts are rejections. On the same evidence, contrast sets resolve $73\\%$ of these candidates to a specific alternative. When contrast sets guide search, the agent resolves $67\\%$ more questions than pointwise surprisal under the same experiment budget. In a blinded study, $38$ human experts chose the same explanation on $78\\%$ of resolved questions and on $82\\%$ of questions where the pointwise agent rejected its hypothesis and stopped. Together, these results support explicit competing explanations as a way for discovery agents to resolve more scientific questions from the same evidence and validation budget.",
-      "external_ids": [
-        "arxiv:2611.14514"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "agent harness",
-        "\"LLM agent\" harness"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14505",
-      "arxiv_version": "v1",
-      "title": "Continual-ARC: Measuring Skill Acquisition over a Working Lifetime",
-      "authors": [
-        "Daniel Lenton"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14505",
-      "abstract": "Agent harnesses have emerged as a promising mechanism for continual learning, alongside test-time parametric learning. However, the current benchmarks have several limitations: they generally focus on a single applied domain, serve each instance only once, and assume a single family of learner, so memory-based and weight-based systems are rarely compared on the same scale. We propose Continual-ARC, a lifelong stream built from the three ARC-AGI editions, whose tasks need no domain knowledge. The same tasks return after dormant gaps with fresh instances, while new tasks keep arriving. On each instance, the learner may pay for demonstrations, submit answers, or act inside the harness, with retries permitted on incorrect submissions, which are paid for. Each instance is scored based on the share of this feedback budget consumed. Since a learner may keep anything between instances, memory-based and weight-based systems are scored on the same scale. After the stream, the learner is frozen and tested on fresh instances of the tasks it met, which measures memorization, and on unseen tasks, which measures generalization. We run an agent harness with frozen weights, with and without persistence, on Qwen3.5-9B and GLM-5.3 Flash, comparing them with two prompting floors, a program-induction method and Qwen3.5-9B's weights trained to imitate GLM-5.3 Flash. Persistence in the harness generally does not improve memorization unless provided with explicit expert guidance. Most harness-based methods still learn less than a floor that simply caches each task's demonstrations, across all models we tested. No harness-based method gains on unseen tasks, whereas weight-based learning shows substantial gains. This opens the door to future weight-based continual learning that could teach models to drive harnesses in new domains.",
-      "external_ids": [
-        "arxiv:2611.14505"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "agent harness",
-        "\"LLM agent\" harness",
-        "test-time harness evolution"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14493",
-      "arxiv_version": "v1",
-      "title": "Comparative Analysis of Agent Evaluation Frameworks: Stability, Detection, and Discovery in Enterprise Analytics Agents",
-      "authors": [
-        "Howard Zhang",
-        "Chuck Arvin",
-        "Logan Brown",
-        "Mihir Bhatia",
-        "Neelu Choudhary",
-        "Lily Miao"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14493",
-      "abstract": "Deploying LLM-based analytics agents in enterprise settings requires evaluation frameworks that can reliably detect failures across complex, multi-tool workflows. We present a three-phase comparative study of three evaluation frameworks, each representing a distinct evaluation paradigm (trace-based LLM judging, text-only LLM judging with red-teaming, and deterministic heuristics), applied to two analytics agents in a controlled research setting using frozen execution traces. Phase 1 quantifies evaluation harness stability through repeated measurements, finding that 97% of configurations meet the stability threshold and that stability patterns are agent-independent. Phase 2 measures known risk detection on 72 ground-truth test cases, where the trace-based framework achieves the best precision-recall balance (F1=0.90) while text-only evaluation matches on recall but generates 5x more false alarms. Phase 3 evaluates unknown risk discovery, uncovering 24 novel failures with zero overlap between functional testing and security red-teaming. Our results demonstrate that (1) the information available to the evaluation harness determines evaluation quality, (2) functional and security evaluation are complementary, and (3) LLM-based evaluation harnesses surface subtle errors that human reviewers miss. We recommend a two-framework strategy: trace-based evaluation for functional assessment and adversarial red-teaming for security validation.",
-      "external_ids": [
-        "arxiv:2611.14493"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "agent harness",
-        "\"LLM agent\" harness",
-        "test-time harness evolution"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:35:32+08:00",
-      "last_seen_at": "2026-11-12T16:03:19+08:00"
     }
   ],
   "last_run": {
-    "at": "2026-12-29T15:58:43+08:00",
+    "at": "2026-12-30T15:44:57+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -15408,11 +15357,11 @@
       "\"LLM agent\" harness",
       "test-time harness evolution"
     ],
-    "fetched": 45,
-    "merged": 17,
-    "new": 17
+    "fetched": 65,
+    "merged": 36,
+    "new": 18
   },
   "schema_version": 1,
   "topic": "agent harness",
-  "updated_at": "2026-12-29T15:58:43+08:00"
+  "updated_at": "2026-12-30T15:44:57+08:00"
 }
