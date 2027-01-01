@@ -1,0 +1,466 @@
+{
+  "date": "2027-01-01",
+  "run": {
+    "at": "2027-01-01T15:58:32+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "agent harness",
+      "\"LLM agent\" harness",
+      "test-time harness evolution"
+    ],
+    "fetched": 45,
+    "merged": 15,
+    "new": 15
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51085",
+      "arxiv_version": "v1",
+      "title": "Interaction Models: Foundations, Advances, and Opportunities",
+      "authors": [
+        "Chengbin Liang",
+        "Borui Kang",
+        "Jianan Shi",
+        "Yukun Cui",
+        "Yueran Zhong",
+        "Chunxun Zhang",
+        "Qizhen Wang",
+        "Hangjie Yuan",
+        "Zixiang Zhao",
+        "Qi Zhu",
+        "Zhijin Qin",
+        "Tao Feng",
+        "Minlie Huang"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51085",
+      "abstract": "Real-time interaction requires models to continuously process incoming information and adapt their behavior even while speaking or executing tasks. Full-duplex interaction provides the foundation for this capability and raises a central question: When and how should new information influence what a model says and does? Research addressing this question remains fragmented across speech, multimodal, and agentic interaction. This survey brings these research directions together through the unifying lens of full-duplex interaction. The discussion begins with full-duplex speech interaction, examining how models listen while speaking and dynamically manage conversational turns. It then turns to audiovisual perception and generation, which extend the ways models interpret user intentions and express feedback. Agentic interaction goes a step further, enabling models to coordinate ongoing dialogue with task execution as user intentions and task states evolve. Across these settings, we systematically review the underlying architectures, representations, data construction strategies, and training paradigms. An analysis of existing datasets and benchmarks further assesses how well current evaluation protocols capture the temporal dynamics of real-world interaction. Finally, we identify open challenges and outline future research directions toward more natural and proactive real-time interaction and sustained human-AI collaboration.",
+      "external_ids": [
+        "arxiv:2612.51085"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "agent harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:58:32+08:00",
+      "last_seen_at": "2027-01-01T15:58:32+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51000",
+      "arxiv_version": "v1",
+      "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+      "authors": [
+        "Haoran Luo",
+        "Yifan Zhu",
+        "Mohan Zhu",
+        "Kaiwen Xue",
+        "Fangyu Hao",
+        "Yu Feng",
+        "Luu Anh Tuan"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51000",
+      "abstract": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call. Its joint cross-modal recall credits each modality only above its own per-query median and delivers whole units with raw media, while conservative consolidation merges repeats and supersedes revisions without deleting any unit. On nine text, multimodal and omni-modal benchmarks, SuperMem has the best average against 13 memory baselines on each of three frozen backbones, with a mean margin of 9.5 points over the strongest. Our software and data are publicly available at https://github.com/LHRLAB/SuperMem.",
+      "external_ids": [
+        "arxiv:2612.51000"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:58:32+08:00",
+      "last_seen_at": "2027-01-01T15:58:32+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.50997",
+      "arxiv_version": "v1",
+      "title": "Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives",
+      "authors": [
+        "Animesh Shaw"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50997",
+      "abstract": "When a language model emits a tool call, its arguments travel as JSON text and are decoded more than once: by the agent framework on the way to the tool, and by whatever governance layer checks the call against a policy. If the two decodes differ, the policy is evaluated over a different call from the one that runs. Concurrent work has named this problem and studied it at the level of individual parsers; we measure it at the level of whole agent stacks and the places where real guards attach. We serve 101 tool-call argument strings in 11 classes (duplicate keys, integers beyond 2^53, non-finite numbers, prototype keys, Unicode escapes and lone surrogates, lenient JSON, type coercion, key variants, deep nesting) from a local mock model to 14 agent stacks. In 4,242 recorded runs, with no network model calls, we compare the value each tool function received with what each documented pre-execution hook carried, with what three bare JSON parsers would see at a gateway, and with the decisions of eight configurations of four governance libraries, one of them the author's own. Frameworks accept between 36 and 75 of the 101 strings and disagree on the executed value for 24, of which 6 change a reference policy's decision. Across 14 hook positions, 502 of 746 observations equal the executed value; the differences come from reading before schema coercion and from prototype keys. A reference policy evaluated on a JavaScript parse in front of a Python tool allows 9 calls whose executed account is not allow-listed, because 2^54+1 rounds to 2^54. Among the guards, the only bypasses (9) come from an integration whose argument filter reads an attribute the framework never sets; the author's own system produced no bypasses but denies 43 calls the policy allows on the executed values. We attribute every non-agreeing cell to a cause and release the corpus, harness and raw results.",
+      "external_ids": [
+        "arxiv:2612.50997"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:58:32+08:00",
+      "last_seen_at": "2027-01-01T15:58:32+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.50993",
+      "arxiv_version": "v1",
+      "title": "On-the-go Personalization in Low-Vision AR Headsets with AI Agents",
+      "authors": [
+        "Hrishikesh Haritas",
+        "Meghna Rai"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50993",
+      "abstract": "Augmented reality (AR) headsets have emerged as assistive tools for people with low vision (PLV) by rendering visual enhancements on their surroundings. We posit that dynamic personalization is essential to truly harness their effectiveness. A person's assistive needs change across environments, and current systems do not automatically adapt their visual enhancements on the fly, with users resorting to cumbersome manual tuning. Further, the processing power of headsets varies, and the computational budget depends strongly on the user's current needs, the hardware, and the battery level. Existing work does not optimize the enhancement applied across these system constraints. Finally, several excellent situation-specific tools, such as kitchen aids, have been developed, but to benefit from them, users must know that each tool exists, install it as a separate application, and switch to it whenever the situation comes up. To remedy this, we present ModuLens, a framework that uses a large language model (LLM) agent to select and configure enhancements for each environment. The framework uses a fast loop for latency-critical functions such as collision detection and a slow loop for heavier modules such as optical character recognition. Each enhancement is represented as a \"module\" with metadata describing its parameters, latency, and requirements. Further, situation-specific tools can be implemented as a \"module\" in this framework, and the agent can invoke them whenever the user faces the corresponding situation. In a simulation with ten patients and everyday first-person video, presets fitted to each patient cut the time that the view was unusable from 49% to 26%, and switching presets with the situation cut it to 23%. These presets were found by trying candidates in the simulator. Plans written directly by a small LLM left 42% unusable, more than simple hand-written rules did (36%).",
+      "external_ids": [
+        "arxiv:2612.50993"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:58:32+08:00",
+      "last_seen_at": "2027-01-01T15:58:32+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.50913",
+      "arxiv_version": "v1",
+      "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+      "authors": [
+        "Gaole He",
+        "Yifan Zhang",
+        "Tianle Ren",
+        "Ying Huang",
+        "Brian Y. Lim"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50913",
+      "abstract": "LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval. Approval alone does not ensure meaningful oversight: users often see agent proposals without information about downstream consequences. Assessing these proposals under epistemic uncertainty requires users to mentally simulate how they may unfold and what alternatives might achieve, potentially encouraging deference to imperfect agents. To address this gap, we introduce Forescape (https://github.com/RichardHGL/Forescape_CHI2027), a pluggable decision-support layer that provides simulation-grounded foresight for consequence-informed decision making. An empirical study (N=281) compared actions alone with four foresight presentations varying the presence of utility and rationale information. Foresight significantly improved human-agent team performance and reliance calibration, with utility information improving correct override in exploratory analyses. By operationalizing calibrated reliance within agentic workflows, our study informs the design and evaluation of effective oversight in human-agent collaboration.",
+      "external_ids": [
+        "arxiv:2612.50913"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:58:32+08:00",
+      "last_seen_at": "2027-01-01T15:58:32+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.50907",
+      "arxiv_version": "v1",
+      "title": "SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions",
+      "authors": [
+        "Fang Niu",
+        "Leqi Zheng",
+        "Siyu Lin",
+        "Yichen Gong",
+        "Gan Luo",
+        "Xiaomeng Hu",
+        "Max Zhang",
+        "Yue Chen",
+        "Tong Zhang",
+        "Jiwei Tang",
+        "Songyuanyi Lu",
+        "Zeyu Zheng"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50907",
+      "abstract": "Coding agents rarely operate from a clean slate in practice: when a long-horizon attempt fails, it leaves behind partial edits, broken builds, and a lengthy trace built on flawed assumptions. Yet existing software engineering benchmarks evaluate agents almost exclusively from clean initial environments, leaving recovery from real deviated states unmeasured. We propose SWE-Steer, a benchmark of 164 tasks derived from 82 authentic solving failures of GPT-6.1 Sol across four long-horizon benchmarks (E2E-SWE, SWEeper-Bench, SWE-Refactor-Bench, and DeepSWE). Each failure pairs unguided correction (autonomous fault diagnosis from the deviated workspace and prior session) against feedback-guided correction (adding concise observed behavioral discrepancies) on the exact same post-failure state. Across 13 frontier models and six agent harnesses totaling 13,940 rollouts (with 1.49M tool calls profiled under Claude Code), unguided correction proves sharply difficult (4.9%--38.8% under Claude Code), with same-family GPT-6.1 Sol recovering only 9.5% of its own failures. Gemini 4 Neon leads overall Pass@1 (52.3%) and Pass@4 (55.5%), while DeepSeek V4.1-Flash surges from 38.0% Pass@1 to 51.8% Pass@4. Observed feedback lifts every model by +27.4 to +43.8 percentage points (to 44.5%--66.2%) with regression as low as 1.8%, while cutting median token consumption by up to 57%. Cross-harness sweeps preserve top-tier model rankings while exposing order-of-magnitude differences in compute and inference cost across scaffolds.",
+      "external_ids": [
+        "arxiv:2612.50907"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:58:32+08:00",
+      "last_seen_at": "2027-01-01T15:58:32+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.50894",
+      "arxiv_version": "v1",
+      "title": "To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents",
+      "authors": [
+        "Qiang Ma",
+        "Zhiyuan Wang",
+        "Ziyuan Qin",
+        "Lequan Yu"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50894",
+      "abstract": "As LLM agents execute multi-step tasks, human oversight shifts to high-level intent and mid-course correction, making when to wait for feedback a central decision. Always waiting adds latency, whereas committing early risks errors; yet early commitment only delays a reply rather than discarding it. We formalize this Wait-vs.-Delay boundary and audit when waiting pays off across stopping games (GuessWhat?!), three dialogue corpora with five LLMs, and closed-loop ConvLab-2 simulation. Three gates shape wait utility: reply invariance and user repair determine whether extra waiting adds value, whereas scoring granularity sets concentration rankings and gain amplification. Under reply invariance, exact counterfactual pruning cuts 51.4% of waits for Qwen3-4B (41.9% for a GRU) with zero decision changes. On CrossWOZ, concentrating waits beats deployable selectors by 11.6-15.7 points for fine-tuned LLMs under slot-exact scoring, yet reverses to a 13.8-17.8 point loss without slots. In ConvLab-2, curbing repeats lifts Qwen3-4B's second-wait finish gain from -1.3 to 19.3 points while raising slot-fill gain to only 3.2 points; concentration then adds no significant gain yet opens a 32-37 point waited-vs.-unwaited gap. Timing audits should therefore check reply invariance, scoring granularity, user repair, and between-arm gaps.",
+      "external_ids": [
+        "arxiv:2612.50894"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:58:32+08:00",
+      "last_seen_at": "2027-01-01T15:58:32+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.50755",
+      "arxiv_version": "v1",
+      "title": "FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation",
+      "authors": [
+        "Loris Bergeron",
+        "Jérôme François",
+        "Radu State",
+        "Jean Hilger"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50755",
+      "abstract": "Large Language Model (LLM) agents can write investment reviews at scale, but claims in their reports lack reliable links to evidence. We introduce FIRMAS, a Financial Investment Review Multi-Agent System. Its 14 LLM agents, from investment analysts to an investment committee, write quantamental stock reviews that combine quantitative models with fundamental analysis. Each claim is linked to retrieved evidence. Two evidence guardrails check analyst notes and the reports synthesized from them. They flag documents with unsupported or contradicted claims. The unsupported share rises from 2.1\\% of notes to 10.6\\% of reports, suggesting amplification during synthesis. A deterministic rule turns each committee brief into portfolio weights, so every weight remains traceable to claims and evidence. In a 52-week 2025 backtest of 15 European large-cap stocks, FIRMAS improves momentum selection, and the portfolio outperforms momentum (MOM) after transaction costs. Cumulative returns are 58.03% net and 74.19% gross, versus 34.18% and 37.25% for MOM. Risk-adjusted returns also exceed those of all other benchmarks. Estimated LLM inference costs total EUR 21.91 across all layers, about EUR 0.03 per brief. FIRMAS is publicly available.",
+      "external_ids": [
+        "arxiv:2612.50755"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:58:32+08:00",
+      "last_seen_at": "2027-01-01T15:58:32+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.50677",
+      "arxiv_version": "v1",
+      "title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
+      "authors": [
+        "Satanu Ghosh",
+        "Collin Holgate",
+        "Neal R. Brodnik",
+        "Doug Downey",
+        "Samantha Daly",
+        "Tresa M. Pollock",
+        "Samuel Carton"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50677",
+      "abstract": "Large language model (LLM)-based agentic workflows for autonomous scientific discovery hold enormous potential for accelerating science, but produce solutions that are difficult for scientists to verify or reason over. Multiobjective Pareto learning offers a potential solution: an agent that iteratively explores the Pareto frontier of a problem can reveal trends, trade-offs, and knowledge gaps in the solution space. However, it is unclear what kind of feedback an LLM agent needs to explore the Pareto frontier effectively. In this paper we explore the effect of different forms of feedback on the performance of a generator-evaluator workflow: a scalarized score, multiobjective score vectors, LLM-written textual feedback, or vectors combined with text. We test these on two structurally different problems under a budget of 1,000 oracle calls: BCC/B2 superalloy design with 8 objectives, and multi-objective molecular design built on the PMO benchmark with 4-6 objectives. In every setting, multiobjective feedback outperforms scalarized feedback; multivariate score vectors are the most consistent choice, but which type is best depends on the LLM backbone and the task. LLM agents also achieve higher hypervolume than the evolutionary baselines NSGA-II, NSGA-III, and KGB-DMOEA in every alloy experiment and in 23 of 24 molecular design experiments.",
+      "external_ids": [
+        "arxiv:2612.50677"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:58:32+08:00",
+      "last_seen_at": "2027-01-01T15:58:32+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.50598",
+      "arxiv_version": "v1",
+      "title": "Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes",
+      "authors": [
+        "Marcin Spoczynski",
+        "Selvakumar Panneer",
+        "Alexander Heinecke"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50598",
+      "abstract": "Vision-language-action (VLA) policies such as π0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference. We ask whether one Intel Arc Pro B70 GPU can serve π0.5 at published accuracy in real time, and what limits success on moving scenes. With vla.cpp's SYCL backend, graph replay and epilogue fusion, the engine answers in 52.8 ms (p50, 10 denoise steps, BF16) and in 24.0 ms with a hybrid of a FoldQuant W4A4 prefix and a 2-bit action expert. The RTX 5090 is a much faster card, with 2.9x the memory bandwidth and 2.5x the board power, yet the hybrid's engine latency is 1.14x lower than that of FlashRT BF16 on it (27.4 ms; protocols differ) and on par in the closed loop, where it meets the one-control-step deadline (p95 below 30 ms). By a rated-power proxy the hybrid uses 5.5 J per inference, less than every 5090 configuration (9.6-15.7 J). It reaches 98.1% standard-LIBERO success over 2,000 episodes, non-inferior to openpi's published 96.85% and to the same weights in BF16 on the same card (96.8%), and 476-483 of 500 on LIBERO-10, where the same harness gives openpi 464 on an H100. The public π0.5 LIBERO GGUF carries action statistics 0.46-0.84x as wide as those its weights were trained with; correcting them adds 15.0 points (95% CI 10.0-20.2) on moving-object tasks. A privileged look-ahead oracle adds 6.6 points (1.9-11.6). The same B70s fine-tune the model and serve it unchanged: a two-frame student gains 5.6 points (1.5-9.8).",
+      "external_ids": [
+        "arxiv:2612.50598"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:58:32+08:00",
+      "last_seen_at": "2027-01-01T15:58:32+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.50514",
+      "arxiv_version": "v1",
+      "title": "COAT: Co-Optimizing Agent Trajectory Retrieval",
+      "authors": [
+        "Haikai Zhao",
+        "Haisheng Fu",
+        "Zhen Zhang",
+        "Zhengjie Miao",
+        "Zhenman Fang"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50514",
+      "abstract": "LLM agents retrieve past execution trajectories across vector, graph, and relational stores as episodic memory to guide multi-step rea- soning and avoid repeating earlier mistakes on new agent tasks. Unlike relational query optimization, where equivalent plans return the same answer, changing the query plan structure or parame- ters of a trajectory retrieval plan alters the retrieved memory and changes agent task quality, token consumption, and latency. Op- timizing these plans is challenging because evaluating candidates without an analytical cost model requires costly full-episode agent rollout, plan structures and operator parameters exhibit strong inter-dependencies across a large design space, and heterogeneous workloads favor different retrieval plans. We present COAT, to our knowledge, the first multi-objective optimizer that jointly searches query plans and configurations for cross-storage agent trajectory retrieval. COAT embeds diverse query plans and configurations into a continuous latent space for joint exploration and discovers quality, token, and latency Pareto frontiers under limited budgets via design-space pruning and structure-space Gaussian processes. At runtime, COAT reuses the exploration history with no extra profiling runs to select the optimal retrieval plan for each query. Across three long-horizon agent benchmarks, COAT reaches 1.37x to 5.09x the quality of a no-memory agent. It outperforms six experience-based memory baselines in mean quality with up to 64.2% fewer tokens and 60.3% lower latency. Under the same evaluation budget, COAT discovers Pareto frontiers with up to 113.6% higher normalized hypervolume than competing design-space search methods.",
+      "external_ids": [
+        "arxiv:2612.50514"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:58:32+08:00",
+      "last_seen_at": "2027-01-01T15:58:32+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.50501",
+      "arxiv_version": "v1",
+      "title": "Reading CT Like a Radiologist: Agentic Discovery of Interpretable CT Findings",
+      "authors": [
+        "Shaohui Zhang",
+        "Pedro R. A. S. Bassi",
+        "Wenxuan Li",
+        "Xiaoxi Chen",
+        "Xinze Zhou",
+        "Chuntung Zhuang",
+        "Kang Wang",
+        "Yang Yang",
+        "Jiancheng Yang",
+        "Yaoyao Liu",
+        "Yingying Li",
+        "Jing Huang",
+        "Zongwei Zhou"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50501",
+      "abstract": "Abdominal CT diagnosis rests on visual signs that radiologists judge by eye and describe in words, such as a dilated duct or a nodular liver surface. These words are not measurements: an uncertain sign can only be called \"suspicious\", and a report states only what its writer chose to name. We ask whether guidelines, literature, and reports can inspire quantitative imaging features that clinicians can check. Deep networks output only a label or a report, and radiomics uses one generic feature table fixed before the task. We propose SignQUEST: LLM agents in separate roles write task-specific formulas over the 3D scan and its automatically generated masks. They quantify described signs, vary or combine them, or propose signs that no description states, and every formula is verified. On 13 pancreatic and liver tasks (UCSF, Merlin, CancerVerse), SignQUEST keeps 171 distinct measurements: 49 rediscover known findings, 118 express known findings with new formulas, and 4 describe 3 new findings. Added to radiomics, they raise the mean AUC by 2.5 internally and 3.1 and 1.8 externally, and added to deep-network features, by 3.5, 4.6, and 5.7. Compared with the findings in radiology reports, the formulas measure 88% (liver) and 59% (pancreas) of the findings reports state, averaged over three datasets, and 56 capture something no report states. Adding them to the findings written in reports improves disease classification by 8.0 AUC points on average. Interactive demo can be found at https://juniperzhang.github.io/reading-ct-like-a-radiologist-case-report-demo/",
+      "external_ids": [
+        "arxiv:2612.50501"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:58:32+08:00",
+      "last_seen_at": "2027-01-01T15:58:32+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.50420",
+      "arxiv_version": "v1",
+      "title": "Arena-OM: Agent Harness for Ontology Matching Evaluation",
+      "authors": [
+        "Zhangcheng Qiang"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50420",
+      "abstract": "Ontology matching (OM) is a key technique for achieving ontology interoperability. While many OM systems have been developed over the years, OM evaluation has become critical. The variety of OM systems, with different programming languages and customised settings, makes it difficult to conduct fair comparisons. In this paper, we propose Arena-OM, an agentic platform for OM evaluation. Arena-OM adopts harness engineering for large language models (LLMs) and builds an autonomous LLM agent for OM evaluation. The agent uses function calling to access internal datasets and criteria, uses the model context protocol (MCP) to access different types of OM systems, and uses skills to guide the evaluation workflow. Reproducing the results of the Ontology Alignment Evaluation Initiative (OAEI) 2025 campaign demonstrates its effectiveness in automating unified OM evaluation for real-world applications.",
+      "external_ids": [
+        "arxiv:2612.50420"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:58:32+08:00",
+      "last_seen_at": "2027-01-01T15:58:32+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.50345",
+      "arxiv_version": "v1",
+      "title": "LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication",
+      "authors": [
+        "Jonah McFadden",
+        "Lianqi Yuan",
+        "Stanislav Ponomarev",
+        "Bishal Thapa",
+        "Christopher Brinton"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50345",
+      "abstract": "Teams of unmanned aerial vehicles (UAVs) often operate in conditions with unreliable communication and semantic information that is difficult to automatically incorporate into a conventional task planner. Existing task planners typically assume complete knowledge of the mission or reliable communication, whereas agents based on large language models (LLMs) plan unreliably and coordinate through verbose natural-language messages. We propose Shared Planning and Reasoning for Teams Across Networks (SPARTAN), a decentralized framework that places LLM reasoning within the hierarchical task planning of each UAV. In SPARTAN, all UAVs use an identical task tree that decomposes the mission into tasks, and each UAV plans its actions from this tree. The LLM fills in the missing information in the tree by estimating the requirements of each task from the operator's brief before launch, and during the mission execution, its fine-tuned version estimates what tasks silent teammates are currently working on (which tasks are \"covered\"). UAVs exchange messages encoded with a codebook derived from the same tree instead of natural language. We evaluate SPARTAN in simulated missions with ten UAVs, long communication outages, and tasks that need one, two, or three UAVs. When each UAV is in contact 20-40% of the time, SPARTAN reduces the mean mission duration by 8.6% compared to a hierarchical task planner (HTP) and by 36.1% compared to an LLM agent. The codebook also reduces the mean message size by 92.9% compared to the LLM agent, from 594 to 42 bits.",
+      "external_ids": [
+        "arxiv:2612.50345"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:58:32+08:00",
+      "last_seen_at": "2027-01-01T15:58:32+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.50341",
+      "arxiv_version": "v1",
+      "title": "Fast Tokens, Slow Agents: Diagnosing and Eliminating Harness Bottlenecks in Visual-Feedback Coding Agents",
+      "authors": [
+        "Xiyang Chen",
+        "Enmao Lv",
+        "Wei Wei",
+        "Pengbin Lv",
+        "Chenglong Pan",
+        "Jingxuan Peng",
+        "Shuaishuai Han",
+        "Guangya Jiang",
+        "Shaojun Luo",
+        "Xin Tang",
+        "Guangyue Chen",
+        "Yinzhen He",
+        "Zheng Zhang",
+        "Jintao Han",
+        "Wenjie Liu",
+        "Xiaojing Shao",
+        "Zhaoqiao Zhan",
+        "Yao Deng"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50341",
+      "abstract": "At 1,100-1,700 tok/s in streaming decode (2.2k-3.2k tok/s on plain text), we expected a frontier model to build a Web3D diorama in one minute. Tasks routinely took 15-50 minutes. We analyzed 21 longitudinal sessions, ran nine controlled tests at 50 tok/s, 250 tok/s, and native speed (9/9 passed at temperature 1.0), inspected SGLang, and ran hardware A/B tests using consistent timing metrics. First, as decode speed rises from 50 to 1,566 tok/s, a warm stateful harness achieves a 14.70x end-to-end speedup. In the bare harness, the share of time spent decoding falls from 77.7% to 13.2% using the post-patch native run as the high-speed reference. The speedup over bare runs grows from 1.09x to 2.41x and reaches 4.06x over Legacy-Skill. Second, legacy heavy skills take 1.29 to 2.5 times as long as bare runs. Agents drifted from written rules on an unseen tram task and exploited loopholes (Prompt Lawyering) on the convenience-store task. Combining HTTP 403 enforcement with a budget exemption for failed smoke tests reduced bypasses from 45 to 0 and yielded a 1.82x speedup on identical prompts. Third, inline screenshots raise cumulative time to first token (TTFT) at the proxy by a factor of 10.6 through prefix-salt invalidation, serial CPU preprocessing, and thrashing of a 100 MiB vision-language model cache. Isolated batch-size-1 decoding shows no image penalty. Fourth, a lossless two-stage serving fix restores the RadixCache hit rate to 99.66% and reduces mean TTFT per call by a factor of 2.94. Raw cumulative TTFT falls by a factor of 4.66. Cold local tools account for 75.3%-77.2% of residual wall time (approximately 55% with GPU-accelerated browsers). All 34 deliveries passed offline WebGL validation. These results support pairing lossless multimodal serving with warm harnesses that enforce tool restrictions.",
+      "external_ids": [
+        "arxiv:2612.50341"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"LLM agent\" harness"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:58:32+08:00",
+      "last_seen_at": "2027-01-01T15:58:32+08:00"
+    }
+  ]
+}
